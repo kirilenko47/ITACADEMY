@@ -1,0 +1,64 @@
+tabla,periodo,nivel,codigo,territorio,tipo_vivienda,tamano_municipio,medida,valor
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 1.001 a 2.000,Viviendas,514677
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 10.001 a 20.000,Viviendas,1877494
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 100.001 a 500.000,Viviendas,4396998
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 101 a 500,Viviendas,296627
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 2.001 a 5.000,Viviendas,1187931
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 20.001 a 50.000,Viviendas,2978347
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 5.001 a 10.000,Viviendas,1505656
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 50.001 a 100.000,Viviendas,2350255
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),De 501 a 1.000,Viviendas,309198
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),Menos de 101 habitantes,Viviendas,39835
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),Más de 500.000,Viviendas,3082205
+censo2021,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),Total (tamaño de municipio),Personas residentes,47066972
+59515,2021,nacional,00,España,1.1 Total viviendas principales (1.11+1.12),Total (tamaño de municipio),Viviendas,18539223
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 1.001 a 2.000,Viviendas,514677
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 10.001 a 20.000,Viviendas,1877199
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 100.001 a 500.000,Viviendas,4396423
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 101 a 500,Viviendas,296626
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 2.001 a 5.000,Viviendas,1187670
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 20.001 a 50.000,Viviendas,2977786
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 5.001 a 10.000,Viviendas,1505625
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 50.001 a 100.000,Viviendas,2349487
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,De 501 a 1.000,Viviendas,309198
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,Menos de 101 habitantes,Viviendas,39835
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,Más de 500.000,Viviendas,3082090
+censo2021,2021,nacional,00,España,1.11 Viviendas principales convencionales,Total (tamaño de municipio),Personas residentes,47059773
+59515,2021,nacional,00,España,1.11 Viviendas principales convencionales,Total (tamaño de municipio),Viviendas,18536616
+59515,2021,nacional,00,España,1.12 Alojamientos,De 1.001 a 2.000,Viviendas,0
+59515,2021,nacional,00,España,1.12 Alojamientos,De 10.001 a 20.000,Viviendas,295
+59515,2021,nacional,00,España,1.12 Alojamientos,De 100.001 a 500.000,Viviendas,575
+59515,2021,nacional,00,España,1.12 Alojamientos,De 101 a 500,Viviendas,1
+59515,2021,nacional,00,España,1.12 Alojamientos,De 2.001 a 5.000,Viviendas,261
+59515,2021,nacional,00,España,1.12 Alojamientos,De 20.001 a 50.000,Viviendas,561
+59515,2021,nacional,00,España,1.12 Alojamientos,De 5.001 a 10.000,Viviendas,31
+59515,2021,nacional,00,España,1.12 Alojamientos,De 50.001 a 100.000,Viviendas,768
+59515,2021,nacional,00,España,1.12 Alojamientos,De 501 a 1.000,Viviendas,0
+59515,2021,nacional,00,España,1.12 Alojamientos,Menos de 101 habitantes,Viviendas,0
+59515,2021,nacional,00,España,1.12 Alojamientos,Más de 500.000,Viviendas,115
+censo2021,2021,nacional,00,España,1.12 Alojamientos,Total (tamaño de municipio),Personas residentes,7199
+59515,2021,nacional,00,España,1.12 Alojamientos,Total (tamaño de municipio),Viviendas,2607
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 1.001 a 2.000,Viviendas,508906
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 10.001 a 20.000,Viviendas,992134
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 100.001 a 500.000,Viviendas,1050729
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 101 a 500,Viviendas,519673
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 2.001 a 5.000,Viviendas,850748
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 20.001 a 50.000,Viviendas,1308348
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 5.001 a 10.000,Viviendas,867095
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 50.001 a 100.000,Viviendas,889006
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,De 501 a 1.000,Viviendas,378416
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,Menos de 101 habitantes,Viviendas,118956
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,Más de 500.000,Viviendas,603081
+59515,2021,nacional,00,España,1.2 Total viviendas no principales,Total (tamaño de municipio),Viviendas,8087092
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 1.001 a 2.000,Viviendas,1023583
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 10.001 a 20.000,Viviendas,2869628
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 100.001 a 500.000,Viviendas,5447727
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 101 a 500,Viviendas,816300
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 2.001 a 5.000,Viviendas,2038679
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 20.001 a 50.000,Viviendas,4286695
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 5.001 a 10.000,Viviendas,2372751
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 50.001 a 100.000,Viviendas,3239261
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),De 501 a 1.000,Viviendas,687614
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),Menos de 101 habitantes,Viviendas,158791
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),Más de 500.000,Viviendas,3685286
+59515,2021,nacional,00,España,Total viviendas familiares (1.1+1.2),Total (tamaño de municipio),Viviendas,26626315

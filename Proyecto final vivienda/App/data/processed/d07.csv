@@ -1,0 +1,340 @@
+tabla,periodo,nivel,codigo,territorio,edad,bandera,valor
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.1
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.1
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.7
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.9
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.7
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.9
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.5
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.4
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,e,96.6
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,,96.9
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,,96.6
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,,96.3
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,,96.5
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,,96.7
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,,96.6
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,,96.3
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,83.2
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,83.7
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,84.5
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,85
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,85
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,85.1
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,85.2
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,84.9
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,e,85.3
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,,85.8
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,,83.6
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,,83.8
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,,83.9
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,,84.1
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,,83.2
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,,83.7
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,66.5
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,67.3
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,68.1
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,68.2
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,68.7
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,68.4
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,68.4
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,68.3
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,e,68.7
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,,69
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,,67.6
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,,68.3
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,,68.5
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,,68.6
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,,67.9
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,,68.5
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,80
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,80.8
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,81.5
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,82
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,82
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,82.3
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,82.3
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,81.8
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,e,82.1
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,,83
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,,80.5
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,,80.4
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,,80.3
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,,80.5
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,,79.4
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 18 a 24 años,,80
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,48.7
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,49.4
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,49.9
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,50.1
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,50.3
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,50.2
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,50.3
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,49.9
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,e,50
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,,50.5
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,,49.5
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,,49.7
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,,49.7
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,,49.7
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,,49.1
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 18 a 34 años,,49.8
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,74.1
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,74.9
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,75.8
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,76.3
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,76.5
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,76.6
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,76.8
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,76.3
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,e,76.5
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,,77.3
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,,74.5
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,,74.6
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,,74.6
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,,74.7
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,,73.2
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,,74.2
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,56.4
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,57.4
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,58.3
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,58.2
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,58.9
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,58.6
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,58.5
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,58.4
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,e,58.5
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,,58.9
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,,57.7
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,,58.1
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,,58.3
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,,58.2
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,,57.2
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,,58.1
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,39.7
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,41
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,41.9
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,41.4
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,42.4
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,42.3
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,42
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,42.1
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,e,42.4
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,,42.4
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,,41.6
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,,42.2
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,,42.2
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,,41.8
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,,41.4
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,,41.8
+ilc_lvps08,2010,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,29
+ilc_lvps08,2011,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,29.7
+ilc_lvps08,2012,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,30.1
+ilc_lvps08,2013,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,30.4
+ilc_lvps08,2014,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,30.7
+ilc_lvps08,2015,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,30.7
+ilc_lvps08,2016,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,30.8
+ilc_lvps08,2017,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,30.5
+ilc_lvps08,2018,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,e,30.5
+ilc_lvps08,2019,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,,30.7
+ilc_lvps08,2020,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,,30.4
+ilc_lvps08,2021,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,,30.5
+ilc_lvps08,2022,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,,30.4
+ilc_lvps08,2023,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,,30
+ilc_lvps08,2024,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,,29.7
+ilc_lvps08,2025,agregado,EU27_2020,Unión Europea (27 países),De 25 a 34 años,,30.1
+ilc_lvps08,2004,pais,ES,España,De 16 a 19 años,,96.3
+ilc_lvps08,2005,pais,ES,España,De 16 a 19 años,,96.3
+ilc_lvps08,2006,pais,ES,España,De 16 a 19 años,,96.6
+ilc_lvps08,2007,pais,ES,España,De 16 a 19 años,,95.9
+ilc_lvps08,2008,pais,ES,España,De 16 a 19 años,,96.6
+ilc_lvps08,2009,pais,ES,España,De 16 a 19 años,,96.1
+ilc_lvps08,2010,pais,ES,España,De 16 a 19 años,,96.4
+ilc_lvps08,2011,pais,ES,España,De 16 a 19 años,,96.7
+ilc_lvps08,2012,pais,ES,España,De 16 a 19 años,,96.7
+ilc_lvps08,2014,pais,ES,España,De 16 a 19 años,,97.4
+ilc_lvps08,2015,pais,ES,España,De 16 a 19 años,,96.9
+ilc_lvps08,2016,pais,ES,España,De 16 a 19 años,,98.5
+ilc_lvps08,2017,pais,ES,España,De 16 a 19 años,,96.1
+ilc_lvps08,2018,pais,ES,España,De 16 a 19 años,,97.9
+ilc_lvps08,2019,pais,ES,España,De 16 a 19 años,,97.4
+ilc_lvps08,2020,pais,ES,España,De 16 a 19 años,,97.6
+ilc_lvps08,2021,pais,ES,España,De 16 a 19 años,,95.5
+ilc_lvps08,2022,pais,ES,España,De 16 a 19 años,,97.7
+ilc_lvps08,2023,pais,ES,España,De 16 a 19 años,,98.4
+ilc_lvps08,2024,pais,ES,España,De 16 a 19 años,,98.3
+ilc_lvps08,2025,pais,ES,España,De 16 a 19 años,,98
+ilc_lvps08,2004,pais,ES,España,De 16 a 24 años,,87.3
+ilc_lvps08,2005,pais,ES,España,De 16 a 24 años,,90
+ilc_lvps08,2006,pais,ES,España,De 16 a 24 años,,90.5
+ilc_lvps08,2007,pais,ES,España,De 16 a 24 años,,89.9
+ilc_lvps08,2008,pais,ES,España,De 16 a 24 años,,88.1
+ilc_lvps08,2009,pais,ES,España,De 16 a 24 años,,88.1
+ilc_lvps08,2010,pais,ES,España,De 16 a 24 años,,88.2
+ilc_lvps08,2011,pais,ES,España,De 16 a 24 años,,88.7
+ilc_lvps08,2012,pais,ES,España,De 16 a 24 años,,90.4
+ilc_lvps08,2014,pais,ES,España,De 16 a 24 años,,91.8
+ilc_lvps08,2015,pais,ES,España,De 16 a 24 años,,92.9
+ilc_lvps08,2016,pais,ES,España,De 16 a 24 años,,93.7
+ilc_lvps08,2017,pais,ES,España,De 16 a 24 años,,93.1
+ilc_lvps08,2018,pais,ES,España,De 16 a 24 años,,94.5
+ilc_lvps08,2019,pais,ES,España,De 16 a 24 años,,93.9
+ilc_lvps08,2020,pais,ES,España,De 16 a 24 años,,94.1
+ilc_lvps08,2021,pais,ES,España,De 16 a 24 años,,93.3
+ilc_lvps08,2022,pais,ES,España,De 16 a 24 años,,95.5
+ilc_lvps08,2023,pais,ES,España,De 16 a 24 años,,95.4
+ilc_lvps08,2024,pais,ES,España,De 16 a 24 años,,95.7
+ilc_lvps08,2025,pais,ES,España,De 16 a 24 años,,95.8
+ilc_lvps08,2004,pais,ES,España,De 16 a 29 años,,70.6
+ilc_lvps08,2005,pais,ES,España,De 16 a 29 años,,75.6
+ilc_lvps08,2006,pais,ES,España,De 16 a 29 años,,74.5
+ilc_lvps08,2007,pais,ES,España,De 16 a 29 años,,73.6
+ilc_lvps08,2008,pais,ES,España,De 16 a 29 años,,72
+ilc_lvps08,2009,pais,ES,España,De 16 a 29 años,,72.4
+ilc_lvps08,2010,pais,ES,España,De 16 a 29 años,,72.3
+ilc_lvps08,2011,pais,ES,España,De 16 a 29 años,,74.4
+ilc_lvps08,2012,pais,ES,España,De 16 a 29 años,,75.8
+ilc_lvps08,2014,pais,ES,España,De 16 a 29 años,,78.1
+ilc_lvps08,2015,pais,ES,España,De 16 a 29 años,,81
+ilc_lvps08,2016,pais,ES,España,De 16 a 29 años,,81
+ilc_lvps08,2017,pais,ES,España,De 16 a 29 años,,80.9
+ilc_lvps08,2018,pais,ES,España,De 16 a 29 años,,82.4
+ilc_lvps08,2019,pais,ES,España,De 16 a 29 años,,82
+ilc_lvps08,2020,pais,ES,España,De 16 a 29 años,,83.6
+ilc_lvps08,2021,pais,ES,España,De 16 a 29 años,,83.2
+ilc_lvps08,2022,pais,ES,España,De 16 a 29 años,,85.7
+ilc_lvps08,2023,pais,ES,España,De 16 a 29 años,,84.6
+ilc_lvps08,2024,pais,ES,España,De 16 a 29 años,,85.4
+ilc_lvps08,2025,pais,ES,España,De 16 a 29 años,,86.6
+ilc_lvps08,2004,pais,ES,España,De 18 a 24 años,,85.5
+ilc_lvps08,2005,pais,ES,España,De 18 a 24 años,,88.7
+ilc_lvps08,2006,pais,ES,España,De 18 a 24 años,,88.8
+ilc_lvps08,2007,pais,ES,España,De 18 a 24 años,,88.5
+ilc_lvps08,2008,pais,ES,España,De 18 a 24 años,,86.1
+ilc_lvps08,2009,pais,ES,España,De 18 a 24 años,,86.1
+ilc_lvps08,2010,pais,ES,España,De 18 a 24 años,,85.8
+ilc_lvps08,2011,pais,ES,España,De 18 a 24 años,,86.9
+ilc_lvps08,2012,pais,ES,España,De 18 a 24 años,,88.9
+ilc_lvps08,2013,pais,ES,España,De 18 a 24 años,,90.3
+ilc_lvps08,2014,pais,ES,España,De 18 a 24 años,,90.5
+ilc_lvps08,2015,pais,ES,España,De 18 a 24 años,,91.9
+ilc_lvps08,2016,pais,ES,España,De 18 a 24 años,,92.5
+ilc_lvps08,2017,pais,ES,España,De 18 a 24 años,,92.4
+ilc_lvps08,2018,pais,ES,España,De 18 a 24 años,,93.7
+ilc_lvps08,2019,pais,ES,España,De 18 a 24 años,,93.3
+ilc_lvps08,2020,pais,ES,España,De 18 a 24 años,,93.7
+ilc_lvps08,2021,pais,ES,España,De 18 a 24 años,,92.7
+ilc_lvps08,2022,pais,ES,España,De 18 a 24 años,,94.9
+ilc_lvps08,2023,pais,ES,España,De 18 a 24 años,,94.4
+ilc_lvps08,2024,pais,ES,España,De 18 a 24 años,,95.1
+ilc_lvps08,2025,pais,ES,España,De 18 a 24 años,,95.3
+ilc_lvps08,2004,pais,ES,España,De 18 a 34 años,,51.4
+ilc_lvps08,2005,pais,ES,España,De 18 a 34 años,,55.8
+ilc_lvps08,2006,pais,ES,España,De 18 a 34 años,,55.1
+ilc_lvps08,2007,pais,ES,España,De 18 a 34 años,,55.2
+ilc_lvps08,2008,pais,ES,España,De 18 a 34 años,,53
+ilc_lvps08,2009,pais,ES,España,De 18 a 34 años,,51.6
+ilc_lvps08,2010,pais,ES,España,De 18 a 34 años,,51.5
+ilc_lvps08,2011,pais,ES,España,De 18 a 34 años,,53.3
+ilc_lvps08,2012,pais,ES,España,De 18 a 34 años,,54.1
+ilc_lvps08,2013,pais,ES,España,De 18 a 34 años,,55.1
+ilc_lvps08,2014,pais,ES,España,De 18 a 34 años,,57.1
+ilc_lvps08,2015,pais,ES,España,De 18 a 34 años,,58
+ilc_lvps08,2016,pais,ES,España,De 18 a 34 años,,58.9
+ilc_lvps08,2017,pais,ES,España,De 18 a 34 años,,61.2
+ilc_lvps08,2018,pais,ES,España,De 18 a 34 años,,62.8
+ilc_lvps08,2019,pais,ES,España,De 18 a 34 años,,64.5
+ilc_lvps08,2020,pais,ES,España,De 18 a 34 años,,65.5
+ilc_lvps08,2021,pais,ES,España,De 18 a 34 años,,64.5
+ilc_lvps08,2022,pais,ES,España,De 18 a 34 años,,65.9
+ilc_lvps08,2023,pais,ES,España,De 18 a 34 años,,65.6
+ilc_lvps08,2024,pais,ES,España,De 18 a 34 años,,67.2
+ilc_lvps08,2025,pais,ES,España,De 18 a 34 años,,68.7
+ilc_lvps08,2004,pais,ES,España,De 20 a 24 años,,82.1
+ilc_lvps08,2005,pais,ES,España,De 20 a 24 años,,86.3
+ilc_lvps08,2006,pais,ES,España,De 20 a 24 años,,86.7
+ilc_lvps08,2007,pais,ES,España,De 20 a 24 años,,86.3
+ilc_lvps08,2008,pais,ES,España,De 20 a 24 años,,82.8
+ilc_lvps08,2009,pais,ES,España,De 20 a 24 años,,83.1
+ilc_lvps08,2010,pais,ES,España,De 20 a 24 años,,82.8
+ilc_lvps08,2011,pais,ES,España,De 20 a 24 años,,83.6
+ilc_lvps08,2012,pais,ES,España,De 20 a 24 años,,86.3
+ilc_lvps08,2013,pais,ES,España,De 20 a 24 años,,87.9
+ilc_lvps08,2014,pais,ES,España,De 20 a 24 años,,88.2
+ilc_lvps08,2015,pais,ES,España,De 20 a 24 años,,90.3
+ilc_lvps08,2016,pais,ES,España,De 20 a 24 años,,90.4
+ilc_lvps08,2017,pais,ES,España,De 20 a 24 años,,91.1
+ilc_lvps08,2018,pais,ES,España,De 20 a 24 años,,92.2
+ilc_lvps08,2019,pais,ES,España,De 20 a 24 años,,91.6
+ilc_lvps08,2020,pais,ES,España,De 20 a 24 años,,91.9
+ilc_lvps08,2021,pais,ES,España,De 20 a 24 años,,91.7
+ilc_lvps08,2022,pais,ES,España,De 20 a 24 años,,93.9
+ilc_lvps08,2023,pais,ES,España,De 20 a 24 años,,93.2
+ilc_lvps08,2024,pais,ES,España,De 20 a 24 años,,93.7
+ilc_lvps08,2025,pais,ES,España,De 20 a 24 años,,94.2
+ilc_lvps08,2004,pais,ES,España,De 20 a 29 años,,63.8
+ilc_lvps08,2005,pais,ES,España,De 20 a 29 años,,70.1
+ilc_lvps08,2006,pais,ES,España,De 20 a 29 años,,68.5
+ilc_lvps08,2007,pais,ES,España,De 20 a 29 años,,67.6
+ilc_lvps08,2008,pais,ES,España,De 20 a 29 años,,65.2
+ilc_lvps08,2009,pais,ES,España,De 20 a 29 años,,65.7
+ilc_lvps08,2010,pais,ES,España,De 20 a 29 años,,65.2
+ilc_lvps08,2011,pais,ES,España,De 20 a 29 años,,67.9
+ilc_lvps08,2012,pais,ES,España,De 20 a 29 años,,69.6
+ilc_lvps08,2013,pais,ES,España,De 20 a 29 años,,69.6
+ilc_lvps08,2014,pais,ES,España,De 20 a 29 años,,72.2
+ilc_lvps08,2015,pais,ES,España,De 20 a 29 años,,75.9
+ilc_lvps08,2016,pais,ES,España,De 20 a 29 años,,75.1
+ilc_lvps08,2017,pais,ES,España,De 20 a 29 años,,76.2
+ilc_lvps08,2018,pais,ES,España,De 20 a 29 años,,77.3
+ilc_lvps08,2019,pais,ES,España,De 20 a 29 años,,77.2
+ilc_lvps08,2020,pais,ES,España,De 20 a 29 años,,79.3
+ilc_lvps08,2021,pais,ES,España,De 20 a 29 años,,79
+ilc_lvps08,2022,pais,ES,España,De 20 a 29 años,,81.2
+ilc_lvps08,2023,pais,ES,España,De 20 a 29 años,,79.2
+ilc_lvps08,2024,pais,ES,España,De 20 a 29 años,,80.4
+ilc_lvps08,2025,pais,ES,España,De 20 a 29 años,,82.4
+ilc_lvps08,2004,pais,ES,España,De 25 a 29 años,,48.5
+ilc_lvps08,2005,pais,ES,España,De 25 a 29 años,,56.5
+ilc_lvps08,2006,pais,ES,España,De 25 a 29 años,,54.2
+ilc_lvps08,2007,pais,ES,España,De 25 a 29 años,,53.4
+ilc_lvps08,2008,pais,ES,España,De 25 a 29 años,,51.1
+ilc_lvps08,2009,pais,ES,España,De 25 a 29 años,,51.9
+ilc_lvps08,2010,pais,ES,España,De 25 a 29 años,,50.9
+ilc_lvps08,2011,pais,ES,España,De 25 a 29 años,,54.5
+ilc_lvps08,2012,pais,ES,España,De 25 a 29 años,,55.6
+ilc_lvps08,2013,pais,ES,España,De 25 a 29 años,,53.8
+ilc_lvps08,2014,pais,ES,España,De 25 a 29 años,,58
+ilc_lvps08,2015,pais,ES,España,De 25 a 29 años,,61.3
+ilc_lvps08,2016,pais,ES,España,De 25 a 29 años,,60.5
+ilc_lvps08,2017,pais,ES,España,De 25 a 29 años,,61.7
+ilc_lvps08,2018,pais,ES,España,De 25 a 29 años,,63.4
+ilc_lvps08,2019,pais,ES,España,De 25 a 29 años,,63.7
+ilc_lvps08,2020,pais,ES,España,De 25 a 29 años,,66.1
+ilc_lvps08,2021,pais,ES,España,De 25 a 29 años,,65.9
+ilc_lvps08,2022,pais,ES,España,De 25 a 29 años,,67.2
+ilc_lvps08,2023,pais,ES,España,De 25 a 29 años,,63.9
+ilc_lvps08,2024,pais,ES,España,De 25 a 29 años,,66.6
+ilc_lvps08,2025,pais,ES,España,De 25 a 29 años,,69.8
+ilc_lvps08,2004,pais,ES,España,De 25 a 34 años,,33.2
+ilc_lvps08,2005,pais,ES,España,De 25 a 34 años,,38.7
+ilc_lvps08,2006,pais,ES,España,De 25 a 34 años,,38.7
+ilc_lvps08,2007,pais,ES,España,De 25 a 34 años,,38.9
+ilc_lvps08,2008,pais,ES,España,De 25 a 34 años,,36.6
+ilc_lvps08,2009,pais,ES,España,De 25 a 34 años,,35.5
+ilc_lvps08,2010,pais,ES,España,De 25 a 34 años,,35.1
+ilc_lvps08,2011,pais,ES,España,De 25 a 34 años,,36.6
+ilc_lvps08,2012,pais,ES,España,De 25 a 34 años,,37.2
+ilc_lvps08,2013,pais,ES,España,De 25 a 34 años,,37.4
+ilc_lvps08,2014,pais,ES,España,De 25 a 34 años,,39.6
+ilc_lvps08,2015,pais,ES,España,De 25 a 34 años,,39.1
+ilc_lvps08,2016,pais,ES,España,De 25 a 34 años,,40
+ilc_lvps08,2017,pais,ES,España,De 25 a 34 años,,42.8
+ilc_lvps08,2018,pais,ES,España,De 25 a 34 años,,43.8
+ilc_lvps08,2019,pais,ES,España,De 25 a 34 años,,46.4
+ilc_lvps08,2020,pais,ES,España,De 25 a 34 años,,46.8
+ilc_lvps08,2021,pais,ES,España,De 25 a 34 años,,46
+ilc_lvps08,2022,pais,ES,España,De 25 a 34 años,,46.3
+ilc_lvps08,2023,pais,ES,España,De 25 a 34 años,,45.7
+ilc_lvps08,2024,pais,ES,España,De 25 a 34 años,,48.3
+ilc_lvps08,2025,pais,ES,España,De 25 a 34 años,,50.2

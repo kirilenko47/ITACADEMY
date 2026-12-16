@@ -1,0 +1,120 @@
+tabla,periodo,nivel,codigo,territorio,indicador,valor
+ecapsh,2006,nacional,00,España,Número medio de plazas existentes,13033
+ecapsh,2008,nacional,00,España,Número medio de plazas existentes,13650
+ecapsh,2010,nacional,00,España,Número medio de plazas existentes,15778
+ecapsh,2012,nacional,00,España,Número medio de plazas existentes,16334
+ecapsh,2014,nacional,00,España,Número medio de plazas existentes,16684
+ecapsh,2016,nacional,00,España,Número medio de plazas existentes,19224
+ecapsh,2018,nacional,00,España,Número medio de plazas existentes,20219
+ecapsh,2020,nacional,00,España,Número medio de plazas existentes,20613
+ecapsh,2022,nacional,00,España,Número medio de plazas existentes,26690
+75682,2024,nacional,00,España,Número medio de plazas existentes,39888
+ecapsh,2024,nacional,00,España,Número medio de plazas existentes en centros específicos para inmigrantes,21298
+ecapsh,2006,nacional,00,España,Número medio de plazas ocupadas,10829
+ecapsh,2008,nacional,00,España,Número medio de plazas ocupadas,11844
+ecapsh,2010,nacional,00,España,Número medio de plazas ocupadas,13701
+ecapsh,2012,nacional,00,España,Número medio de plazas ocupadas,14038
+ecapsh,2014,nacional,00,España,Número medio de plazas ocupadas,13645
+ecapsh,2016,nacional,00,España,Número medio de plazas ocupadas,16437
+ecapsh,2018,nacional,00,España,Número medio de plazas ocupadas,18001
+ecapsh,2020,nacional,00,España,Número medio de plazas ocupadas,17772
+ecapsh,2022,nacional,00,España,Número medio de plazas ocupadas,21684
+75682,2024,nacional,00,España,Número medio de plazas ocupadas,34145
+75682,2024,nacional,00,España,Número medio de plazas ocupadas por mujeres,8523
+75682,2024,nacional,00,España,Plazas ocupadas por mujeres sobre total de ocupadas %,25
+75682,2024,nacional,00,España,Ratio de ocupación total %,85.6
+75682,2024,ccaa,01,Andalucía,Número medio de plazas existentes,3029
+75682,2024,ccaa,01,Andalucía,Número medio de plazas ocupadas,2654
+75682,2024,ccaa,01,Andalucía,Número medio de plazas ocupadas por mujeres,691
+75682,2024,ccaa,01,Andalucía,Plazas ocupadas por mujeres sobre total de ocupadas %,26
+75682,2024,ccaa,01,Andalucía,Ratio de ocupación total %,87.6
+75682,2024,ccaa,02,Aragón,Número medio de plazas existentes,1347
+75682,2024,ccaa,02,Aragón,Número medio de plazas ocupadas,1171
+75682,2024,ccaa,02,Aragón,Número medio de plazas ocupadas por mujeres,456
+75682,2024,ccaa,02,Aragón,Plazas ocupadas por mujeres sobre total de ocupadas %,39
+75682,2024,ccaa,02,Aragón,Ratio de ocupación total %,86.9
+75682,2024,ccaa,03,"Asturias, Principado de",Número medio de plazas existentes,1073
+75682,2024,ccaa,03,"Asturias, Principado de",Número medio de plazas ocupadas,973
+75682,2024,ccaa,03,"Asturias, Principado de",Número medio de plazas ocupadas por mujeres,325
+75682,2024,ccaa,03,"Asturias, Principado de",Plazas ocupadas por mujeres sobre total de ocupadas %,33.4
+75682,2024,ccaa,03,"Asturias, Principado de",Ratio de ocupación total %,90.7
+75682,2024,ccaa,04,"Balears, Illes",Número medio de plazas existentes,844
+75682,2024,ccaa,04,"Balears, Illes",Número medio de plazas ocupadas,787
+75682,2024,ccaa,04,"Balears, Illes",Número medio de plazas ocupadas por mujeres,251
+75682,2024,ccaa,04,"Balears, Illes",Plazas ocupadas por mujeres sobre total de ocupadas %,31.8
+75682,2024,ccaa,04,"Balears, Illes",Ratio de ocupación total %,93.2
+75682,2024,ccaa,05,Canarias,Número medio de plazas existentes,4855
+75682,2024,ccaa,05,Canarias,Número medio de plazas ocupadas,3847
+75682,2024,ccaa,05,Canarias,Número medio de plazas ocupadas por mujeres,272
+75682,2024,ccaa,05,Canarias,Plazas ocupadas por mujeres sobre total de ocupadas %,7.1
+75682,2024,ccaa,05,Canarias,Ratio de ocupación total %,79.2
+75682,2024,ccaa,06,Cantabria,Número medio de plazas existentes,213
+75682,2024,ccaa,06,Cantabria,Número medio de plazas ocupadas,175
+75682,2024,ccaa,06,Cantabria,Número medio de plazas ocupadas por mujeres,79
+75682,2024,ccaa,06,Cantabria,Plazas ocupadas por mujeres sobre total de ocupadas %,45.3
+75682,2024,ccaa,06,Cantabria,Ratio de ocupación total %,82.1
+75682,2024,ccaa,07,Castilla y León,Número medio de plazas existentes,2193
+75682,2024,ccaa,07,Castilla y León,Número medio de plazas ocupadas,1825
+75682,2024,ccaa,07,Castilla y León,Número medio de plazas ocupadas por mujeres,522
+75682,2024,ccaa,07,Castilla y León,Plazas ocupadas por mujeres sobre total de ocupadas %,28.6
+75682,2024,ccaa,07,Castilla y León,Ratio de ocupación total %,83.2
+75682,2024,ccaa,08,Castilla - La Mancha,Número medio de plazas existentes,1397
+75682,2024,ccaa,08,Castilla - La Mancha,Número medio de plazas ocupadas,1277
+75682,2024,ccaa,08,Castilla - La Mancha,Número medio de plazas ocupadas por mujeres,330
+75682,2024,ccaa,08,Castilla - La Mancha,Plazas ocupadas por mujeres sobre total de ocupadas %,25.8
+75682,2024,ccaa,08,Castilla - La Mancha,Ratio de ocupación total %,91.4
+75682,2024,ccaa,09,Cataluña,Número medio de plazas existentes,5305
+75682,2024,ccaa,09,Cataluña,Número medio de plazas ocupadas,4447
+75682,2024,ccaa,09,Cataluña,Número medio de plazas ocupadas por mujeres,1437
+75682,2024,ccaa,09,Cataluña,Plazas ocupadas por mujeres sobre total de ocupadas %,32.3
+75682,2024,ccaa,09,Cataluña,Ratio de ocupación total %,83.8
+75682,2024,ccaa,10,Comunitat Valenciana,Número medio de plazas existentes,1312
+75682,2024,ccaa,10,Comunitat Valenciana,Número medio de plazas ocupadas,1222
+75682,2024,ccaa,10,Comunitat Valenciana,Número medio de plazas ocupadas por mujeres,255
+75682,2024,ccaa,10,Comunitat Valenciana,Plazas ocupadas por mujeres sobre total de ocupadas %,20.9
+75682,2024,ccaa,10,Comunitat Valenciana,Ratio de ocupación total %,93.2
+75682,2024,ccaa,11,Extremadura,Número medio de plazas existentes,1291
+75682,2024,ccaa,11,Extremadura,Número medio de plazas ocupadas,1218
+75682,2024,ccaa,11,Extremadura,Número medio de plazas ocupadas por mujeres,101
+75682,2024,ccaa,11,Extremadura,Plazas ocupadas por mujeres sobre total de ocupadas %,8.3
+75682,2024,ccaa,11,Extremadura,Ratio de ocupación total %,94.3
+75682,2024,ccaa,12,Galicia,Número medio de plazas existentes,1649
+75682,2024,ccaa,12,Galicia,Número medio de plazas ocupadas,1410
+75682,2024,ccaa,12,Galicia,Número medio de plazas ocupadas por mujeres,402
+75682,2024,ccaa,12,Galicia,Plazas ocupadas por mujeres sobre total de ocupadas %,28.5
+75682,2024,ccaa,12,Galicia,Ratio de ocupación total %,85.5
+75682,2024,ccaa,13,"Madrid, Comunidad de",Número medio de plazas existentes,4919
+75682,2024,ccaa,13,"Madrid, Comunidad de",Número medio de plazas ocupadas,4407
+75682,2024,ccaa,13,"Madrid, Comunidad de",Número medio de plazas ocupadas por mujeres,823
+75682,2024,ccaa,13,"Madrid, Comunidad de",Plazas ocupadas por mujeres sobre total de ocupadas %,18.7
+75682,2024,ccaa,13,"Madrid, Comunidad de",Ratio de ocupación total %,89.6
+75682,2024,ccaa,14,"Murcia, Región de",Número medio de plazas existentes,2702
+75682,2024,ccaa,14,"Murcia, Región de",Número medio de plazas ocupadas,2354
+75682,2024,ccaa,14,"Murcia, Región de",Número medio de plazas ocupadas por mujeres,449
+75682,2024,ccaa,14,"Murcia, Región de",Plazas ocupadas por mujeres sobre total de ocupadas %,19.1
+75682,2024,ccaa,14,"Murcia, Región de",Ratio de ocupación total %,87.1
+75682,2024,ccaa,15,"Navarra, Comunidad Foral de",Número medio de plazas existentes,790
+75682,2024,ccaa,15,"Navarra, Comunidad Foral de",Número medio de plazas ocupadas,692
+75682,2024,ccaa,15,"Navarra, Comunidad Foral de",Número medio de plazas ocupadas por mujeres,329
+75682,2024,ccaa,15,"Navarra, Comunidad Foral de",Plazas ocupadas por mujeres sobre total de ocupadas %,47.5
+75682,2024,ccaa,15,"Navarra, Comunidad Foral de",Ratio de ocupación total %,87.6
+75682,2024,ccaa,16,País Vasco,Número medio de plazas existentes,5242
+75682,2024,ccaa,16,País Vasco,Número medio de plazas ocupadas,4230
+75682,2024,ccaa,16,País Vasco,Número medio de plazas ocupadas por mujeres,1455
+75682,2024,ccaa,16,País Vasco,Plazas ocupadas por mujeres sobre total de ocupadas %,34.4
+75682,2024,ccaa,16,País Vasco,Ratio de ocupación total %,80.7
+75682,2024,ccaa,17,"Rioja, La",Número medio de plazas existentes,275
+75682,2024,ccaa,17,"Rioja, La",Número medio de plazas ocupadas,186
+75682,2024,ccaa,17,"Rioja, La",Número medio de plazas ocupadas por mujeres,88
+75682,2024,ccaa,17,"Rioja, La",Plazas ocupadas por mujeres sobre total de ocupadas %,47.2
+75682,2024,ccaa,17,"Rioja, La",Ratio de ocupación total %,67.5
+75682,2024,ccaa,18,Ceuta,Número medio de plazas existentes,525
+75682,2024,ccaa,18,Ceuta,Número medio de plazas ocupadas,491
+75682,2024,ccaa,18,Ceuta,Número medio de plazas ocupadas por mujeres,9
+75682,2024,ccaa,18,Ceuta,Plazas ocupadas por mujeres sobre total de ocupadas %,1.8
+75682,2024,ccaa,18,Ceuta,Ratio de ocupación total %,93.4
+75682,2024,ccaa,19,Melilla,Número medio de plazas existentes,932
+75682,2024,ccaa,19,Melilla,Número medio de plazas ocupadas,784
+75682,2024,ccaa,19,Melilla,Número medio de plazas ocupadas por mujeres,253
+75682,2024,ccaa,19,Melilla,Plazas ocupadas por mujeres sobre total de ocupadas %,32.3
+75682,2024,ccaa,19,Melilla,Ratio de ocupación total %,84.1

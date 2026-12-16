@@ -1,0 +1,72 @@
+nivel,codigo,territorio,recintos,anillos,vertices_capa,vertices
+ccaa,01,Andalucía,109,109,51665,1515
+ccaa,02,Aragón,1,3,13733,603
+ccaa,03,"Asturias, Principado de",700,700,46078,6857
+ccaa,04,"Balears, Illes",439,439,101704,4162
+ccaa,05,Canarias,961,961,168293,8445
+ccaa,06,Cantabria,80,82,18083,935
+ccaa,07,Castilla y León,6,7,23853,1162
+ccaa,08,Castilla - La Mancha,2,2,32928,858
+ccaa,09,Cataluña,563,563,126614,5937
+ccaa,10,Comunitat Valenciana,55,55,41642,1034
+ccaa,11,Extremadura,1,1,10835,497
+ccaa,12,Galicia,1762,1762,140997,17284
+ccaa,13,"Madrid, Comunidad de",2,3,20713,352
+ccaa,14,"Murcia, Región de",96,96,40321,1139
+ccaa,15,"Navarra, Comunidad Foral de",3,3,5472,338
+ccaa,16,País Vasco,32,34,18447,724
+ccaa,17,"Rioja, La",1,3,3604,275
+ccaa,18,Ceuta,1,1,2758,14
+ccaa,19,Melilla,1,1,646,12
+provincia,01,Araba/Álava,1,2,4959,284
+provincia,02,Albacete,1,1,11864,250
+provincia,03,Alicante/Alacant,32,32,21959,452
+provincia,04,Almería,91,91,19548,841
+provincia,05,Ávila,1,1,8455,245
+provincia,06,Badajoz,1,1,8789,419
+provincia,07,"Balears, Illes",439,439,101704,4162
+provincia,08,Barcelona,4,7,33611,438
+provincia,09,Burgos,5,7,6717,550
+provincia,10,Cáceres,1,1,7199,320
+provincia,11,Cádiz,18,18,13109,387
+provincia,12,Castellón/Castelló,22,22,12089,421
+provincia,13,Ciudad Real,2,2,6367,311
+provincia,14,Córdoba,2,2,9165,355
+provincia,15,"Coruña, A",1057,1057,90585,10451
+provincia,16,Cuenca,1,1,6417,273
+provincia,17,Girona,533,533,103882,5465
+provincia,18,Granada,2,2,9764,256
+provincia,19,Guadalajara,2,2,9467,328
+provincia,20,Gipuzkoa,11,11,8488,262
+provincia,21,Huelva,1,1,12707,248
+provincia,22,Huesca,1,1,8150,341
+provincia,23,Jaén,1,1,7621,230
+provincia,24,León,1,2,5993,384
+provincia,25,Lleida,2,4,27085,396
+provincia,26,"Rioja, La",1,3,3604,275
+provincia,27,Lugo,31,31,15945,668
+provincia,28,Madrid,2,3,20713,352
+provincia,29,Málaga,1,1,10270,224
+provincia,30,Murcia,96,96,40321,1139
+provincia,31,Navarra,3,3,5472,338
+provincia,32,Ourense,1,1,4797,258
+provincia,33,Asturias,700,700,46078,6857
+provincia,34,Palencia,6,7,3961,342
+provincia,35,"Palmas, Las",118,118,60759,1393
+provincia,36,Pontevedra,676,676,37227,6411
+provincia,37,Salamanca,1,1,4443,272
+provincia,38,Santa Cruz de Tenerife,843,843,107534,7053
+provincia,39,Cantabria,80,82,18083,935
+provincia,40,Segovia,1,1,2675,210
+provincia,41,Sevilla,1,2,10416,387
+provincia,42,Soria,1,1,2859,276
+provincia,43,Tarragona,32,32,22895,499
+provincia,44,Teruel,1,1,6487,341
+provincia,45,Toledo,1,1,11024,349
+provincia,46,Valencia/València,3,3,10430,326
+provincia,47,Valladolid,3,3,3265,315
+provincia,48,Bizkaia,23,24,10273,372
+provincia,49,Zamora,1,1,4492,320
+provincia,50,Zaragoza,1,3,6348,456
+provincia,51,Ceuta,1,1,2758,14
+provincia,52,Melilla,1,1,646,12

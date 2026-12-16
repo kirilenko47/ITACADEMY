@@ -1,0 +1,2554 @@
+tabla,periodo,nivel,codigo,territorio,bandera,valor
+prc_hpi_q,2005T1,agregado,EA21,Zona del euro (21 países),,88.14
+prc_hpi_q,2005T2,agregado,EA21,Zona del euro (21 países),,89.51
+prc_hpi_q,2005T3,agregado,EA21,Zona del euro (21 países),,91.8
+prc_hpi_q,2005T4,agregado,EA21,Zona del euro (21 países),,92.66
+prc_hpi_q,2006T1,agregado,EA21,Zona del euro (21 países),,94.57
+prc_hpi_q,2006T2,agregado,EA21,Zona del euro (21 países),,96.58
+prc_hpi_q,2006T3,agregado,EA21,Zona del euro (21 países),,98.13
+prc_hpi_q,2006T4,agregado,EA21,Zona del euro (21 países),,99.5
+prc_hpi_q,2007T1,agregado,EA21,Zona del euro (21 países),,99.86
+prc_hpi_q,2007T2,agregado,EA21,Zona del euro (21 países),,101.75
+prc_hpi_q,2007T3,agregado,EA21,Zona del euro (21 países),,102.98
+prc_hpi_q,2007T4,agregado,EA21,Zona del euro (21 países),,103.39
+prc_hpi_q,2008T1,agregado,EA21,Zona del euro (21 países),,104.04
+prc_hpi_q,2008T2,agregado,EA21,Zona del euro (21 países),,104.48
+prc_hpi_q,2008T3,agregado,EA21,Zona del euro (21 países),,103.94
+prc_hpi_q,2008T4,agregado,EA21,Zona del euro (21 países),,102.12
+prc_hpi_q,2009T1,agregado,EA21,Zona del euro (21 países),,100.52
+prc_hpi_q,2009T2,agregado,EA21,Zona del euro (21 países),,100.11
+prc_hpi_q,2009T3,agregado,EA21,Zona del euro (21 países),,99.98
+prc_hpi_q,2009T4,agregado,EA21,Zona del euro (21 países),,100.33
+prc_hpi_q,2010T1,agregado,EA21,Zona del euro (21 países),,99.91
+prc_hpi_q,2010T2,agregado,EA21,Zona del euro (21 países),,101.08
+prc_hpi_q,2010T3,agregado,EA21,Zona del euro (21 países),,101.57
+prc_hpi_q,2010T4,agregado,EA21,Zona del euro (21 países),,101.47
+prc_hpi_q,2011T1,agregado,EA21,Zona del euro (21 países),,101.87
+prc_hpi_q,2011T2,agregado,EA21,Zona del euro (21 países),,102.71
+prc_hpi_q,2011T3,agregado,EA21,Zona del euro (21 países),,102.44
+prc_hpi_q,2011T4,agregado,EA21,Zona del euro (21 países),,101.38
+prc_hpi_q,2012T1,agregado,EA21,Zona del euro (21 países),,100.51
+prc_hpi_q,2012T2,agregado,EA21,Zona del euro (21 países),,100.2
+prc_hpi_q,2012T3,agregado,EA21,Zona del euro (21 países),,99.91
+prc_hpi_q,2012T4,agregado,EA21,Zona del euro (21 países),,99.43
+prc_hpi_q,2013T1,agregado,EA21,Zona del euro (21 países),,97.88
+prc_hpi_q,2013T2,agregado,EA21,Zona del euro (21 países),,98.26
+prc_hpi_q,2013T3,agregado,EA21,Zona del euro (21 países),,98.32
+prc_hpi_q,2013T4,agregado,EA21,Zona del euro (21 países),,97.82
+prc_hpi_q,2014T1,agregado,EA21,Zona del euro (21 países),,97.65
+prc_hpi_q,2014T2,agregado,EA21,Zona del euro (21 países),,98.52
+prc_hpi_q,2014T3,agregado,EA21,Zona del euro (21 países),,98.95
+prc_hpi_q,2014T4,agregado,EA21,Zona del euro (21 países),,98.42
+prc_hpi_q,2015T1,agregado,EA21,Zona del euro (21 países),,98.41
+prc_hpi_q,2015T2,agregado,EA21,Zona del euro (21 países),,99.87
+prc_hpi_q,2015T3,agregado,EA21,Zona del euro (21 países),,100.76
+prc_hpi_q,2015T4,agregado,EA21,Zona del euro (21 países),,100.96
+prc_hpi_q,2016T1,agregado,EA21,Zona del euro (21 países),,101.86
+prc_hpi_q,2016T2,agregado,EA21,Zona del euro (21 países),,103.56
+prc_hpi_q,2016T3,agregado,EA21,Zona del euro (21 países),,105.1
+prc_hpi_q,2016T4,agregado,EA21,Zona del euro (21 países),,105.65
+prc_hpi_q,2017T1,agregado,EA21,Zona del euro (21 países),,106.34
+prc_hpi_q,2017T2,agregado,EA21,Zona del euro (21 países),,108
+prc_hpi_q,2017T3,agregado,EA21,Zona del euro (21 países),,109.71
+prc_hpi_q,2017T4,agregado,EA21,Zona del euro (21 países),,110.58
+prc_hpi_q,2018T1,agregado,EA21,Zona del euro (21 países),,111.53
+prc_hpi_q,2018T2,agregado,EA21,Zona del euro (21 países),,113.32
+prc_hpi_q,2018T3,agregado,EA21,Zona del euro (21 países),,115.06
+prc_hpi_q,2018T4,agregado,EA21,Zona del euro (21 países),,115.8
+prc_hpi_q,2019T1,agregado,EA21,Zona del euro (21 países),,116.3
+prc_hpi_q,2019T2,agregado,EA21,Zona del euro (21 países),,118.4
+prc_hpi_q,2019T3,agregado,EA21,Zona del euro (21 países),,120.06
+prc_hpi_q,2019T4,agregado,EA21,Zona del euro (21 países),,121.09
+prc_hpi_q,2020T1,agregado,EA21,Zona del euro (21 países),,122.47
+prc_hpi_q,2020T2,agregado,EA21,Zona del euro (21 países),,124.42
+prc_hpi_q,2020T3,agregado,EA21,Zona del euro (21 países),,126.13
+prc_hpi_q,2020T4,agregado,EA21,Zona del euro (21 países),,127.9
+prc_hpi_q,2021T1,agregado,EA21,Zona del euro (21 países),,129.71
+prc_hpi_q,2021T2,agregado,EA21,Zona del euro (21 países),,133.33
+prc_hpi_q,2021T3,agregado,EA21,Zona del euro (21 países),,137.54
+prc_hpi_q,2021T4,agregado,EA21,Zona del euro (21 países),,140.11
+prc_hpi_q,2022T1,agregado,EA21,Zona del euro (21 países),,142.68
+prc_hpi_q,2022T2,agregado,EA21,Zona del euro (21 países),,145.89
+prc_hpi_q,2022T3,agregado,EA21,Zona del euro (21 países),,147.23
+prc_hpi_q,2022T4,agregado,EA21,Zona del euro (21 países),,144.74
+prc_hpi_q,2023T1,agregado,EA21,Zona del euro (21 países),,143.49
+prc_hpi_q,2023T2,agregado,EA21,Zona del euro (21 países),,143.81
+prc_hpi_q,2023T3,agregado,EA21,Zona del euro (21 países),,144.15
+prc_hpi_q,2023T4,agregado,EA21,Zona del euro (21 países),,143.1
+prc_hpi_q,2024T1,agregado,EA21,Zona del euro (21 países),,143.36
+prc_hpi_q,2024T2,agregado,EA21,Zona del euro (21 países),,146.03
+prc_hpi_q,2024T3,agregado,EA21,Zona del euro (21 países),,148.38
+prc_hpi_q,2024T4,agregado,EA21,Zona del euro (21 países),,149.25
+prc_hpi_q,2025T1,agregado,EA21,Zona del euro (21 países),,151.26
+prc_hpi_q,2025T2,agregado,EA21,Zona del euro (21 países),,153.76
+prc_hpi_q,2025T3,agregado,EA21,Zona del euro (21 países),,156.12
+prc_hpi_q,2025T4,agregado,EA21,Zona del euro (21 países),,156.82
+prc_hpi_q,2026T1,agregado,EA21,Zona del euro (21 países),,158.19
+prc_hpi_q,2026T2,agregado,EA21,Zona del euro (21 países),,159.88
+prc_hpi_q,2005T1,agregado,EU27_2020,Unión Europea (27 países),,83.54
+prc_hpi_q,2005T2,agregado,EU27_2020,Unión Europea (27 países),,84.81
+prc_hpi_q,2005T3,agregado,EU27_2020,Unión Europea (27 países),,86.95
+prc_hpi_q,2005T4,agregado,EU27_2020,Unión Europea (27 países),,88.1
+prc_hpi_q,2006T1,agregado,EU27_2020,Unión Europea (27 países),,90.72
+prc_hpi_q,2006T2,agregado,EU27_2020,Unión Europea (27 países),,92.98
+prc_hpi_q,2006T3,agregado,EU27_2020,Unión Europea (27 países),,95.58
+prc_hpi_q,2006T4,agregado,EU27_2020,Unión Europea (27 países),,97.94
+prc_hpi_q,2007T1,agregado,EU27_2020,Unión Europea (27 países),,99.8
+prc_hpi_q,2007T2,agregado,EU27_2020,Unión Europea (27 países),,102.15
+prc_hpi_q,2007T3,agregado,EU27_2020,Unión Europea (27 países),,103.64
+prc_hpi_q,2007T4,agregado,EU27_2020,Unión Europea (27 países),,103.67
+prc_hpi_q,2008T1,agregado,EU27_2020,Unión Europea (27 países),,104.08
+prc_hpi_q,2008T2,agregado,EU27_2020,Unión Europea (27 países),,104.63
+prc_hpi_q,2008T3,agregado,EU27_2020,Unión Europea (27 países),,103.96
+prc_hpi_q,2008T4,agregado,EU27_2020,Unión Europea (27 países),,102.02
+prc_hpi_q,2009T1,agregado,EU27_2020,Unión Europea (27 países),,100.13
+prc_hpi_q,2009T2,agregado,EU27_2020,Unión Europea (27 países),,99.66
+prc_hpi_q,2009T3,agregado,EU27_2020,Unión Europea (27 países),,99.6
+prc_hpi_q,2009T4,agregado,EU27_2020,Unión Europea (27 países),,99.77
+prc_hpi_q,2010T1,agregado,EU27_2020,Unión Europea (27 países),,99.3
+prc_hpi_q,2010T2,agregado,EU27_2020,Unión Europea (27 países),,100.37
+prc_hpi_q,2010T3,agregado,EU27_2020,Unión Europea (27 países),,100.75
+prc_hpi_q,2010T4,agregado,EU27_2020,Unión Europea (27 países),,100.62
+prc_hpi_q,2011T1,agregado,EU27_2020,Unión Europea (27 países),,100.86
+prc_hpi_q,2011T2,agregado,EU27_2020,Unión Europea (27 países),,101.59
+prc_hpi_q,2011T3,agregado,EU27_2020,Unión Europea (27 países),,101.1
+prc_hpi_q,2011T4,agregado,EU27_2020,Unión Europea (27 países),,99.97
+prc_hpi_q,2012T1,agregado,EU27_2020,Unión Europea (27 países),,99.29
+prc_hpi_q,2012T2,agregado,EU27_2020,Unión Europea (27 países),,99
+prc_hpi_q,2012T3,agregado,EU27_2020,Unión Europea (27 países),,98.61
+prc_hpi_q,2012T4,agregado,EU27_2020,Unión Europea (27 países),,98.12
+prc_hpi_q,2013T1,agregado,EU27_2020,Unión Europea (27 países),,96.84
+prc_hpi_q,2013T2,agregado,EU27_2020,Unión Europea (27 países),,97.25
+prc_hpi_q,2013T3,agregado,EU27_2020,Unión Europea (27 países),,97.29
+prc_hpi_q,2013T4,agregado,EU27_2020,Unión Europea (27 países),,96.86
+prc_hpi_q,2014T1,agregado,EU27_2020,Unión Europea (27 países),,96.87
+prc_hpi_q,2014T2,agregado,EU27_2020,Unión Europea (27 países),,97.85
+prc_hpi_q,2014T3,agregado,EU27_2020,Unión Europea (27 países),,98.28
+prc_hpi_q,2014T4,agregado,EU27_2020,Unión Europea (27 países),,97.99
+prc_hpi_q,2015T1,agregado,EU27_2020,Unión Europea (27 países),,98.27
+prc_hpi_q,2015T2,agregado,EU27_2020,Unión Europea (27 países),,99.83
+prc_hpi_q,2015T3,agregado,EU27_2020,Unión Europea (27 países),,100.81
+prc_hpi_q,2015T4,agregado,EU27_2020,Unión Europea (27 países),,101.09
+prc_hpi_q,2016T1,agregado,EU27_2020,Unión Europea (27 países),,102.01
+prc_hpi_q,2016T2,agregado,EU27_2020,Unión Europea (27 países),,103.75
+prc_hpi_q,2016T3,agregado,EU27_2020,Unión Europea (27 países),,105.36
+prc_hpi_q,2016T4,agregado,EU27_2020,Unión Europea (27 países),,106.11
+prc_hpi_q,2017T1,agregado,EU27_2020,Unión Europea (27 países),,106.89
+prc_hpi_q,2017T2,agregado,EU27_2020,Unión Europea (27 países),,108.76
+prc_hpi_q,2017T3,agregado,EU27_2020,Unión Europea (27 países),,110.39
+prc_hpi_q,2017T4,agregado,EU27_2020,Unión Europea (27 países),,111.19
+prc_hpi_q,2018T1,agregado,EU27_2020,Unión Europea (27 países),,112.27
+prc_hpi_q,2018T2,agregado,EU27_2020,Unión Europea (27 países),,114.23
+prc_hpi_q,2018T3,agregado,EU27_2020,Unión Europea (27 países),,115.93
+prc_hpi_q,2018T4,agregado,EU27_2020,Unión Europea (27 países),,116.81
+prc_hpi_q,2019T1,agregado,EU27_2020,Unión Europea (27 países),,117.59
+prc_hpi_q,2019T2,agregado,EU27_2020,Unión Europea (27 países),,119.78
+prc_hpi_q,2019T3,agregado,EU27_2020,Unión Europea (27 países),,121.54
+prc_hpi_q,2019T4,agregado,EU27_2020,Unión Europea (27 países),,122.7
+prc_hpi_q,2020T1,agregado,EU27_2020,Unión Europea (27 países),,124.44
+prc_hpi_q,2020T2,agregado,EU27_2020,Unión Europea (27 países),,126.28
+prc_hpi_q,2020T3,agregado,EU27_2020,Unión Europea (27 países),,128.05
+prc_hpi_q,2020T4,agregado,EU27_2020,Unión Europea (27 países),,129.81
+prc_hpi_q,2021T1,agregado,EU27_2020,Unión Europea (27 países),,132.12
+prc_hpi_q,2021T2,agregado,EU27_2020,Unión Europea (27 países),,135.99
+prc_hpi_q,2021T3,agregado,EU27_2020,Unión Europea (27 países),,140.21
+prc_hpi_q,2021T4,agregado,EU27_2020,Unión Europea (27 países),,143.17
+prc_hpi_q,2022T1,agregado,EU27_2020,Unión Europea (27 países),,146.22
+prc_hpi_q,2022T2,agregado,EU27_2020,Unión Europea (27 países),,149.59
+prc_hpi_q,2022T3,agregado,EU27_2020,Unión Europea (27 países),,150.9
+prc_hpi_q,2022T4,agregado,EU27_2020,Unión Europea (27 países),,148.73
+prc_hpi_q,2023T1,agregado,EU27_2020,Unión Europea (27 países),,147.58
+prc_hpi_q,2023T2,agregado,EU27_2020,Unión Europea (27 países),,148.18
+prc_hpi_q,2023T3,agregado,EU27_2020,Unión Europea (27 países),,149.13
+prc_hpi_q,2023T4,agregado,EU27_2020,Unión Europea (27 países),,148.85
+prc_hpi_q,2024T1,agregado,EU27_2020,Unión Europea (27 países),,149.78
+prc_hpi_q,2024T2,agregado,EU27_2020,Unión Europea (27 países),,152.65
+prc_hpi_q,2024T3,agregado,EU27_2020,Unión Europea (27 países),,155.05
+prc_hpi_q,2024T4,agregado,EU27_2020,Unión Europea (27 países),,156.19
+prc_hpi_q,2025T1,agregado,EU27_2020,Unión Europea (27 países),,158.45
+prc_hpi_q,2025T2,agregado,EU27_2020,Unión Europea (27 países),,160.95
+prc_hpi_q,2025T3,agregado,EU27_2020,Unión Europea (27 países),,163.54
+prc_hpi_q,2025T4,agregado,EU27_2020,Unión Europea (27 países),,164.62
+prc_hpi_q,2026T1,agregado,EU27_2020,Unión Europea (27 países),,166.51
+prc_hpi_q,2026T2,agregado,EU27_2020,Unión Europea (27 países),,168.56
+prc_hpi_q,2010T1,pais,AT,Austria,,75.05
+prc_hpi_q,2010T2,pais,AT,Austria,,77.21
+prc_hpi_q,2010T3,pais,AT,Austria,,78.19
+prc_hpi_q,2010T4,pais,AT,Austria,,78.84
+prc_hpi_q,2011T1,pais,AT,Austria,,78.96
+prc_hpi_q,2011T2,pais,AT,Austria,,81.28
+prc_hpi_q,2011T3,pais,AT,Austria,,82.59
+prc_hpi_q,2011T4,pais,AT,Austria,,83.06
+prc_hpi_q,2012T1,pais,AT,Austria,,85.3
+prc_hpi_q,2012T2,pais,AT,Austria,,85.44
+prc_hpi_q,2012T3,pais,AT,Austria,,88.71
+prc_hpi_q,2012T4,pais,AT,Austria,,88
+prc_hpi_q,2013T1,pais,AT,Austria,,89.06
+prc_hpi_q,2013T2,pais,AT,Austria,,92.25
+prc_hpi_q,2013T3,pais,AT,Austria,,91.79
+prc_hpi_q,2013T4,pais,AT,Austria,,91.68
+prc_hpi_q,2014T1,pais,AT,Austria,,92.89
+prc_hpi_q,2014T2,pais,AT,Austria,,94.35
+prc_hpi_q,2014T3,pais,AT,Austria,,95.32
+prc_hpi_q,2014T4,pais,AT,Austria,,96.14
+prc_hpi_q,2015T1,pais,AT,Austria,,98.19
+prc_hpi_q,2015T2,pais,AT,Austria,,99.97
+prc_hpi_q,2015T3,pais,AT,Austria,,101.23
+prc_hpi_q,2015T4,pais,AT,Austria,,100.61
+prc_hpi_q,2016T1,pais,AT,Austria,,104.04
+prc_hpi_q,2016T2,pais,AT,Austria,,106.7
+prc_hpi_q,2016T3,pais,AT,Austria,,108.08
+prc_hpi_q,2016T4,pais,AT,Austria,,108
+prc_hpi_q,2017T1,pais,AT,Austria,,109.76
+prc_hpi_q,2017T2,pais,AT,Austria,,112.46
+prc_hpi_q,2017T3,pais,AT,Austria,,113.67
+prc_hpi_q,2017T4,pais,AT,Austria,,112.65
+prc_hpi_q,2018T1,pais,AT,Austria,,115.13
+prc_hpi_q,2018T2,pais,AT,Austria,,118.94
+prc_hpi_q,2018T3,pais,AT,Austria,,120.1
+prc_hpi_q,2018T4,pais,AT,Austria,,121.15
+prc_hpi_q,2019T1,pais,AT,Austria,,121.53
+prc_hpi_q,2019T2,pais,AT,Austria,,125.79
+prc_hpi_q,2019T3,pais,AT,Austria,,127.81
+prc_hpi_q,2019T4,pais,AT,Austria,,128.74
+prc_hpi_q,2020T1,pais,AT,Austria,,131.26
+prc_hpi_q,2020T2,pais,AT,Austria,,134.09
+prc_hpi_q,2020T3,pais,AT,Austria,,138
+prc_hpi_q,2020T4,pais,AT,Austria,,138.71
+prc_hpi_q,2021T1,pais,AT,Austria,,144.08
+prc_hpi_q,2021T2,pais,AT,Austria,,149.12
+prc_hpi_q,2021T3,pais,AT,Austria,,153.52
+prc_hpi_q,2021T4,pais,AT,Austria,,157.34
+prc_hpi_q,2022T1,pais,AT,Austria,,164.63
+prc_hpi_q,2022T2,pais,AT,Austria,,169.43
+prc_hpi_q,2022T3,pais,AT,Austria,,173.59
+prc_hpi_q,2022T4,pais,AT,Austria,,166.32
+prc_hpi_q,2023T1,pais,AT,Austria,,164.35
+prc_hpi_q,2023T2,pais,AT,Austria,,164.68
+prc_hpi_q,2023T3,pais,AT,Austria,,164.29
+prc_hpi_q,2023T4,pais,AT,Austria,,161.4
+prc_hpi_q,2024T1,pais,AT,Austria,,159.54
+prc_hpi_q,2024T2,pais,AT,Austria,,164.34
+prc_hpi_q,2024T3,pais,AT,Austria,,165.13
+prc_hpi_q,2024T4,pais,AT,Austria,,163.23
+prc_hpi_q,2025T1,pais,AT,Austria,,165.17
+prc_hpi_q,2025T2,pais,AT,Austria,,166.95
+prc_hpi_q,2025T3,pais,AT,Austria,,167.87
+prc_hpi_q,2025T4,pais,AT,Austria,,168.24
+prc_hpi_q,2026T1,pais,AT,Austria,,169.8
+prc_hpi_q,2026T2,pais,AT,Austria,p,175.42
+prc_hpi_q,2005T1,pais,BE,Bélgica,,70.03
+prc_hpi_q,2005T2,pais,BE,Bélgica,,71.59
+prc_hpi_q,2005T3,pais,BE,Bélgica,,74.12
+prc_hpi_q,2005T4,pais,BE,Bélgica,,75.65
+prc_hpi_q,2006T1,pais,BE,Bélgica,,77.1
+prc_hpi_q,2006T2,pais,BE,Bélgica,,79.18
+prc_hpi_q,2006T3,pais,BE,Bélgica,,81.54
+prc_hpi_q,2006T4,pais,BE,Bélgica,,82.16
+prc_hpi_q,2007T1,pais,BE,Bélgica,,84.05
+prc_hpi_q,2007T2,pais,BE,Bélgica,,85.75
+prc_hpi_q,2007T3,pais,BE,Bélgica,,87.3
+prc_hpi_q,2007T4,pais,BE,Bélgica,,87.7
+prc_hpi_q,2008T1,pais,BE,Bélgica,,88.51
+prc_hpi_q,2008T2,pais,BE,Bélgica,,89.69
+prc_hpi_q,2008T3,pais,BE,Bélgica,,91.07
+prc_hpi_q,2008T4,pais,BE,Bélgica,,90.52
+prc_hpi_q,2009T1,pais,BE,Bélgica,,89.37
+prc_hpi_q,2009T2,pais,BE,Bélgica,,88.56
+prc_hpi_q,2009T3,pais,BE,Bélgica,,90.61
+prc_hpi_q,2009T4,pais,BE,Bélgica,,89.77
+prc_hpi_q,2010T1,pais,BE,Bélgica,,90.11
+prc_hpi_q,2010T2,pais,BE,Bélgica,,90.83
+prc_hpi_q,2010T3,pais,BE,Bélgica,,92.8
+prc_hpi_q,2010T4,pais,BE,Bélgica,,92.65
+prc_hpi_q,2011T1,pais,BE,Bélgica,,93.51
+prc_hpi_q,2011T2,pais,BE,Bélgica,,94.16
+prc_hpi_q,2011T3,pais,BE,Bélgica,,96.05
+prc_hpi_q,2011T4,pais,BE,Bélgica,,95.79
+prc_hpi_q,2012T1,pais,BE,Bélgica,,96.51
+prc_hpi_q,2012T2,pais,BE,Bélgica,,96.72
+prc_hpi_q,2012T3,pais,BE,Bélgica,,97.77
+prc_hpi_q,2012T4,pais,BE,Bélgica,,97.43
+prc_hpi_q,2013T1,pais,BE,Bélgica,,97.87
+prc_hpi_q,2013T2,pais,BE,Bélgica,,98.34
+prc_hpi_q,2013T3,pais,BE,Bélgica,,99.46
+prc_hpi_q,2013T4,pais,BE,Bélgica,,98.53
+prc_hpi_q,2014T1,pais,BE,Bélgica,,97.43
+prc_hpi_q,2014T2,pais,BE,Bélgica,,97.42
+prc_hpi_q,2014T3,pais,BE,Bélgica,,98.81
+prc_hpi_q,2014T4,pais,BE,Bélgica,,99.2
+prc_hpi_q,2015T1,pais,BE,Bélgica,,97.94
+prc_hpi_q,2015T2,pais,BE,Bélgica,,99.13
+prc_hpi_q,2015T3,pais,BE,Bélgica,,101.49
+prc_hpi_q,2015T4,pais,BE,Bélgica,,101.43
+prc_hpi_q,2016T1,pais,BE,Bélgica,,100.37
+prc_hpi_q,2016T2,pais,BE,Bélgica,,101.42
+prc_hpi_q,2016T3,pais,BE,Bélgica,,103.63
+prc_hpi_q,2016T4,pais,BE,Bélgica,,103.9
+prc_hpi_q,2017T1,pais,BE,Bélgica,,104.36
+prc_hpi_q,2017T2,pais,BE,Bélgica,,104.48
+prc_hpi_q,2017T3,pais,BE,Bélgica,,107.81
+prc_hpi_q,2017T4,pais,BE,Bélgica,,107.14
+prc_hpi_q,2018T1,pais,BE,Bélgica,,107.37
+prc_hpi_q,2018T2,pais,BE,Bélgica,,108.51
+prc_hpi_q,2018T3,pais,BE,Bélgica,,110.64
+prc_hpi_q,2018T4,pais,BE,Bélgica,,110.06
+prc_hpi_q,2019T1,pais,BE,Bélgica,,111
+prc_hpi_q,2019T2,pais,BE,Bélgica,,111.84
+prc_hpi_q,2019T3,pais,BE,Bélgica,,115.37
+prc_hpi_q,2019T4,pais,BE,Bélgica,,114.72
+prc_hpi_q,2020T1,pais,BE,Bélgica,,115.24
+prc_hpi_q,2020T2,pais,BE,Bélgica,,116.61
+prc_hpi_q,2020T3,pais,BE,Bélgica,,119.05
+prc_hpi_q,2020T4,pais,BE,Bélgica,,121.45
+prc_hpi_q,2021T1,pais,BE,Bélgica,,122.41
+prc_hpi_q,2021T2,pais,BE,Bélgica,,124.78
+prc_hpi_q,2021T3,pais,BE,Bélgica,,128.04
+prc_hpi_q,2021T4,pais,BE,Bélgica,,128.62
+prc_hpi_q,2022T1,pais,BE,Bélgica,,130.02
+prc_hpi_q,2022T2,pais,BE,Bélgica,,132.18
+prc_hpi_q,2022T3,pais,BE,Bélgica,,134.96
+prc_hpi_q,2022T4,pais,BE,Bélgica,,134.55
+prc_hpi_q,2023T1,pais,BE,Bélgica,,135.04
+prc_hpi_q,2023T2,pais,BE,Bélgica,,134.55
+prc_hpi_q,2023T3,pais,BE,Bélgica,,136.31
+prc_hpi_q,2023T4,pais,BE,Bélgica,,138.28
+prc_hpi_q,2024T1,pais,BE,Bélgica,,139.36
+prc_hpi_q,2024T2,pais,BE,Bélgica,,138.96
+prc_hpi_q,2024T3,pais,BE,Bélgica,,141.16
+prc_hpi_q,2024T4,pais,BE,Bélgica,,142.18
+prc_hpi_q,2025T1,pais,BE,Bélgica,,143.08
+prc_hpi_q,2025T2,pais,BE,Bélgica,,142.94
+prc_hpi_q,2025T3,pais,BE,Bélgica,,146.32
+prc_hpi_q,2025T4,pais,BE,Bélgica,,147.08
+prc_hpi_q,2026T1,pais,BE,Bélgica,,145.79
+prc_hpi_q,2026T2,pais,BE,Bélgica,p,145.99
+prc_hpi_q,2005T1,pais,BG,Bulgaria,e,76.01
+prc_hpi_q,2005T2,pais,BG,Bulgaria,e,79.26
+prc_hpi_q,2005T3,pais,BG,Bulgaria,e,81.55
+prc_hpi_q,2005T4,pais,BG,Bulgaria,e,83.52
+prc_hpi_q,2006T1,pais,BG,Bulgaria,e,87.47
+prc_hpi_q,2006T2,pais,BG,Bulgaria,e,88.91
+prc_hpi_q,2006T3,pais,BG,Bulgaria,e,92.96
+prc_hpi_q,2006T4,pais,BG,Bulgaria,e,98.09
+prc_hpi_q,2007T1,pais,BG,Bulgaria,e,107.23
+prc_hpi_q,2007T2,pais,BG,Bulgaria,e,112.97
+prc_hpi_q,2007T3,pais,BG,Bulgaria,e,121.42
+prc_hpi_q,2007T4,pais,BG,Bulgaria,e,132.06
+prc_hpi_q,2008T1,pais,BG,Bulgaria,e,141.08
+prc_hpi_q,2008T2,pais,BG,Bulgaria,e,149.36
+prc_hpi_q,2008T3,pais,BG,Bulgaria,e,153.92
+prc_hpi_q,2008T4,pais,BG,Bulgaria,e,147.53
+prc_hpi_q,2009T1,pais,BG,Bulgaria,e,130.77
+prc_hpi_q,2009T2,pais,BG,Bulgaria,,118.17
+prc_hpi_q,2009T3,pais,BG,Bulgaria,,112.62
+prc_hpi_q,2009T4,pais,BG,Bulgaria,,109.58
+prc_hpi_q,2010T1,pais,BG,Bulgaria,,107.18
+prc_hpi_q,2010T2,pais,BG,Bulgaria,,106.52
+prc_hpi_q,2010T3,pais,BG,Bulgaria,,105.38
+prc_hpi_q,2010T4,pais,BG,Bulgaria,,104.15
+prc_hpi_q,2011T1,pais,BG,Bulgaria,,102.03
+prc_hpi_q,2011T2,pais,BG,Bulgaria,,100.23
+prc_hpi_q,2011T3,pais,BG,Bulgaria,,99.54
+prc_hpi_q,2011T4,pais,BG,Bulgaria,,98.1
+prc_hpi_q,2012T1,pais,BG,Bulgaria,,98.23
+prc_hpi_q,2012T2,pais,BG,Bulgaria,,98.67
+prc_hpi_q,2012T3,pais,BG,Bulgaria,,98.57
+prc_hpi_q,2012T4,pais,BG,Bulgaria,,96.82
+prc_hpi_q,2013T1,pais,BG,Bulgaria,,96
+prc_hpi_q,2013T2,pais,BG,Bulgaria,,96.48
+prc_hpi_q,2013T3,pais,BG,Bulgaria,,95.52
+prc_hpi_q,2013T4,pais,BG,Bulgaria,,95.66
+prc_hpi_q,2014T1,pais,BG,Bulgaria,,96.66
+prc_hpi_q,2014T2,pais,BG,Bulgaria,,96.97
+prc_hpi_q,2014T3,pais,BG,Bulgaria,,97.21
+prc_hpi_q,2014T4,pais,BG,Bulgaria,,98.32
+prc_hpi_q,2015T1,pais,BG,Bulgaria,b,98.85
+prc_hpi_q,2015T2,pais,BG,Bulgaria,,99.71
+prc_hpi_q,2015T3,pais,BG,Bulgaria,,99.21
+prc_hpi_q,2015T4,pais,BG,Bulgaria,,102.23
+prc_hpi_q,2016T1,pais,BG,Bulgaria,,103.38
+prc_hpi_q,2016T2,pais,BG,Bulgaria,,106.24
+prc_hpi_q,2016T3,pais,BG,Bulgaria,,107.94
+prc_hpi_q,2016T4,pais,BG,Bulgaria,,110.52
+prc_hpi_q,2017T1,pais,BG,Bulgaria,,112.66
+prc_hpi_q,2017T2,pais,BG,Bulgaria,,115.37
+prc_hpi_q,2017T3,pais,BG,Bulgaria,,117.62
+prc_hpi_q,2017T4,pais,BG,Bulgaria,,119.53
+prc_hpi_q,2018T1,pais,BG,Bulgaria,,120.65
+prc_hpi_q,2018T2,pais,BG,Bulgaria,,124.03
+prc_hpi_q,2018T3,pais,BG,Bulgaria,,124.99
+prc_hpi_q,2018T4,pais,BG,Bulgaria,,126.15
+prc_hpi_q,2019T1,pais,BG,Bulgaria,,129.45
+prc_hpi_q,2019T2,pais,BG,Bulgaria,,130.26
+prc_hpi_q,2019T3,pais,BG,Bulgaria,,131.97
+prc_hpi_q,2019T4,pais,BG,Bulgaria,,133.99
+prc_hpi_q,2020T1,pais,BG,Bulgaria,,135.54
+prc_hpi_q,2020T2,pais,BG,Bulgaria,,134.07
+prc_hpi_q,2020T3,pais,BG,Bulgaria,,138.81
+prc_hpi_q,2020T4,pais,BG,Bulgaria,,141.23
+prc_hpi_q,2021T1,pais,BG,Bulgaria,,145.72
+prc_hpi_q,2021T2,pais,BG,Bulgaria,,146.23
+prc_hpi_q,2021T3,pais,BG,Bulgaria,,150.9
+prc_hpi_q,2021T4,pais,BG,Bulgaria,,154.48
+prc_hpi_q,2022T1,pais,BG,Bulgaria,b,162.52
+prc_hpi_q,2022T2,pais,BG,Bulgaria,,167.58
+prc_hpi_q,2022T3,pais,BG,Bulgaria,,174.43
+prc_hpi_q,2022T4,pais,BG,Bulgaria,,175.14
+prc_hpi_q,2023T1,pais,BG,Bulgaria,,177.93
+prc_hpi_q,2023T2,pais,BG,Bulgaria,,185.5
+prc_hpi_q,2023T3,pais,BG,Bulgaria,,190.48
+prc_hpi_q,2023T4,pais,BG,Bulgaria,,192.78
+prc_hpi_q,2024T1,pais,BG,Bulgaria,,206.42
+prc_hpi_q,2024T2,pais,BG,Bulgaria,,213.53
+prc_hpi_q,2024T3,pais,BG,Bulgaria,,221.91
+prc_hpi_q,2024T4,pais,BG,Bulgaria,,228
+prc_hpi_q,2025T1,pais,BG,Bulgaria,,237.55
+prc_hpi_q,2025T2,pais,BG,Bulgaria,,246.65
+prc_hpi_q,2025T3,pais,BG,Bulgaria,,256.01
+prc_hpi_q,2025T4,pais,BG,Bulgaria,,256.71
+prc_hpi_q,2026T1,pais,BG,Bulgaria,,272.63
+prc_hpi_q,2026T2,pais,BG,Bulgaria,p,284.8
+prc_hpi_q,2005T1,pais,CY,Chipre,,93.41
+prc_hpi_q,2005T2,pais,CY,Chipre,,95.38
+prc_hpi_q,2005T3,pais,CY,Chipre,,98.79
+prc_hpi_q,2005T4,pais,CY,Chipre,,100.64
+prc_hpi_q,2006T1,pais,CY,Chipre,,103.04
+prc_hpi_q,2006T2,pais,CY,Chipre,,106.44
+prc_hpi_q,2006T3,pais,CY,Chipre,,110.64
+prc_hpi_q,2006T4,pais,CY,Chipre,,114.16
+prc_hpi_q,2007T1,pais,CY,Chipre,,116.41
+prc_hpi_q,2007T2,pais,CY,Chipre,,119.71
+prc_hpi_q,2007T3,pais,CY,Chipre,,124.05
+prc_hpi_q,2007T4,pais,CY,Chipre,,125.11
+prc_hpi_q,2008T1,pais,CY,Chipre,,129.59
+prc_hpi_q,2008T2,pais,CY,Chipre,,130.42
+prc_hpi_q,2008T3,pais,CY,Chipre,,128.69
+prc_hpi_q,2008T4,pais,CY,Chipre,,123.96
+prc_hpi_q,2009T1,pais,CY,Chipre,,122.4
+prc_hpi_q,2009T2,pais,CY,Chipre,,121.17
+prc_hpi_q,2009T3,pais,CY,Chipre,,119.19
+prc_hpi_q,2009T4,pais,CY,Chipre,,116.27
+prc_hpi_q,2010T1,pais,CY,Chipre,,114.37
+prc_hpi_q,2010T2,pais,CY,Chipre,,112.79
+prc_hpi_q,2010T3,pais,CY,Chipre,,112.39
+prc_hpi_q,2010T4,pais,CY,Chipre,,112.05
+prc_hpi_q,2011T1,pais,CY,Chipre,,111.56
+prc_hpi_q,2011T2,pais,CY,Chipre,,113.99
+prc_hpi_q,2011T3,pais,CY,Chipre,,111.22
+prc_hpi_q,2011T4,pais,CY,Chipre,,107.6
+prc_hpi_q,2012T1,pais,CY,Chipre,,106.4
+prc_hpi_q,2012T2,pais,CY,Chipre,,106.02
+prc_hpi_q,2012T3,pais,CY,Chipre,,110.14
+prc_hpi_q,2012T4,pais,CY,Chipre,,108.22
+prc_hpi_q,2013T1,pais,CY,Chipre,,104.54
+prc_hpi_q,2013T2,pais,CY,Chipre,,104.77
+prc_hpi_q,2013T3,pais,CY,Chipre,,103.05
+prc_hpi_q,2013T4,pais,CY,Chipre,,100.78
+prc_hpi_q,2014T1,pais,CY,Chipre,,98.08
+prc_hpi_q,2014T2,pais,CY,Chipre,,103.55
+prc_hpi_q,2014T3,pais,CY,Chipre,,102.7
+prc_hpi_q,2014T4,pais,CY,Chipre,,101.56
+prc_hpi_q,2015T1,pais,CY,Chipre,b,97.52
+prc_hpi_q,2015T2,pais,CY,Chipre,,100.59
+prc_hpi_q,2015T3,pais,CY,Chipre,,102.49
+prc_hpi_q,2015T4,pais,CY,Chipre,,99.4
+prc_hpi_q,2016T1,pais,CY,Chipre,,96.27
+prc_hpi_q,2016T2,pais,CY,Chipre,,96.59
+prc_hpi_q,2016T3,pais,CY,Chipre,,101.84
+prc_hpi_q,2016T4,pais,CY,Chipre,,104.59
+prc_hpi_q,2017T1,pais,CY,Chipre,,100.02
+prc_hpi_q,2017T2,pais,CY,Chipre,,106.32
+prc_hpi_q,2017T3,pais,CY,Chipre,,106.5
+prc_hpi_q,2017T4,pais,CY,Chipre,,105.08
+prc_hpi_q,2018T1,pais,CY,Chipre,,102.43
+prc_hpi_q,2018T2,pais,CY,Chipre,,100.34
+prc_hpi_q,2018T3,pais,CY,Chipre,,105.05
+prc_hpi_q,2018T4,pais,CY,Chipre,,104.51
+prc_hpi_q,2019T1,pais,CY,Chipre,,110.15
+prc_hpi_q,2019T2,pais,CY,Chipre,,115.86
+prc_hpi_q,2019T3,pais,CY,Chipre,,110.85
+prc_hpi_q,2019T4,pais,CY,Chipre,,109.95
+prc_hpi_q,2020T1,pais,CY,Chipre,,115.55
+prc_hpi_q,2020T2,pais,CY,Chipre,,118.83
+prc_hpi_q,2020T3,pais,CY,Chipre,,115.51
+prc_hpi_q,2020T4,pais,CY,Chipre,,120.06
+prc_hpi_q,2021T1,pais,CY,Chipre,,110.02
+prc_hpi_q,2021T2,pais,CY,Chipre,,116.01
+prc_hpi_q,2021T3,pais,CY,Chipre,,120.59
+prc_hpi_q,2021T4,pais,CY,Chipre,,116.19
+prc_hpi_q,2022T1,pais,CY,Chipre,,117.59
+prc_hpi_q,2022T2,pais,CY,Chipre,,120.21
+prc_hpi_q,2022T3,pais,CY,Chipre,,130.94
+prc_hpi_q,2022T4,pais,CY,Chipre,,124.14
+prc_hpi_q,2023T1,pais,CY,Chipre,,131.69
+prc_hpi_q,2023T2,pais,CY,Chipre,,132.2
+prc_hpi_q,2023T3,pais,CY,Chipre,,136.52
+prc_hpi_q,2023T4,pais,CY,Chipre,,137.98
+prc_hpi_q,2024T1,pais,CY,Chipre,,143.52
+prc_hpi_q,2024T2,pais,CY,Chipre,,143.34
+prc_hpi_q,2024T3,pais,CY,Chipre,,146.76
+prc_hpi_q,2024T4,pais,CY,Chipre,,144.2
+prc_hpi_q,2025T1,pais,CY,Chipre,,150.25
+prc_hpi_q,2025T2,pais,CY,Chipre,,147.48
+prc_hpi_q,2025T3,pais,CY,Chipre,,152.93
+prc_hpi_q,2025T4,pais,CY,Chipre,,152.91
+prc_hpi_q,2026T1,pais,CY,Chipre,,155.34
+prc_hpi_q,2026T2,pais,CY,Chipre,,159.13
+prc_hpi_q,2008T1,pais,CZ,Chequia,,97.2
+prc_hpi_q,2008T2,pais,CZ,Chequia,,101.2
+prc_hpi_q,2008T3,pais,CZ,Chequia,,102.7
+prc_hpi_q,2008T4,pais,CZ,Chequia,,102.1
+prc_hpi_q,2009T1,pais,CZ,Chequia,,99.9
+prc_hpi_q,2009T2,pais,CZ,Chequia,,96.7
+prc_hpi_q,2009T3,pais,CZ,Chequia,,95.9
+prc_hpi_q,2009T4,pais,CZ,Chequia,,95.2
+prc_hpi_q,2010T1,pais,CZ,Chequia,,95.2
+prc_hpi_q,2010T2,pais,CZ,Chequia,,95.4
+prc_hpi_q,2010T3,pais,CZ,Chequia,,95.1
+prc_hpi_q,2010T4,pais,CZ,Chequia,,95.2
+prc_hpi_q,2011T1,pais,CZ,Chequia,,95.4
+prc_hpi_q,2011T2,pais,CZ,Chequia,,95.9
+prc_hpi_q,2011T3,pais,CZ,Chequia,,95.3
+prc_hpi_q,2011T4,pais,CZ,Chequia,,94.4
+prc_hpi_q,2012T1,pais,CZ,Chequia,,93.9
+prc_hpi_q,2012T2,pais,CZ,Chequia,,94
+prc_hpi_q,2012T3,pais,CZ,Chequia,,93.8
+prc_hpi_q,2012T4,pais,CZ,Chequia,,93.7
+prc_hpi_q,2013T1,pais,CZ,Chequia,,93.6
+prc_hpi_q,2013T2,pais,CZ,Chequia,,94.1
+prc_hpi_q,2013T3,pais,CZ,Chequia,,94
+prc_hpi_q,2013T4,pais,CZ,Chequia,,93.8
+prc_hpi_q,2014T1,pais,CZ,Chequia,,95
+prc_hpi_q,2014T2,pais,CZ,Chequia,,95.8
+prc_hpi_q,2014T3,pais,CZ,Chequia,,96.6
+prc_hpi_q,2014T4,pais,CZ,Chequia,,97.3
+prc_hpi_q,2015T1,pais,CZ,Chequia,,98.3
+prc_hpi_q,2015T2,pais,CZ,Chequia,,99.4
+prc_hpi_q,2015T3,pais,CZ,Chequia,,100.6
+prc_hpi_q,2015T4,pais,CZ,Chequia,,101.7
+prc_hpi_q,2016T1,pais,CZ,Chequia,,103
+prc_hpi_q,2016T2,pais,CZ,Chequia,,105.1
+prc_hpi_q,2016T3,pais,CZ,Chequia,,107.7
+prc_hpi_q,2016T4,pais,CZ,Chequia,,112.8
+prc_hpi_q,2017T1,pais,CZ,Chequia,,116.2
+prc_hpi_q,2017T2,pais,CZ,Chequia,,119.1
+prc_hpi_q,2017T3,pais,CZ,Chequia,,121.2
+prc_hpi_q,2017T4,pais,CZ,Chequia,,122.3
+prc_hpi_q,2018T1,pais,CZ,Chequia,,125
+prc_hpi_q,2018T2,pais,CZ,Chequia,,128.7
+prc_hpi_q,2018T3,pais,CZ,Chequia,,131.9
+prc_hpi_q,2018T4,pais,CZ,Chequia,,134.4
+prc_hpi_q,2019T1,pais,CZ,Chequia,,137.2
+prc_hpi_q,2019T2,pais,CZ,Chequia,,140.6
+prc_hpi_q,2019T3,pais,CZ,Chequia,,143.4
+prc_hpi_q,2019T4,pais,CZ,Chequia,,146.4
+prc_hpi_q,2020T1,pais,CZ,Chequia,,149
+prc_hpi_q,2020T2,pais,CZ,Chequia,,151.5
+prc_hpi_q,2020T3,pais,CZ,Chequia,,155.4
+prc_hpi_q,2020T4,pais,CZ,Chequia,,159.5
+prc_hpi_q,2021T1,pais,CZ,Chequia,,168.9
+prc_hpi_q,2021T2,pais,CZ,Chequia,,177.6
+prc_hpi_q,2021T3,pais,CZ,Chequia,,189.8
+prc_hpi_q,2021T4,pais,CZ,Chequia,,200.6
+prc_hpi_q,2022T1,pais,CZ,Chequia,,210
+prc_hpi_q,2022T2,pais,CZ,Chequia,,217.2
+prc_hpi_q,2022T3,pais,CZ,Chequia,,219.4
+prc_hpi_q,2022T4,pais,CZ,Chequia,,214.5
+prc_hpi_q,2023T1,pais,CZ,Chequia,,211.8
+prc_hpi_q,2023T2,pais,CZ,Chequia,,211
+prc_hpi_q,2023T3,pais,CZ,Chequia,,211.7
+prc_hpi_q,2023T4,pais,CZ,Chequia,,212.3
+prc_hpi_q,2024T1,pais,CZ,Chequia,,214.3
+prc_hpi_q,2024T2,pais,CZ,Chequia,,219.9
+prc_hpi_q,2024T3,pais,CZ,Chequia,,224.7
+prc_hpi_q,2024T4,pais,CZ,Chequia,,230.2
+prc_hpi_q,2025T1,pais,CZ,Chequia,,235.6
+prc_hpi_q,2025T2,pais,CZ,Chequia,,243
+prc_hpi_q,2025T3,pais,CZ,Chequia,,249
+prc_hpi_q,2025T4,pais,CZ,Chequia,,254.1
+prc_hpi_q,2026T1,pais,CZ,Chequia,,259.3
+prc_hpi_q,2026T2,pais,CZ,Chequia,,263.9
+prc_hpi_q,2005T1,pais,DE,Alemania,,84.2
+prc_hpi_q,2005T2,pais,DE,Alemania,,82.7
+prc_hpi_q,2005T3,pais,DE,Alemania,,84.4
+prc_hpi_q,2005T4,pais,DE,Alemania,,82
+prc_hpi_q,2006T1,pais,DE,Alemania,,83.2
+prc_hpi_q,2006T2,pais,DE,Alemania,,83.5
+prc_hpi_q,2006T3,pais,DE,Alemania,,82.3
+prc_hpi_q,2006T4,pais,DE,Alemania,,83
+prc_hpi_q,2007T1,pais,DE,Alemania,,80
+prc_hpi_q,2007T2,pais,DE,Alemania,,81.7
+prc_hpi_q,2007T3,pais,DE,Alemania,,81.6
+prc_hpi_q,2007T4,pais,DE,Alemania,,81.6
+prc_hpi_q,2008T1,pais,DE,Alemania,,82.8
+prc_hpi_q,2008T2,pais,DE,Alemania,,83.1
+prc_hpi_q,2008T3,pais,DE,Alemania,,81.6
+prc_hpi_q,2008T4,pais,DE,Alemania,,81.8
+prc_hpi_q,2009T1,pais,DE,Alemania,,81.8
+prc_hpi_q,2009T2,pais,DE,Alemania,,83.1
+prc_hpi_q,2009T3,pais,DE,Alemania,,83
+prc_hpi_q,2009T4,pais,DE,Alemania,,84.2
+prc_hpi_q,2010T1,pais,DE,Alemania,,83
+prc_hpi_q,2010T2,pais,DE,Alemania,,84.3
+prc_hpi_q,2010T3,pais,DE,Alemania,,84.4
+prc_hpi_q,2010T4,pais,DE,Alemania,,83.7
+prc_hpi_q,2011T1,pais,DE,Alemania,,86.1
+prc_hpi_q,2011T2,pais,DE,Alemania,,87.1
+prc_hpi_q,2011T3,pais,DE,Alemania,,86.7
+prc_hpi_q,2011T4,pais,DE,Alemania,,87.3
+prc_hpi_q,2012T1,pais,DE,Alemania,,88
+prc_hpi_q,2012T2,pais,DE,Alemania,,89.1
+prc_hpi_q,2012T3,pais,DE,Alemania,,90.4
+prc_hpi_q,2012T4,pais,DE,Alemania,,91.6
+prc_hpi_q,2013T1,pais,DE,Alemania,,91.3
+prc_hpi_q,2013T2,pais,DE,Alemania,,93.1
+prc_hpi_q,2013T3,pais,DE,Alemania,,92.9
+prc_hpi_q,2013T4,pais,DE,Alemania,,93
+prc_hpi_q,2014T1,pais,DE,Alemania,,93.8
+prc_hpi_q,2014T2,pais,DE,Alemania,,95.7
+prc_hpi_q,2014T3,pais,DE,Alemania,,96.2
+prc_hpi_q,2014T4,pais,DE,Alemania,,96.2
+prc_hpi_q,2015T1,pais,DE,Alemania,,97.8
+prc_hpi_q,2015T2,pais,DE,Alemania,,99.9
+prc_hpi_q,2015T3,pais,DE,Alemania,,100.4
+prc_hpi_q,2015T4,pais,DE,Alemania,,101.8
+prc_hpi_q,2016T1,pais,DE,Alemania,,103.9
+prc_hpi_q,2016T2,pais,DE,Alemania,,106.9
+prc_hpi_q,2016T3,pais,DE,Alemania,,108.8
+prc_hpi_q,2016T4,pais,DE,Alemania,,110.4
+prc_hpi_q,2017T1,pais,DE,Alemania,,110.9
+prc_hpi_q,2017T2,pais,DE,Alemania,,113.1
+prc_hpi_q,2017T3,pais,DE,Alemania,,115
+prc_hpi_q,2017T4,pais,DE,Alemania,,117.3
+prc_hpi_q,2018T1,pais,DE,Alemania,,118.3
+prc_hpi_q,2018T2,pais,DE,Alemania,,120.6
+prc_hpi_q,2018T3,pais,DE,Alemania,,123.1
+prc_hpi_q,2018T4,pais,DE,Alemania,,124.6
+prc_hpi_q,2019T1,pais,DE,Alemania,,124.6
+prc_hpi_q,2019T2,pais,DE,Alemania,,127.8
+prc_hpi_q,2019T3,pais,DE,Alemania,,129.6
+prc_hpi_q,2019T4,pais,DE,Alemania,,132.7
+prc_hpi_q,2020T1,pais,DE,Alemania,,133.8
+prc_hpi_q,2020T2,pais,DE,Alemania,,136.2
+prc_hpi_q,2020T3,pais,DE,Alemania,,140.3
+prc_hpi_q,2020T4,pais,DE,Alemania,,144.3
+prc_hpi_q,2021T1,pais,DE,Alemania,,146.3
+prc_hpi_q,2021T2,pais,DE,Alemania,,151.8
+prc_hpi_q,2021T3,pais,DE,Alemania,,158.2
+prc_hpi_q,2021T4,pais,DE,Alemania,,162.5
+prc_hpi_q,2022T1,pais,DE,Alemania,,164.1
+prc_hpi_q,2022T2,pais,DE,Alemania,,167.4
+prc_hpi_q,2022T3,pais,DE,Alemania,,166.3
+prc_hpi_q,2022T4,pais,DE,Alemania,,158.5
+prc_hpi_q,2023T1,pais,DE,Alemania,,153.7
+prc_hpi_q,2023T2,pais,DE,Alemania,,151.6
+prc_hpi_q,2023T3,pais,DE,Alemania,,149.3
+prc_hpi_q,2023T4,pais,DE,Alemania,,146.4
+prc_hpi_q,2024T1,pais,DE,Alemania,,145.8
+prc_hpi_q,2024T2,pais,DE,Alemania,,147.8
+prc_hpi_q,2024T3,pais,DE,Alemania,,149
+prc_hpi_q,2024T4,pais,DE,Alemania,,149.2
+prc_hpi_q,2025T1,pais,DE,Alemania,,151.3
+prc_hpi_q,2025T2,pais,DE,Alemania,,152.6
+prc_hpi_q,2025T3,pais,DE,Alemania,,153.7
+prc_hpi_q,2025T4,pais,DE,Alemania,,153
+prc_hpi_q,2026T1,pais,DE,Alemania,p,153.1
+prc_hpi_q,2026T2,pais,DE,Alemania,p,153.5
+prc_hpi_q,2005T1,pais,DK,Dinamarca,,75.46
+prc_hpi_q,2005T2,pais,DK,Dinamarca,,79.43
+prc_hpi_q,2005T3,pais,DK,Dinamarca,,85.52
+prc_hpi_q,2005T4,pais,DK,Dinamarca,,91.15
+prc_hpi_q,2006T1,pais,DK,Dinamarca,,97.64
+prc_hpi_q,2006T2,pais,DK,Dinamarca,,103.6
+prc_hpi_q,2006T3,pais,DK,Dinamarca,,105.63
+prc_hpi_q,2006T4,pais,DK,Dinamarca,,104.54
+prc_hpi_q,2007T1,pais,DK,Dinamarca,,104.98
+prc_hpi_q,2007T2,pais,DK,Dinamarca,,106.38
+prc_hpi_q,2007T3,pais,DK,Dinamarca,,106.55
+prc_hpi_q,2007T4,pais,DK,Dinamarca,,104.56
+prc_hpi_q,2008T1,pais,DK,Dinamarca,,103.21
+prc_hpi_q,2008T2,pais,DK,Dinamarca,,103.51
+prc_hpi_q,2008T3,pais,DK,Dinamarca,,100.87
+prc_hpi_q,2008T4,pais,DK,Dinamarca,,93.01
+prc_hpi_q,2009T1,pais,DK,Dinamarca,,87.12
+prc_hpi_q,2009T2,pais,DK,Dinamarca,,88.16
+prc_hpi_q,2009T3,pais,DK,Dinamarca,,88.86
+prc_hpi_q,2009T4,pais,DK,Dinamarca,,88.52
+prc_hpi_q,2010T1,pais,DK,Dinamarca,,89.09
+prc_hpi_q,2010T2,pais,DK,Dinamarca,,90.97
+prc_hpi_q,2010T3,pais,DK,Dinamarca,,91.71
+prc_hpi_q,2010T4,pais,DK,Dinamarca,,90.75
+prc_hpi_q,2011T1,pais,DK,Dinamarca,,89.88
+prc_hpi_q,2011T2,pais,DK,Dinamarca,,91.91
+prc_hpi_q,2011T3,pais,DK,Dinamarca,,88.87
+prc_hpi_q,2011T4,pais,DK,Dinamarca,,85.71
+prc_hpi_q,2012T1,pais,DK,Dinamarca,,85.72
+prc_hpi_q,2012T2,pais,DK,Dinamarca,,86.97
+prc_hpi_q,2012T3,pais,DK,Dinamarca,,87.24
+prc_hpi_q,2012T4,pais,DK,Dinamarca,,86.84
+prc_hpi_q,2013T1,pais,DK,Dinamarca,,88.02
+prc_hpi_q,2013T2,pais,DK,Dinamarca,,91.17
+prc_hpi_q,2013T3,pais,DK,Dinamarca,,91.21
+prc_hpi_q,2013T4,pais,DK,Dinamarca,,89.95
+prc_hpi_q,2014T1,pais,DK,Dinamarca,,91.22
+prc_hpi_q,2014T2,pais,DK,Dinamarca,,94.69
+prc_hpi_q,2014T3,pais,DK,Dinamarca,,94.21
+prc_hpi_q,2014T4,pais,DK,Dinamarca,,93.83
+prc_hpi_q,2015T1,pais,DK,Dinamarca,,94.52
+prc_hpi_q,2015T2,pais,DK,Dinamarca,,100.15
+prc_hpi_q,2015T3,pais,DK,Dinamarca,,102.58
+prc_hpi_q,2015T4,pais,DK,Dinamarca,,102.75
+prc_hpi_q,2016T1,pais,DK,Dinamarca,,99.3
+prc_hpi_q,2016T2,pais,DK,Dinamarca,,104.22
+prc_hpi_q,2016T3,pais,DK,Dinamarca,,107.65
+prc_hpi_q,2016T4,pais,DK,Dinamarca,,107.06
+prc_hpi_q,2017T1,pais,DK,Dinamarca,,105.29
+prc_hpi_q,2017T2,pais,DK,Dinamarca,,109.77
+prc_hpi_q,2017T3,pais,DK,Dinamarca,,112.31
+prc_hpi_q,2017T4,pais,DK,Dinamarca,,111.61
+prc_hpi_q,2018T1,pais,DK,Dinamarca,,111.6
+prc_hpi_q,2018T2,pais,DK,Dinamarca,,115.88
+prc_hpi_q,2018T3,pais,DK,Dinamarca,,116.13
+prc_hpi_q,2018T4,pais,DK,Dinamarca,,114.73
+prc_hpi_q,2019T1,pais,DK,Dinamarca,,114.86
+prc_hpi_q,2019T2,pais,DK,Dinamarca,,117.44
+prc_hpi_q,2019T3,pais,DK,Dinamarca,,118.71
+prc_hpi_q,2019T4,pais,DK,Dinamarca,,117.5
+prc_hpi_q,2020T1,pais,DK,Dinamarca,,118.27
+prc_hpi_q,2020T2,pais,DK,Dinamarca,,120.79
+prc_hpi_q,2020T3,pais,DK,Dinamarca,,123.65
+prc_hpi_q,2020T4,pais,DK,Dinamarca,,125.98
+prc_hpi_q,2021T1,pais,DK,Dinamarca,,129.02
+prc_hpi_q,2021T2,pais,DK,Dinamarca,,136.23
+prc_hpi_q,2021T3,pais,DK,Dinamarca,,139.81
+prc_hpi_q,2021T4,pais,DK,Dinamarca,,140.05
+prc_hpi_q,2022T1,pais,DK,Dinamarca,,141.46
+prc_hpi_q,2022T2,pais,DK,Dinamarca,,143.98
+prc_hpi_q,2022T3,pais,DK,Dinamarca,,144.43
+prc_hpi_q,2022T4,pais,DK,Dinamarca,,141.05
+prc_hpi_q,2023T1,pais,DK,Dinamarca,,135.19
+prc_hpi_q,2023T2,pais,DK,Dinamarca,,135.73
+prc_hpi_q,2023T3,pais,DK,Dinamarca,,138.13
+prc_hpi_q,2023T4,pais,DK,Dinamarca,,140.32
+prc_hpi_q,2024T1,pais,DK,Dinamarca,,136.71
+prc_hpi_q,2024T2,pais,DK,Dinamarca,,141
+prc_hpi_q,2024T3,pais,DK,Dinamarca,,145.33
+prc_hpi_q,2024T4,pais,DK,Dinamarca,,145.63
+prc_hpi_q,2025T1,pais,DK,Dinamarca,,148.78
+prc_hpi_q,2025T2,pais,DK,Dinamarca,,151.32
+prc_hpi_q,2025T3,pais,DK,Dinamarca,,154.55
+prc_hpi_q,2025T4,pais,DK,Dinamarca,,156.71
+prc_hpi_q,2026T1,pais,DK,Dinamarca,,161.05
+prc_hpi_q,2026T2,pais,DK,Dinamarca,,165.56
+prc_hpi_q,2005T1,pais,EE,Estonia,,50.59
+prc_hpi_q,2005T2,pais,EE,Estonia,,57.07
+prc_hpi_q,2005T3,pais,EE,Estonia,,60.25
+prc_hpi_q,2005T4,pais,EE,Estonia,,68.14
+prc_hpi_q,2006T1,pais,EE,Estonia,,77.03
+prc_hpi_q,2006T2,pais,EE,Estonia,,84.82
+prc_hpi_q,2006T3,pais,EE,Estonia,,90.76
+prc_hpi_q,2006T4,pais,EE,Estonia,,100.27
+prc_hpi_q,2007T1,pais,EE,Estonia,,103.53
+prc_hpi_q,2007T2,pais,EE,Estonia,,110.16
+prc_hpi_q,2007T3,pais,EE,Estonia,,107
+prc_hpi_q,2007T4,pais,EE,Estonia,,105.46
+prc_hpi_q,2008T1,pais,EE,Estonia,,102.22
+prc_hpi_q,2008T2,pais,EE,Estonia,,99.17
+prc_hpi_q,2008T3,pais,EE,Estonia,,99.04
+prc_hpi_q,2008T4,pais,EE,Estonia,,84.74
+prc_hpi_q,2009T1,pais,EE,Estonia,,66.51
+prc_hpi_q,2009T2,pais,EE,Estonia,,61.83
+prc_hpi_q,2009T3,pais,EE,Estonia,,57.25
+prc_hpi_q,2009T4,pais,EE,Estonia,,56.27
+prc_hpi_q,2010T1,pais,EE,Estonia,,62.84
+prc_hpi_q,2010T2,pais,EE,Estonia,,63.42
+prc_hpi_q,2010T3,pais,EE,Estonia,,65.82
+prc_hpi_q,2010T4,pais,EE,Estonia,,63.51
+prc_hpi_q,2011T1,pais,EE,Estonia,,67.03
+prc_hpi_q,2011T2,pais,EE,Estonia,,68.98
+prc_hpi_q,2011T3,pais,EE,Estonia,,70.29
+prc_hpi_q,2011T4,pais,EE,Estonia,,70.98
+prc_hpi_q,2012T1,pais,EE,Estonia,,71.91
+prc_hpi_q,2012T2,pais,EE,Estonia,,74.27
+prc_hpi_q,2012T3,pais,EE,Estonia,,76.17
+prc_hpi_q,2012T4,pais,EE,Estonia,,75.13
+prc_hpi_q,2013T1,pais,EE,Estonia,,77.45
+prc_hpi_q,2013T2,pais,EE,Estonia,,80.3
+prc_hpi_q,2013T3,pais,EE,Estonia,,84.6
+prc_hpi_q,2013T4,pais,EE,Estonia,,86.82
+prc_hpi_q,2014T1,pais,EE,Estonia,,91.01
+prc_hpi_q,2014T2,pais,EE,Estonia,,91.98
+prc_hpi_q,2014T3,pais,EE,Estonia,,95.77
+prc_hpi_q,2014T4,pais,EE,Estonia,,95.57
+prc_hpi_q,2015T1,pais,EE,Estonia,,98.31
+prc_hpi_q,2015T2,pais,EE,Estonia,,101.6
+prc_hpi_q,2015T3,pais,EE,Estonia,,99.63
+prc_hpi_q,2015T4,pais,EE,Estonia,,100.46
+prc_hpi_q,2016T1,pais,EE,Estonia,,100.32
+prc_hpi_q,2016T2,pais,EE,Estonia,,103.47
+prc_hpi_q,2016T3,pais,EE,Estonia,,106.98
+prc_hpi_q,2016T4,pais,EE,Estonia,,108.21
+prc_hpi_q,2017T1,pais,EE,Estonia,,108.08
+prc_hpi_q,2017T2,pais,EE,Estonia,,108.42
+prc_hpi_q,2017T3,pais,EE,Estonia,,112.06
+prc_hpi_q,2017T4,pais,EE,Estonia,,113.49
+prc_hpi_q,2018T1,pais,EE,Estonia,,115.17
+prc_hpi_q,2018T2,pais,EE,Estonia,,116.43
+prc_hpi_q,2018T3,pais,EE,Estonia,,116.71
+prc_hpi_q,2018T4,pais,EE,Estonia,,119.96
+prc_hpi_q,2019T1,pais,EE,Estonia,,121.99
+prc_hpi_q,2019T2,pais,EE,Estonia,,123.14
+prc_hpi_q,2019T3,pais,EE,Estonia,,126.16
+prc_hpi_q,2019T4,pais,EE,Estonia,,129.79
+prc_hpi_q,2020T1,pais,EE,Estonia,,135.98
+prc_hpi_q,2020T2,pais,EE,Estonia,,128.1
+prc_hpi_q,2020T3,pais,EE,Estonia,,131.08
+prc_hpi_q,2020T4,pais,EE,Estonia,,136.01
+prc_hpi_q,2021T1,pais,EE,Estonia,,144.93
+prc_hpi_q,2021T2,pais,EE,Estonia,,148.69
+prc_hpi_q,2021T3,pais,EE,Estonia,,153.71
+prc_hpi_q,2021T4,pais,EE,Estonia,,163.78
+prc_hpi_q,2022T1,pais,EE,Estonia,,175.37
+prc_hpi_q,2022T2,pais,EE,Estonia,,189.36
+prc_hpi_q,2022T3,pais,EE,Estonia,,190.94
+prc_hpi_q,2022T4,pais,EE,Estonia,,191.38
+prc_hpi_q,2023T1,pais,EE,Estonia,,191.43
+prc_hpi_q,2023T2,pais,EE,Estonia,,198.79
+prc_hpi_q,2023T3,pais,EE,Estonia,,198.26
+prc_hpi_q,2023T4,pais,EE,Estonia,,202.4
+prc_hpi_q,2024T1,pais,EE,Estonia,,206.38
+prc_hpi_q,2024T2,pais,EE,Estonia,,212.1
+prc_hpi_q,2024T3,pais,EE,Estonia,,211.03
+prc_hpi_q,2024T4,pais,EE,Estonia,,209.64
+prc_hpi_q,2025T1,pais,EE,Estonia,,215.9
+prc_hpi_q,2025T2,pais,EE,Estonia,,223.74
+prc_hpi_q,2025T3,pais,EE,Estonia,,221.98
+prc_hpi_q,2025T4,pais,EE,Estonia,,221.27
+prc_hpi_q,2026T1,pais,EE,Estonia,,228.72
+prc_hpi_q,2026T2,pais,EE,Estonia,,236.72
+prc_hpi_q,2005T4,pais,ES,España,,123.7
+prc_hpi_q,2006T1,pais,ES,España,,128.3
+prc_hpi_q,2006T2,pais,ES,España,,133.79
+prc_hpi_q,2006T3,pais,ES,España,,138.16
+prc_hpi_q,2006T4,pais,ES,España,,141.74
+prc_hpi_q,2007T1,pais,ES,España,,145.14
+prc_hpi_q,2007T2,pais,ES,España,,149.29
+prc_hpi_q,2007T3,pais,ES,España,,150.9
+prc_hpi_q,2007T4,pais,ES,España,,149.82
+prc_hpi_q,2008T1,pais,ES,España,,149.27
+prc_hpi_q,2008T2,pais,ES,España,,148.88
+prc_hpi_q,2008T3,pais,ES,España,,146.51
+prc_hpi_q,2008T4,pais,ES,España,,141.99
+prc_hpi_q,2009T1,pais,ES,España,,138.2
+prc_hpi_q,2009T2,pais,ES,España,,137.58
+prc_hpi_q,2009T3,pais,ES,España,,136.33
+prc_hpi_q,2009T4,pais,ES,España,,135.78
+prc_hpi_q,2010T1,pais,ES,España,,134.08
+prc_hpi_q,2010T2,pais,ES,España,,136.26
+prc_hpi_q,2010T3,pais,ES,España,,134.01
+prc_hpi_q,2010T4,pais,ES,España,,133.86
+prc_hpi_q,2011T1,pais,ES,España,,129.31
+prc_hpi_q,2011T2,pais,ES,España,,127.76
+prc_hpi_q,2011T3,pais,ES,España,,123.2
+prc_hpi_q,2011T4,pais,ES,España,,116.8
+prc_hpi_q,2012T1,pais,ES,España,,110.97
+prc_hpi_q,2012T2,pais,ES,España,,107.37
+prc_hpi_q,2012T3,pais,ES,España,,103.36
+prc_hpi_q,2012T4,pais,ES,España,,101.91
+prc_hpi_q,2013T1,pais,ES,España,,96.75
+prc_hpi_q,2013T2,pais,ES,España,,95.98
+prc_hpi_q,2013T3,pais,ES,España,,96.72
+prc_hpi_q,2013T4,pais,ES,España,,95.5
+prc_hpi_q,2014T1,pais,ES,España,,95.2
+prc_hpi_q,2014T2,pais,ES,España,,96.78
+prc_hpi_q,2014T3,pais,ES,España,,96.99
+prc_hpi_q,2014T4,pais,ES,España,,97.18
+prc_hpi_q,2015T1,pais,ES,España,,96.67
+prc_hpi_q,2015T2,pais,ES,España,,100.67
+prc_hpi_q,2015T3,pais,ES,España,,101.34
+prc_hpi_q,2015T4,pais,ES,España,,101.31
+prc_hpi_q,2016T1,pais,ES,España,,102.74
+prc_hpi_q,2016T2,pais,ES,España,,104.55
+prc_hpi_q,2016T3,pais,ES,España,,105.41
+prc_hpi_q,2016T4,pais,ES,España,,105.78
+prc_hpi_q,2017T1,pais,ES,España,,108.2
+prc_hpi_q,2017T2,pais,ES,España,,110.39
+prc_hpi_q,2017T3,pais,ES,España,,112.43
+prc_hpi_q,2017T4,pais,ES,España,,113.39
+prc_hpi_q,2018T1,pais,ES,España,,114.96
+prc_hpi_q,2018T2,pais,ES,España,,117.9
+prc_hpi_q,2018T3,pais,ES,España,,120.48
+prc_hpi_q,2018T4,pais,ES,España,,120.97
+prc_hpi_q,2019T1,pais,ES,España,,122.88
+prc_hpi_q,2019T2,pais,ES,España,,124.27
+prc_hpi_q,2019T3,pais,ES,España,,126.26
+prc_hpi_q,2019T4,pais,ES,España,,125.44
+prc_hpi_q,2020T1,pais,ES,España,,126.92
+prc_hpi_q,2020T2,pais,ES,España,,126.98
+prc_hpi_q,2020T3,pais,ES,España,,128.56
+prc_hpi_q,2020T4,pais,ES,España,,127.55
+prc_hpi_q,2021T1,pais,ES,España,,128.12
+prc_hpi_q,2021T2,pais,ES,España,,131.15
+prc_hpi_q,2021T3,pais,ES,España,,133.92
+prc_hpi_q,2021T4,pais,ES,España,,135.58
+prc_hpi_q,2022T1,pais,ES,España,,139.05
+prc_hpi_q,2022T2,pais,ES,España,,141.71
+prc_hpi_q,2022T3,pais,ES,España,,144.15
+prc_hpi_q,2022T4,pais,ES,España,,142.99
+prc_hpi_q,2023T1,pais,ES,España,,143.98
+prc_hpi_q,2023T2,pais,ES,España,,146.97
+prc_hpi_q,2023T3,pais,ES,España,,150.68
+prc_hpi_q,2023T4,pais,ES,España,,149.13
+prc_hpi_q,2024T1,pais,ES,España,,153.18
+prc_hpi_q,2024T2,pais,ES,España,,158.63
+prc_hpi_q,2024T3,pais,ES,España,,163.12
+prc_hpi_q,2024T4,pais,ES,España,,166.07
+prc_hpi_q,2025T1,pais,ES,España,,172
+prc_hpi_q,2025T2,pais,ES,España,,178.89
+prc_hpi_q,2025T3,pais,ES,España,,184.06
+prc_hpi_q,2025T4,pais,ES,España,,187.45
+prc_hpi_q,2026T1,pais,ES,España,,194.06
+prc_hpi_q,2026T2,pais,ES,España,,200.6
+prc_hpi_q,2005T1,pais,FI,Finlandia,,73.62
+prc_hpi_q,2005T2,pais,FI,Finlandia,,75.74
+prc_hpi_q,2005T3,pais,FI,Finlandia,,76.97
+prc_hpi_q,2005T4,pais,FI,Finlandia,,78.67
+prc_hpi_q,2006T1,pais,FI,Finlandia,,79.6
+prc_hpi_q,2006T2,pais,FI,Finlandia,,81.41
+prc_hpi_q,2006T3,pais,FI,Finlandia,,81.98
+prc_hpi_q,2006T4,pais,FI,Finlandia,,83.23
+prc_hpi_q,2007T1,pais,FI,Finlandia,,85.08
+prc_hpi_q,2007T2,pais,FI,Finlandia,,86.56
+prc_hpi_q,2007T3,pais,FI,Finlandia,,86.82
+prc_hpi_q,2007T4,pais,FI,Finlandia,,87
+prc_hpi_q,2008T1,pais,FI,Finlandia,,87.88
+prc_hpi_q,2008T2,pais,FI,Finlandia,,88.65
+prc_hpi_q,2008T3,pais,FI,Finlandia,,87.52
+prc_hpi_q,2008T4,pais,FI,Finlandia,,84.19
+prc_hpi_q,2009T1,pais,FI,Finlandia,,86.17
+prc_hpi_q,2009T2,pais,FI,Finlandia,,87.53
+prc_hpi_q,2009T3,pais,FI,Finlandia,,88.85
+prc_hpi_q,2009T4,pais,FI,Finlandia,,90.7
+prc_hpi_q,2010T1,pais,FI,Finlandia,,92.75
+prc_hpi_q,2010T2,pais,FI,Finlandia,,93.56
+prc_hpi_q,2010T3,pais,FI,Finlandia,,94.62
+prc_hpi_q,2010T4,pais,FI,Finlandia,,94.6
+prc_hpi_q,2011T1,pais,FI,Finlandia,,95.84
+prc_hpi_q,2011T2,pais,FI,Finlandia,,97.55
+prc_hpi_q,2011T3,pais,FI,Finlandia,,97.31
+prc_hpi_q,2011T4,pais,FI,Finlandia,,96.76
+prc_hpi_q,2012T1,pais,FI,Finlandia,,98.39
+prc_hpi_q,2012T2,pais,FI,Finlandia,,99.44
+prc_hpi_q,2012T3,pais,FI,Finlandia,,99.36
+prc_hpi_q,2012T4,pais,FI,Finlandia,,99.63
+prc_hpi_q,2013T1,pais,FI,Finlandia,,100.26
+prc_hpi_q,2013T2,pais,FI,Finlandia,,100.68
+prc_hpi_q,2013T3,pais,FI,Finlandia,,100.54
+prc_hpi_q,2013T4,pais,FI,Finlandia,,99.93
+prc_hpi_q,2014T1,pais,FI,Finlandia,,100.06
+prc_hpi_q,2014T2,pais,FI,Finlandia,,100.47
+prc_hpi_q,2014T3,pais,FI,Finlandia,,100.03
+prc_hpi_q,2014T4,pais,FI,Finlandia,,99.42
+prc_hpi_q,2015T1,pais,FI,Finlandia,,99.49
+prc_hpi_q,2015T2,pais,FI,Finlandia,,100.43
+prc_hpi_q,2015T3,pais,FI,Finlandia,,100.28
+prc_hpi_q,2015T4,pais,FI,Finlandia,,99.8
+prc_hpi_q,2016T1,pais,FI,Finlandia,,100.52
+prc_hpi_q,2016T2,pais,FI,Finlandia,,101.61
+prc_hpi_q,2016T3,pais,FI,Finlandia,,101.93
+prc_hpi_q,2016T4,pais,FI,Finlandia,,101.08
+prc_hpi_q,2017T1,pais,FI,Finlandia,,101.7
+prc_hpi_q,2017T2,pais,FI,Finlandia,,103.22
+prc_hpi_q,2017T3,pais,FI,Finlandia,,102.51
+prc_hpi_q,2017T4,pais,FI,Finlandia,,102.12
+prc_hpi_q,2018T1,pais,FI,Finlandia,,102.74
+prc_hpi_q,2018T2,pais,FI,Finlandia,,103.96
+prc_hpi_q,2018T3,pais,FI,Finlandia,,103.49
+prc_hpi_q,2018T4,pais,FI,Finlandia,,103.15
+prc_hpi_q,2019T1,pais,FI,Finlandia,,103.09
+prc_hpi_q,2019T2,pais,FI,Finlandia,,104.68
+prc_hpi_q,2019T3,pais,FI,Finlandia,,104.02
+prc_hpi_q,2019T4,pais,FI,Finlandia,,103.29
+prc_hpi_q,2020T1,pais,FI,Finlandia,,104.28
+prc_hpi_q,2020T2,pais,FI,Finlandia,,105.36
+prc_hpi_q,2020T3,pais,FI,Finlandia,,105.79
+prc_hpi_q,2020T4,pais,FI,Finlandia,,106.95
+prc_hpi_q,2021T1,pais,FI,Finlandia,,108.58
+prc_hpi_q,2021T2,pais,FI,Finlandia,,111.19
+prc_hpi_q,2021T3,pais,FI,Finlandia,,110.93
+prc_hpi_q,2021T4,pais,FI,Finlandia,,111.12
+prc_hpi_q,2022T1,pais,FI,Finlandia,,111.85
+prc_hpi_q,2022T2,pais,FI,Finlandia,,113.46
+prc_hpi_q,2022T3,pais,FI,Finlandia,,112.24
+prc_hpi_q,2022T4,pais,FI,Finlandia,,108.51
+prc_hpi_q,2023T1,pais,FI,Finlandia,,105.75
+prc_hpi_q,2023T2,pais,FI,Finlandia,,106.58
+prc_hpi_q,2023T3,pais,FI,Finlandia,,103.51
+prc_hpi_q,2023T4,pais,FI,Finlandia,,102.48
+prc_hpi_q,2024T1,pais,FI,Finlandia,,101.5
+prc_hpi_q,2024T2,pais,FI,Finlandia,,101.85
+prc_hpi_q,2024T3,pais,FI,Finlandia,,101.45
+prc_hpi_q,2024T4,pais,FI,Finlandia,,100.59
+prc_hpi_q,2025T1,pais,FI,Finlandia,,99.19
+prc_hpi_q,2025T2,pais,FI,Finlandia,,100.2
+prc_hpi_q,2025T3,pais,FI,Finlandia,,98.7
+prc_hpi_q,2025T4,pais,FI,Finlandia,,98.02
+prc_hpi_q,2026T1,pais,FI,Finlandia,,97.19
+prc_hpi_q,2026T2,pais,FI,Finlandia,p,97.5
+prc_hpi_q,2005T1,pais,FR,Francia,,79.81
+prc_hpi_q,2005T2,pais,FR,Francia,,83.19
+prc_hpi_q,2005T3,pais,FR,Francia,,87.1
+prc_hpi_q,2005T4,pais,FR,Francia,,88.77
+prc_hpi_q,2006T1,pais,FR,Francia,,90.75
+prc_hpi_q,2006T2,pais,FR,Francia,,93.57
+prc_hpi_q,2006T3,pais,FR,Francia,,96.46
+prc_hpi_q,2006T4,pais,FR,Francia,,97.26
+prc_hpi_q,2007T1,pais,FR,Francia,,98.02
+prc_hpi_q,2007T2,pais,FR,Francia,,99.74
+prc_hpi_q,2007T3,pais,FR,Francia,,101.95
+prc_hpi_q,2007T4,pais,FR,Francia,,102.57
+prc_hpi_q,2008T1,pais,FR,Francia,,101.95
+prc_hpi_q,2008T2,pais,FR,Francia,,102.35
+prc_hpi_q,2008T3,pais,FR,Francia,,102.57
+prc_hpi_q,2008T4,pais,FR,Francia,,99.19
+prc_hpi_q,2009T1,pais,FR,Francia,,95.5
+prc_hpi_q,2009T2,pais,FR,Francia,,94.16
+prc_hpi_q,2009T3,pais,FR,Francia,,95.68
+prc_hpi_q,2009T4,pais,FR,Francia,,95.95
+prc_hpi_q,2010T1,pais,FR,Francia,,96.66
+prc_hpi_q,2010T2,pais,FR,Francia,,98.6
+prc_hpi_q,2010T3,pais,FR,Francia,,101.26
+prc_hpi_q,2010T4,pais,FR,Francia,,102.45
+prc_hpi_q,2011T1,pais,FR,Francia,,103.13
+prc_hpi_q,2011T2,pais,FR,Francia,,105.14
+prc_hpi_q,2011T3,pais,FR,Francia,,107.28
+prc_hpi_q,2011T4,pais,FR,Francia,,106.28
+prc_hpi_q,2012T1,pais,FR,Francia,,104.87
+prc_hpi_q,2012T2,pais,FR,Francia,,104.94
+prc_hpi_q,2012T3,pais,FR,Francia,,105.61
+prc_hpi_q,2012T4,pais,FR,Francia,,104.1
+prc_hpi_q,2013T1,pais,FR,Francia,,102.83
+prc_hpi_q,2013T2,pais,FR,Francia,,102.73
+prc_hpi_q,2013T3,pais,FR,Francia,,103.64
+prc_hpi_q,2013T4,pais,FR,Francia,,102.52
+prc_hpi_q,2014T1,pais,FR,Francia,,101.33
+prc_hpi_q,2014T2,pais,FR,Francia,,101.53
+prc_hpi_q,2014T3,pais,FR,Francia,,102.29
+prc_hpi_q,2014T4,pais,FR,Francia,,100.28
+prc_hpi_q,2015T1,pais,FR,Francia,,99.38
+prc_hpi_q,2015T2,pais,FR,Francia,,99.55
+prc_hpi_q,2015T3,pais,FR,Francia,,100.92
+prc_hpi_q,2015T4,pais,FR,Francia,,100.15
+prc_hpi_q,2016T1,pais,FR,Francia,,99.73
+prc_hpi_q,2016T2,pais,FR,Francia,,100.24
+prc_hpi_q,2016T3,pais,FR,Francia,,102.36
+prc_hpi_q,2016T4,pais,FR,Francia,,101.84
+prc_hpi_q,2017T1,pais,FR,Francia,,102.53
+prc_hpi_q,2017T2,pais,FR,Francia,,103.53
+prc_hpi_q,2017T3,pais,FR,Francia,,105.65
+prc_hpi_q,2017T4,pais,FR,Francia,,105.24
+prc_hpi_q,2018T1,pais,FR,Francia,,105.51
+prc_hpi_q,2018T2,pais,FR,Francia,,106.42
+prc_hpi_q,2018T3,pais,FR,Francia,,108.65
+prc_hpi_q,2018T4,pais,FR,Francia,,108.58
+prc_hpi_q,2019T1,pais,FR,Francia,,108.55
+prc_hpi_q,2019T2,pais,FR,Francia,,109.85
+prc_hpi_q,2019T3,pais,FR,Francia,,112.33
+prc_hpi_q,2019T4,pais,FR,Francia,,112.69
+prc_hpi_q,2020T1,pais,FR,Francia,,113.87
+prc_hpi_q,2020T2,pais,FR,Francia,,115.52
+prc_hpi_q,2020T3,pais,FR,Francia,,117.8
+prc_hpi_q,2020T4,pais,FR,Francia,,119.27
+prc_hpi_q,2021T1,pais,FR,Francia,,120.22
+prc_hpi_q,2021T2,pais,FR,Francia,,122.53
+prc_hpi_q,2021T3,pais,FR,Francia,,126.24
+prc_hpi_q,2021T4,pais,FR,Francia,,127.52
+prc_hpi_q,2022T1,pais,FR,Francia,,128.6
+prc_hpi_q,2022T2,pais,FR,Francia,,130.83
+prc_hpi_q,2022T3,pais,FR,Francia,,134.34
+prc_hpi_q,2022T4,pais,FR,Francia,,133.5
+prc_hpi_q,2023T1,pais,FR,Francia,,132.32
+prc_hpi_q,2023T2,pais,FR,Francia,,131.72
+prc_hpi_q,2023T3,pais,FR,Francia,,132.25
+prc_hpi_q,2023T4,pais,FR,Francia,,128.73
+prc_hpi_q,2024T1,pais,FR,Francia,,125.96
+prc_hpi_q,2024T2,pais,FR,Francia,,125.68
+prc_hpi_q,2024T3,pais,FR,Francia,,127.64
+prc_hpi_q,2024T4,pais,FR,Francia,,126.28
+prc_hpi_q,2025T1,pais,FR,Francia,,126.54
+prc_hpi_q,2025T2,pais,FR,Francia,,126.54
+prc_hpi_q,2025T3,pais,FR,Francia,,128.48
+prc_hpi_q,2025T4,pais,FR,Francia,,127.46
+prc_hpi_q,2026T1,pais,FR,Francia,,126.56
+prc_hpi_q,2026T2,pais,FR,Francia,p,125.54
+prc_hpi_q,2007T4,pais,HR,Croacia,,124.77
+prc_hpi_q,2008T1,pais,HR,Croacia,,123.49
+prc_hpi_q,2008T2,pais,HR,Croacia,,124.22
+prc_hpi_q,2008T3,pais,HR,Croacia,,126.51
+prc_hpi_q,2008T4,pais,HR,Croacia,,123.23
+prc_hpi_q,2009T1,pais,HR,Croacia,,122.73
+prc_hpi_q,2009T2,pais,HR,Croacia,,118.47
+prc_hpi_q,2009T3,pais,HR,Croacia,,116.32
+prc_hpi_q,2009T4,pais,HR,Croacia,,114.34
+prc_hpi_q,2010T1,pais,HR,Croacia,,112.08
+prc_hpi_q,2010T2,pais,HR,Croacia,,110.54
+prc_hpi_q,2010T3,pais,HR,Croacia,,109.63
+prc_hpi_q,2010T4,pais,HR,Croacia,,109.78
+prc_hpi_q,2011T1,pais,HR,Croacia,,108.82
+prc_hpi_q,2011T2,pais,HR,Croacia,,110.42
+prc_hpi_q,2011T3,pais,HR,Croacia,,111.22
+prc_hpi_q,2011T4,pais,HR,Croacia,,111.86
+prc_hpi_q,2012T1,pais,HR,Croacia,,111.2
+prc_hpi_q,2012T2,pais,HR,Croacia,,109.66
+prc_hpi_q,2012T3,pais,HR,Croacia,,108.94
+prc_hpi_q,2012T4,pais,HR,Croacia,,105.37
+prc_hpi_q,2013T1,pais,HR,Croacia,,105
+prc_hpi_q,2013T2,pais,HR,Croacia,,104.49
+prc_hpi_q,2013T3,pais,HR,Croacia,,104.68
+prc_hpi_q,2013T4,pais,HR,Croacia,,103.48
+prc_hpi_q,2014T1,pais,HR,Croacia,,102.88
+prc_hpi_q,2014T2,pais,HR,Croacia,,103.73
+prc_hpi_q,2014T3,pais,HR,Croacia,,102.83
+prc_hpi_q,2014T4,pais,HR,Croacia,,101.93
+prc_hpi_q,2015T1,pais,HR,Croacia,,101.08
+prc_hpi_q,2015T2,pais,HR,Croacia,,99.19
+prc_hpi_q,2015T3,pais,HR,Croacia,,99.8
+prc_hpi_q,2015T4,pais,HR,Croacia,,99.94
+prc_hpi_q,2016T1,pais,HR,Croacia,,101.24
+prc_hpi_q,2016T2,pais,HR,Croacia,,100.5
+prc_hpi_q,2016T3,pais,HR,Croacia,,101.47
+prc_hpi_q,2016T4,pais,HR,Croacia,,100.93
+prc_hpi_q,2017T1,pais,HR,Croacia,,101.06
+prc_hpi_q,2017T2,pais,HR,Croacia,,104.75
+prc_hpi_q,2017T3,pais,HR,Croacia,,105.38
+prc_hpi_q,2017T4,pais,HR,Croacia,,108.76
+prc_hpi_q,2018T1,pais,HR,Croacia,,109.86
+prc_hpi_q,2018T2,pais,HR,Croacia,,109.92
+prc_hpi_q,2018T3,pais,HR,Croacia,,113.13
+prc_hpi_q,2018T4,pais,HR,Croacia,,114.29
+prc_hpi_q,2019T1,pais,HR,Croacia,,118.53
+prc_hpi_q,2019T2,pais,HR,Croacia,,121.17
+prc_hpi_q,2019T3,pais,HR,Croacia,,121.83
+prc_hpi_q,2019T4,pais,HR,Croacia,,125.03
+prc_hpi_q,2020T1,pais,HR,Croacia,,128.49
+prc_hpi_q,2020T2,pais,HR,Croacia,,130.77
+prc_hpi_q,2020T3,pais,HR,Croacia,,130.12
+prc_hpi_q,2020T4,pais,HR,Croacia,,132.93
+prc_hpi_q,2021T1,pais,HR,Croacia,,134.65
+prc_hpi_q,2021T2,pais,HR,Croacia,,139.42
+prc_hpi_q,2021T3,pais,HR,Croacia,,141.86
+prc_hpi_q,2021T4,pais,HR,Croacia,,145.54
+prc_hpi_q,2022T1,pais,HR,Croacia,,153.12
+prc_hpi_q,2022T2,pais,HR,Croacia,,158.52
+prc_hpi_q,2022T3,pais,HR,Croacia,,162.86
+prc_hpi_q,2022T4,pais,HR,Croacia,,170.23
+prc_hpi_q,2023T1,pais,HR,Croacia,,174.41
+prc_hpi_q,2023T2,pais,HR,Croacia,,180.6
+prc_hpi_q,2023T3,pais,HR,Croacia,,180.57
+prc_hpi_q,2023T4,pais,HR,Croacia,,186.92
+prc_hpi_q,2024T1,pais,HR,Croacia,,189.95
+prc_hpi_q,2024T2,pais,HR,Croacia,,198.65
+prc_hpi_q,2024T3,pais,HR,Croacia,,203.54
+prc_hpi_q,2024T4,pais,HR,Croacia,,205.61
+prc_hpi_q,2025T1,pais,HR,Croacia,,215.27
+prc_hpi_q,2025T2,pais,HR,Croacia,,224.14
+prc_hpi_q,2025T3,pais,HR,Croacia,,230.67
+prc_hpi_q,2025T4,pais,HR,Croacia,,238.27
+prc_hpi_q,2026T1,pais,HR,Croacia,,246.07
+prc_hpi_q,2026T2,pais,HR,Croacia,p,252.62
+prc_hpi_q,2007T1,pais,HU,Hungría,,95.04
+prc_hpi_q,2007T2,pais,HU,Hungría,,97.35
+prc_hpi_q,2007T3,pais,HU,Hungría,,101.2
+prc_hpi_q,2007T4,pais,HU,Hungría,,102.05
+prc_hpi_q,2008T1,pais,HU,Hungría,,100.55
+prc_hpi_q,2008T2,pais,HU,Hungría,,101.9
+prc_hpi_q,2008T3,pais,HU,Hungría,,102.29
+prc_hpi_q,2008T4,pais,HU,Hungría,,100.29
+prc_hpi_q,2009T1,pais,HU,Hungría,,99.69
+prc_hpi_q,2009T2,pais,HU,Hungría,,96.65
+prc_hpi_q,2009T3,pais,HU,Hungría,,95.05
+prc_hpi_q,2009T4,pais,HU,Hungría,,92.42
+prc_hpi_q,2010T1,pais,HU,Hungría,,94.69
+prc_hpi_q,2010T2,pais,HU,Hungría,,94.21
+prc_hpi_q,2010T3,pais,HU,Hungría,,93.75
+prc_hpi_q,2010T4,pais,HU,Hungría,,91.99
+prc_hpi_q,2011T1,pais,HU,Hungría,,91.73
+prc_hpi_q,2011T2,pais,HU,Hungría,,90.97
+prc_hpi_q,2011T3,pais,HU,Hungría,,89.75
+prc_hpi_q,2011T4,pais,HU,Hungría,,89.34
+prc_hpi_q,2012T1,pais,HU,Hungría,,90.21
+prc_hpi_q,2012T2,pais,HU,Hungría,,87.12
+prc_hpi_q,2012T3,pais,HU,Hungría,,86.39
+prc_hpi_q,2012T4,pais,HU,Hungría,,84.67
+prc_hpi_q,2013T1,pais,HU,Hungría,,84.95
+prc_hpi_q,2013T2,pais,HU,Hungría,,85.14
+prc_hpi_q,2013T3,pais,HU,Hungría,,85.26
+prc_hpi_q,2013T4,pais,HU,Hungría,,84.13
+prc_hpi_q,2014T1,pais,HU,Hungría,,85.75
+prc_hpi_q,2014T2,pais,HU,Hungría,,87.55
+prc_hpi_q,2014T3,pais,HU,Hungría,,89.19
+prc_hpi_q,2014T4,pais,HU,Hungría,,91.22
+prc_hpi_q,2015T1,pais,HU,Hungría,,93.6
+prc_hpi_q,2015T2,pais,HU,Hungría,,98.69
+prc_hpi_q,2015T3,pais,HU,Hungría,,103.06
+prc_hpi_q,2015T4,pais,HU,Hungría,,104.65
+prc_hpi_q,2016T1,pais,HU,Hungría,,109.39
+prc_hpi_q,2016T2,pais,HU,Hungría,,111.97
+prc_hpi_q,2016T3,pais,HU,Hungría,,115.2
+prc_hpi_q,2016T4,pais,HU,Hungría,,116.95
+prc_hpi_q,2017T1,pais,HU,Hungría,,122.24
+prc_hpi_q,2017T2,pais,HU,Hungría,,125.48
+prc_hpi_q,2017T3,pais,HU,Hungría,,129.28
+prc_hpi_q,2017T4,pais,HU,Hungría,,131.96
+prc_hpi_q,2018T1,pais,HU,Hungría,,138.65
+prc_hpi_q,2018T2,pais,HU,Hungría,,142.52
+prc_hpi_q,2018T3,pais,HU,Hungría,,148.49
+prc_hpi_q,2018T4,pais,HU,Hungría,,152.32
+prc_hpi_q,2019T1,pais,HU,Hungría,,165.03
+prc_hpi_q,2019T2,pais,HU,Hungría,,170.54
+prc_hpi_q,2019T3,pais,HU,Hungría,,173.22
+prc_hpi_q,2019T4,pais,HU,Hungría,,171.88
+prc_hpi_q,2020T1,pais,HU,Hungría,,178.74
+prc_hpi_q,2020T2,pais,HU,Hungría,,174.9
+prc_hpi_q,2020T3,pais,HU,Hungría,,181.59
+prc_hpi_q,2020T4,pais,HU,Hungría,,179.08
+prc_hpi_q,2021T1,pais,HU,Hungría,,195.95
+prc_hpi_q,2021T2,pais,HU,Hungría,,204.4
+prc_hpi_q,2021T3,pais,HU,Hungría,,211.94
+prc_hpi_q,2021T4,pais,HU,Hungría,,219.86
+prc_hpi_q,2022T1,pais,HU,Hungría,,241.42
+prc_hpi_q,2022T2,pais,HU,Hungría,,255.23
+prc_hpi_q,2022T3,pais,HU,Hungría,,262.98
+prc_hpi_q,2022T4,pais,HU,Hungría,,258.43
+prc_hpi_q,2023T1,pais,HU,Hungría,,268.81
+prc_hpi_q,2023T2,pais,HU,Hungría,,271.54
+prc_hpi_q,2023T3,pais,HU,Hungría,,272.63
+prc_hpi_q,2023T4,pais,HU,Hungría,,277.19
+prc_hpi_q,2024T1,pais,HU,Hungría,,300.99
+prc_hpi_q,2024T2,pais,HU,Hungría,p,306.51
+prc_hpi_q,2024T3,pais,HU,Hungría,,309.83
+prc_hpi_q,2024T4,pais,HU,Hungría,,322.11
+prc_hpi_q,2025T1,pais,HU,Hungría,p,346.09
+prc_hpi_q,2025T2,pais,HU,Hungría,p,353.65
+prc_hpi_q,2025T3,pais,HU,Hungría,p,377.09
+prc_hpi_q,2025T4,pais,HU,Hungría,p,389.63
+prc_hpi_q,2026T1,pais,HU,Hungría,p,394.98
+prc_hpi_q,2026T2,pais,HU,Hungría,p,389.61
+prc_hpi_q,2005T1,pais,IE,Irlanda,,125.92
+prc_hpi_q,2005T2,pais,IE,Irlanda,,128.58
+prc_hpi_q,2005T3,pais,IE,Irlanda,,133.58
+prc_hpi_q,2005T4,pais,IE,Irlanda,,139.46
+prc_hpi_q,2006T1,pais,IE,Irlanda,,141.99
+prc_hpi_q,2006T2,pais,IE,Irlanda,,147.62
+prc_hpi_q,2006T3,pais,IE,Irlanda,,156.49
+prc_hpi_q,2006T4,pais,IE,Irlanda,,159.91
+prc_hpi_q,2007T1,pais,IE,Irlanda,,162.7
+prc_hpi_q,2007T2,pais,IE,Irlanda,,163.29
+prc_hpi_q,2007T3,pais,IE,Irlanda,,163.07
+prc_hpi_q,2007T4,pais,IE,Irlanda,,162.16
+prc_hpi_q,2008T1,pais,IE,Irlanda,,158.74
+prc_hpi_q,2008T2,pais,IE,Irlanda,,154.41
+prc_hpi_q,2008T3,pais,IE,Irlanda,,150.29
+prc_hpi_q,2008T4,pais,IE,Irlanda,,142.58
+prc_hpi_q,2009T1,pais,IE,Irlanda,,132.58
+prc_hpi_q,2009T2,pais,IE,Irlanda,,123.46
+prc_hpi_q,2009T3,pais,IE,Irlanda,,118.33
+prc_hpi_q,2009T4,pais,IE,Irlanda,,115.58
+prc_hpi_q,2010T1,pais,IE,Irlanda,,111.53
+prc_hpi_q,2010T2,pais,IE,Irlanda,,107.73
+prc_hpi_q,2010T3,pais,IE,Irlanda,,104.59
+prc_hpi_q,2010T4,pais,IE,Irlanda,,99.98
+prc_hpi_q,2011T1,pais,IE,Irlanda,,95.45
+prc_hpi_q,2011T2,pais,IE,Irlanda,,90.5
+prc_hpi_q,2011T3,pais,IE,Irlanda,,85.12
+prc_hpi_q,2011T4,pais,IE,Irlanda,,80.38
+prc_hpi_q,2012T1,pais,IE,Irlanda,,76.76
+prc_hpi_q,2012T2,pais,IE,Irlanda,,75
+prc_hpi_q,2012T3,pais,IE,Irlanda,,75.89
+prc_hpi_q,2012T4,pais,IE,Irlanda,,76.5
+prc_hpi_q,2013T1,pais,IE,Irlanda,,74.32
+prc_hpi_q,2013T2,pais,IE,Irlanda,,74.33
+prc_hpi_q,2013T3,pais,IE,Irlanda,,78.52
+prc_hpi_q,2013T4,pais,IE,Irlanda,,80.77
+prc_hpi_q,2014T1,pais,IE,Irlanda,,82.04
+prc_hpi_q,2014T2,pais,IE,Irlanda,,86.62
+prc_hpi_q,2014T3,pais,IE,Irlanda,,93.63
+prc_hpi_q,2014T4,pais,IE,Irlanda,,96.59
+prc_hpi_q,2015T1,pais,IE,Irlanda,,96.43
+prc_hpi_q,2015T2,pais,IE,Irlanda,,98.6
+prc_hpi_q,2015T3,pais,IE,Irlanda,,101.73
+prc_hpi_q,2015T4,pais,IE,Irlanda,,103.25
+prc_hpi_q,2016T1,pais,IE,Irlanda,,103.67
+prc_hpi_q,2016T2,pais,IE,Irlanda,,104.79
+prc_hpi_q,2016T3,pais,IE,Irlanda,,109.33
+prc_hpi_q,2016T4,pais,IE,Irlanda,,112.06
+prc_hpi_q,2017T1,pais,IE,Irlanda,,113.36
+prc_hpi_q,2017T2,pais,IE,Irlanda,,115.86
+prc_hpi_q,2017T3,pais,IE,Irlanda,,122.18
+prc_hpi_q,2017T4,pais,IE,Irlanda,,125.15
+prc_hpi_q,2018T1,pais,IE,Irlanda,,127.34
+prc_hpi_q,2018T2,pais,IE,Irlanda,,130.44
+prc_hpi_q,2018T3,pais,IE,Irlanda,,133.31
+prc_hpi_q,2018T4,pais,IE,Irlanda,,134.23
+prc_hpi_q,2019T1,pais,IE,Irlanda,,132.98
+prc_hpi_q,2019T2,pais,IE,Irlanda,,133.7
+prc_hpi_q,2019T3,pais,IE,Irlanda,,135.63
+prc_hpi_q,2019T4,pais,IE,Irlanda,,135.32
+prc_hpi_q,2020T1,pais,IE,Irlanda,,134.3
+prc_hpi_q,2020T2,pais,IE,Irlanda,,134.15
+prc_hpi_q,2020T3,pais,IE,Irlanda,,134.55
+prc_hpi_q,2020T4,pais,IE,Irlanda,,136.28
+prc_hpi_q,2021T1,pais,IE,Irlanda,,138.34
+prc_hpi_q,2021T2,pais,IE,Irlanda,,141.65
+prc_hpi_q,2021T3,pais,IE,Irlanda,,148.81
+prc_hpi_q,2021T4,pais,IE,Irlanda,,155.1
+prc_hpi_q,2022T1,pais,IE,Irlanda,,159.07
+prc_hpi_q,2022T2,pais,IE,Irlanda,,161.89
+prc_hpi_q,2022T3,pais,IE,Irlanda,,166.47
+prc_hpi_q,2022T4,pais,IE,Irlanda,,168.41
+prc_hpi_q,2023T1,pais,IE,Irlanda,,167.16
+prc_hpi_q,2023T2,pais,IE,Irlanda,,166.3
+prc_hpi_q,2023T3,pais,IE,Irlanda,,168.79
+prc_hpi_q,2023T4,pais,IE,Irlanda,,173.69
+prc_hpi_q,2024T1,pais,IE,Irlanda,,177.7
+prc_hpi_q,2024T2,pais,IE,Irlanda,,180.34
+prc_hpi_q,2024T3,pais,IE,Irlanda,,185.5
+prc_hpi_q,2024T4,pais,IE,Irlanda,,189.97
+prc_hpi_q,2025T1,pais,IE,Irlanda,,191.83
+prc_hpi_q,2025T2,pais,IE,Irlanda,,194.34
+prc_hpi_q,2025T3,pais,IE,Irlanda,,199.36
+prc_hpi_q,2025T4,pais,IE,Irlanda,,203.23
+prc_hpi_q,2026T1,pais,IE,Irlanda,,204.94
+prc_hpi_q,2026T2,pais,IE,Irlanda,p,205.94
+prc_hpi_q,2005T1,pais,IS,Islandia,,53.61
+prc_hpi_q,2005T2,pais,IS,Islandia,,59.31
+prc_hpi_q,2005T3,pais,IS,Islandia,,63.41
+prc_hpi_q,2005T4,pais,IS,Islandia,,66.07
+prc_hpi_q,2006T1,pais,IS,Islandia,,68.39
+prc_hpi_q,2006T2,pais,IS,Islandia,,70.83
+prc_hpi_q,2006T3,pais,IS,Islandia,,71.99
+prc_hpi_q,2006T4,pais,IS,Islandia,,71.96
+prc_hpi_q,2007T1,pais,IS,Islandia,,72.34
+prc_hpi_q,2007T2,pais,IS,Islandia,,75.82
+prc_hpi_q,2007T3,pais,IS,Islandia,,79.41
+prc_hpi_q,2007T4,pais,IS,Islandia,,82.2
+prc_hpi_q,2008T1,pais,IS,Islandia,,83.15
+prc_hpi_q,2008T2,pais,IS,Islandia,,82.83
+prc_hpi_q,2008T3,pais,IS,Islandia,,82.45
+prc_hpi_q,2008T4,pais,IS,Islandia,,80.6
+prc_hpi_q,2009T1,pais,IS,Islandia,,77.49
+prc_hpi_q,2009T2,pais,IS,Islandia,,73.72
+prc_hpi_q,2009T3,pais,IS,Islandia,,72.11
+prc_hpi_q,2009T4,pais,IS,Islandia,,73.79
+prc_hpi_q,2010T1,pais,IS,Islandia,,71.56
+prc_hpi_q,2010T2,pais,IS,Islandia,,71.83
+prc_hpi_q,2010T3,pais,IS,Islandia,,72
+prc_hpi_q,2010T4,pais,IS,Islandia,,72.7
+prc_hpi_q,2011T1,pais,IS,Islandia,,72.41
+prc_hpi_q,2011T2,pais,IS,Islandia,,74.76
+prc_hpi_q,2011T3,pais,IS,Islandia,,76.35
+prc_hpi_q,2011T4,pais,IS,Islandia,,77.91
+prc_hpi_q,2012T1,pais,IS,Islandia,,78.78
+prc_hpi_q,2012T2,pais,IS,Islandia,,80.45
+prc_hpi_q,2012T3,pais,IS,Islandia,,81.46
+prc_hpi_q,2012T4,pais,IS,Islandia,,81.57
+prc_hpi_q,2013T1,pais,IS,Islandia,,82.12
+prc_hpi_q,2013T2,pais,IS,Islandia,,84.35
+prc_hpi_q,2013T3,pais,IS,Islandia,,86.43
+prc_hpi_q,2013T4,pais,IS,Islandia,,87.93
+prc_hpi_q,2014T1,pais,IS,Islandia,,89.94
+prc_hpi_q,2014T2,pais,IS,Islandia,,92.06
+prc_hpi_q,2014T3,pais,IS,Islandia,,92.98
+prc_hpi_q,2014T4,pais,IS,Islandia,,94.56
+prc_hpi_q,2015T1,pais,IS,Islandia,,97.26
+prc_hpi_q,2015T2,pais,IS,Islandia,,99.42
+prc_hpi_q,2015T3,pais,IS,Islandia,,100.54
+prc_hpi_q,2015T4,pais,IS,Islandia,,102.78
+prc_hpi_q,2016T1,pais,IS,Islandia,,104.94
+prc_hpi_q,2016T2,pais,IS,Islandia,,106.65
+prc_hpi_q,2016T3,pais,IS,Islandia,,110.76
+prc_hpi_q,2016T4,pais,IS,Islandia,,116.72
+prc_hpi_q,2017T1,pais,IS,Islandia,,122.09
+prc_hpi_q,2017T2,pais,IS,Islandia,,130.11
+prc_hpi_q,2017T3,pais,IS,Islandia,,135.64
+prc_hpi_q,2017T4,pais,IS,Islandia,,136.94
+prc_hpi_q,2018T1,pais,IS,Islandia,,138.82
+prc_hpi_q,2018T2,pais,IS,Islandia,,140.51
+prc_hpi_q,2018T3,pais,IS,Islandia,,143.46
+prc_hpi_q,2018T4,pais,IS,Islandia,,145.24
+prc_hpi_q,2019T1,pais,IS,Islandia,,146.18
+prc_hpi_q,2019T2,pais,IS,Islandia,,147.15
+prc_hpi_q,2019T3,pais,IS,Islandia,,148.17
+prc_hpi_q,2019T4,pais,IS,Islandia,,151.66
+prc_hpi_q,2020T1,pais,IS,Islandia,,153.05
+prc_hpi_q,2020T2,pais,IS,Islandia,,156.3
+prc_hpi_q,2020T3,pais,IS,Islandia,,159.19
+prc_hpi_q,2020T4,pais,IS,Islandia,,162.62
+prc_hpi_q,2021T1,pais,IS,Islandia,,166.26
+prc_hpi_q,2021T2,pais,IS,Islandia,,174.99
+prc_hpi_q,2021T3,pais,IS,Islandia,,180.92
+prc_hpi_q,2021T4,pais,IS,Islandia,,188.09
+prc_hpi_q,2022T1,pais,IS,Islandia,,196.06
+prc_hpi_q,2022T2,pais,IS,Islandia,,211.23
+prc_hpi_q,2022T3,pais,IS,Islandia,,224.47
+prc_hpi_q,2022T4,pais,IS,Islandia,,227.61
+prc_hpi_q,2023T1,pais,IS,Islandia,,226.99
+prc_hpi_q,2023T2,pais,IS,Islandia,,232.6
+prc_hpi_q,2023T3,pais,IS,Islandia,,230.49
+prc_hpi_q,2023T4,pais,IS,Islandia,,236.19
+prc_hpi_q,2024T1,pais,IS,Islandia,,239.87
+prc_hpi_q,2024T2,pais,IS,Islandia,,246.9
+prc_hpi_q,2024T3,pais,IS,Islandia,,256.22
+prc_hpi_q,2024T4,pais,IS,Islandia,,257.89
+prc_hpi_q,2025T1,pais,IS,Islandia,,258.38
+prc_hpi_q,2025T2,pais,IS,Islandia,,262.48
+prc_hpi_q,2025T3,pais,IS,Islandia,,265.13
+prc_hpi_q,2025T4,pais,IS,Islandia,,266.4
+prc_hpi_q,2026T1,pais,IS,Islandia,,265.73
+prc_hpi_q,2026T2,pais,IS,Islandia,,269.51
+prc_hpi_q,2010T1,pais,IT,Italia,,116.8
+prc_hpi_q,2010T2,pais,IT,Italia,,117.9
+prc_hpi_q,2010T3,pais,IT,Italia,,118.8
+prc_hpi_q,2010T4,pais,IT,Italia,,118.9
+prc_hpi_q,2011T1,pais,IT,Italia,,118.3
+prc_hpi_q,2011T2,pais,IT,Italia,,120.7
+prc_hpi_q,2011T3,pais,IT,Italia,,120.3
+prc_hpi_q,2011T4,pais,IT,Italia,,119.5
+prc_hpi_q,2012T1,pais,IT,Italia,,119
+prc_hpi_q,2012T2,pais,IT,Italia,,118.1
+prc_hpi_q,2012T3,pais,IT,Italia,,115.9
+prc_hpi_q,2012T4,pais,IT,Italia,,113.6
+prc_hpi_q,2013T1,pais,IT,Italia,,110.5
+prc_hpi_q,2013T2,pais,IT,Italia,,110.2
+prc_hpi_q,2013T3,pais,IT,Italia,,108.6
+prc_hpi_q,2013T4,pais,IT,Italia,,107.1
+prc_hpi_q,2014T1,pais,IT,Italia,,105.7
+prc_hpi_q,2014T2,pais,IT,Italia,,104.7
+prc_hpi_q,2014T3,pais,IT,Italia,,103.5
+prc_hpi_q,2014T4,pais,IT,Italia,,101.9
+prc_hpi_q,2015T1,pais,IT,Italia,,99.7
+prc_hpi_q,2015T2,pais,IT,Italia,,99.8
+prc_hpi_q,2015T3,pais,IT,Italia,,100.7
+prc_hpi_q,2015T4,pais,IT,Italia,,99.8
+prc_hpi_q,2016T1,pais,IT,Italia,,99.8
+prc_hpi_q,2016T2,pais,IT,Italia,,100.5
+prc_hpi_q,2016T3,pais,IT,Italia,,100.7
+prc_hpi_q,2016T4,pais,IT,Italia,,100
+prc_hpi_q,2017T1,pais,IT,Italia,,99.1
+prc_hpi_q,2017T2,pais,IT,Italia,,99.6
+prc_hpi_q,2017T3,pais,IT,Italia,,99.2
+prc_hpi_q,2017T4,pais,IT,Italia,,98.8
+prc_hpi_q,2018T1,pais,IT,Italia,,98.6
+prc_hpi_q,2018T2,pais,IT,Italia,,99.2
+prc_hpi_q,2018T3,pais,IT,Italia,,98.4
+prc_hpi_q,2018T4,pais,IT,Italia,,98.3
+prc_hpi_q,2019T1,pais,IT,Italia,,97.7
+prc_hpi_q,2019T2,pais,IT,Italia,,99.1
+prc_hpi_q,2019T3,pais,IT,Italia,,98.8
+prc_hpi_q,2019T4,pais,IT,Italia,,98.5
+prc_hpi_q,2020T1,pais,IT,Italia,,99.4
+prc_hpi_q,2020T2,pais,IT,Italia,,102.4
+prc_hpi_q,2020T3,pais,IT,Italia,,99.8
+prc_hpi_q,2020T4,pais,IT,Italia,,100
+prc_hpi_q,2021T1,pais,IT,Italia,,101.1
+prc_hpi_q,2021T2,pais,IT,Italia,,102.8
+prc_hpi_q,2021T3,pais,IT,Italia,,103.9
+prc_hpi_q,2021T4,pais,IT,Italia,,104
+prc_hpi_q,2022T1,pais,IT,Italia,,105.7
+prc_hpi_q,2022T2,pais,IT,Italia,,108.1
+prc_hpi_q,2022T3,pais,IT,Italia,,106.9
+prc_hpi_q,2022T4,pais,IT,Italia,,106.8
+prc_hpi_q,2023T1,pais,IT,Italia,,106.8
+prc_hpi_q,2023T2,pais,IT,Italia,,108.8
+prc_hpi_q,2023T3,pais,IT,Italia,,108.7
+prc_hpi_q,2023T4,pais,IT,Italia,,108.7
+prc_hpi_q,2024T1,pais,IT,Italia,,108.5
+prc_hpi_q,2024T2,pais,IT,Italia,,112
+prc_hpi_q,2024T3,pais,IT,Italia,,112.8
+prc_hpi_q,2024T4,pais,IT,Italia,,113.5
+prc_hpi_q,2025T1,pais,IT,Italia,,113.3
+prc_hpi_q,2025T2,pais,IT,Italia,,116.4
+prc_hpi_q,2025T3,pais,IT,Italia,,117
+prc_hpi_q,2025T4,pais,IT,Italia,,118
+prc_hpi_q,2026T1,pais,IT,Italia,,119.1
+prc_hpi_q,2026T2,pais,IT,Italia,p,121
+prc_hpi_q,2006T1,pais,LT,Lituania,,86.6
+prc_hpi_q,2006T2,pais,LT,Lituania,,87.4
+prc_hpi_q,2006T3,pais,LT,Lituania,,96.21
+prc_hpi_q,2006T4,pais,LT,Lituania,,106.78
+prc_hpi_q,2007T1,pais,LT,Lituania,,111.26
+prc_hpi_q,2007T2,pais,LT,Lituania,,115.87
+prc_hpi_q,2007T3,pais,LT,Lituania,,123.42
+prc_hpi_q,2007T4,pais,LT,Lituania,,125.67
+prc_hpi_q,2008T1,pais,LT,Lituania,,129.9
+prc_hpi_q,2008T2,pais,LT,Lituania,,134.49
+prc_hpi_q,2008T3,pais,LT,Lituania,,132.09
+prc_hpi_q,2008T4,pais,LT,Lituania,,122.54
+prc_hpi_q,2009T1,pais,LT,Lituania,,97.97
+prc_hpi_q,2009T2,pais,LT,Lituania,,92.79
+prc_hpi_q,2009T3,pais,LT,Lituania,,88.52
+prc_hpi_q,2009T4,pais,LT,Lituania,,84.41
+prc_hpi_q,2010T1,pais,LT,Lituania,,82.75
+prc_hpi_q,2010T2,pais,LT,Lituania,,84.57
+prc_hpi_q,2010T3,pais,LT,Lituania,,83.94
+prc_hpi_q,2010T4,pais,LT,Lituania,,85.55
+prc_hpi_q,2011T1,pais,LT,Lituania,,89.2
+prc_hpi_q,2011T2,pais,LT,Lituania,,89.88
+prc_hpi_q,2011T3,pais,LT,Lituania,,89.67
+prc_hpi_q,2011T4,pais,LT,Lituania,,90.31
+prc_hpi_q,2012T1,pais,LT,Lituania,,89.99
+prc_hpi_q,2012T2,pais,LT,Lituania,,89.05
+prc_hpi_q,2012T3,pais,LT,Lituania,,89.94
+prc_hpi_q,2012T4,pais,LT,Lituania,,89.25
+prc_hpi_q,2013T1,pais,LT,Lituania,,89.86
+prc_hpi_q,2013T2,pais,LT,Lituania,,91.2
+prc_hpi_q,2013T3,pais,LT,Lituania,,89.6
+prc_hpi_q,2013T4,pais,LT,Lituania,,91.92
+prc_hpi_q,2014T1,pais,LT,Lituania,,93.33
+prc_hpi_q,2014T2,pais,LT,Lituania,,97.11
+prc_hpi_q,2014T3,pais,LT,Lituania,,98.68
+prc_hpi_q,2014T4,pais,LT,Lituania,,96.76
+prc_hpi_q,2015T1,pais,LT,Lituania,,97.49
+prc_hpi_q,2015T2,pais,LT,Lituania,,100.49
+prc_hpi_q,2015T3,pais,LT,Lituania,,102.07
+prc_hpi_q,2015T4,pais,LT,Lituania,,99.95
+prc_hpi_q,2016T1,pais,LT,Lituania,,100.78
+prc_hpi_q,2016T2,pais,LT,Lituania,,103.91
+prc_hpi_q,2016T3,pais,LT,Lituania,,107.48
+prc_hpi_q,2016T4,pais,LT,Lituania,,109.43
+prc_hpi_q,2017T1,pais,LT,Lituania,,111.07
+prc_hpi_q,2017T2,pais,LT,Lituania,,114.52
+prc_hpi_q,2017T3,pais,LT,Lituania,,116.66
+prc_hpi_q,2017T4,pais,LT,Lituania,,116.94
+prc_hpi_q,2018T1,pais,LT,Lituania,,119.78
+prc_hpi_q,2018T2,pais,LT,Lituania,,123
+prc_hpi_q,2018T3,pais,LT,Lituania,,124.35
+prc_hpi_q,2018T4,pais,LT,Lituania,,125.59
+prc_hpi_q,2019T1,pais,LT,Lituania,,129.2
+prc_hpi_q,2019T2,pais,LT,Lituania,,131.11
+prc_hpi_q,2019T3,pais,LT,Lituania,,132.36
+prc_hpi_q,2019T4,pais,LT,Lituania,,133.77
+prc_hpi_q,2020T1,pais,LT,Lituania,,137.26
+prc_hpi_q,2020T2,pais,LT,Lituania,,140.25
+prc_hpi_q,2020T3,pais,LT,Lituania,,140.85
+prc_hpi_q,2020T4,pais,LT,Lituania,,146.35
+prc_hpi_q,2021T1,pais,LT,Lituania,,153.69
+prc_hpi_q,2021T2,pais,LT,Lituania,,158.87
+prc_hpi_q,2021T3,pais,LT,Lituania,,167.44
+prc_hpi_q,2021T4,pais,LT,Lituania,,175.36
+prc_hpi_q,2022T1,pais,LT,Lituania,,183.12
+prc_hpi_q,2022T2,pais,LT,Lituania,,193.91
+prc_hpi_q,2022T3,pais,LT,Lituania,,199.7
+prc_hpi_q,2022T4,pais,LT,Lituania,,203.46
+prc_hpi_q,2023T1,pais,LT,Lituania,,207.18
+prc_hpi_q,2023T2,pais,LT,Lituania,,212.05
+prc_hpi_q,2023T3,pais,LT,Lituania,,217.15
+prc_hpi_q,2023T4,pais,LT,Lituania,,220.4
+prc_hpi_q,2024T1,pais,LT,Lituania,,227.7
+prc_hpi_q,2024T2,pais,LT,Lituania,,234.01
+prc_hpi_q,2024T3,pais,LT,Lituania,,236.4
+prc_hpi_q,2024T4,pais,LT,Lituania,,241.98
+prc_hpi_q,2025T1,pais,LT,Lituania,,247.69
+prc_hpi_q,2025T2,pais,LT,Lituania,,254.53
+prc_hpi_q,2025T3,pais,LT,Lituania,,262.01
+prc_hpi_q,2025T4,pais,LT,Lituania,,268.22
+prc_hpi_q,2026T1,pais,LT,Lituania,,277.17
+prc_hpi_q,2026T2,pais,LT,Lituania,,291.02
+prc_hpi_q,2007T1,pais,LU,Luxemburgo,,72.68
+prc_hpi_q,2007T2,pais,LU,Luxemburgo,,73.17
+prc_hpi_q,2007T3,pais,LU,Luxemburgo,,76.14
+prc_hpi_q,2007T4,pais,LU,Luxemburgo,,75.73
+prc_hpi_q,2008T1,pais,LU,Luxemburgo,,75.39
+prc_hpi_q,2008T2,pais,LU,Luxemburgo,,77.56
+prc_hpi_q,2008T3,pais,LU,Luxemburgo,,77.28
+prc_hpi_q,2008T4,pais,LU,Luxemburgo,,77.44
+prc_hpi_q,2009T1,pais,LU,Luxemburgo,,75.59
+prc_hpi_q,2009T2,pais,LU,Luxemburgo,,76.06
+prc_hpi_q,2009T3,pais,LU,Luxemburgo,,75.37
+prc_hpi_q,2009T4,pais,LU,Luxemburgo,,77.1
+prc_hpi_q,2010T1,pais,LU,Luxemburgo,,80.11
+prc_hpi_q,2010T2,pais,LU,Luxemburgo,,79
+prc_hpi_q,2010T3,pais,LU,Luxemburgo,,80.21
+prc_hpi_q,2010T4,pais,LU,Luxemburgo,,81.29
+prc_hpi_q,2011T1,pais,LU,Luxemburgo,,80.94
+prc_hpi_q,2011T2,pais,LU,Luxemburgo,,82.89
+prc_hpi_q,2011T3,pais,LU,Luxemburgo,,82.88
+prc_hpi_q,2011T4,pais,LU,Luxemburgo,,85.68
+prc_hpi_q,2012T1,pais,LU,Luxemburgo,,84.61
+prc_hpi_q,2012T2,pais,LU,Luxemburgo,,86.27
+prc_hpi_q,2012T3,pais,LU,Luxemburgo,,86.5
+prc_hpi_q,2012T4,pais,LU,Luxemburgo,,88.97
+prc_hpi_q,2013T1,pais,LU,Luxemburgo,,89.17
+prc_hpi_q,2013T2,pais,LU,Luxemburgo,,90.28
+prc_hpi_q,2013T3,pais,LU,Luxemburgo,,91.42
+prc_hpi_q,2013T4,pais,LU,Luxemburgo,,92.75
+prc_hpi_q,2014T1,pais,LU,Luxemburgo,,91.37
+prc_hpi_q,2014T2,pais,LU,Luxemburgo,,94.74
+prc_hpi_q,2014T3,pais,LU,Luxemburgo,,96
+prc_hpi_q,2014T4,pais,LU,Luxemburgo,,97.46
+prc_hpi_q,2015T1,pais,LU,Luxemburgo,,97.81
+prc_hpi_q,2015T2,pais,LU,Luxemburgo,,99.82
+prc_hpi_q,2015T3,pais,LU,Luxemburgo,,101.29
+prc_hpi_q,2015T4,pais,LU,Luxemburgo,,101.08
+prc_hpi_q,2016T1,pais,LU,Luxemburgo,,102.67
+prc_hpi_q,2016T2,pais,LU,Luxemburgo,,105.56
+prc_hpi_q,2016T3,pais,LU,Luxemburgo,,107.14
+prc_hpi_q,2016T4,pais,LU,Luxemburgo,,108.92
+prc_hpi_q,2017T1,pais,LU,Luxemburgo,,110.06
+prc_hpi_q,2017T2,pais,LU,Luxemburgo,,112.25
+prc_hpi_q,2017T3,pais,LU,Luxemburgo,,112.32
+prc_hpi_q,2017T4,pais,LU,Luxemburgo,,113.72
+prc_hpi_q,2018T1,pais,LU,Luxemburgo,,117.94
+prc_hpi_q,2018T2,pais,LU,Luxemburgo,,118.87
+prc_hpi_q,2018T3,pais,LU,Luxemburgo,,120.76
+prc_hpi_q,2018T4,pais,LU,Luxemburgo,,124.05
+prc_hpi_q,2019T1,pais,LU,Luxemburgo,,124.85
+prc_hpi_q,2019T2,pais,LU,Luxemburgo,,131.27
+prc_hpi_q,2019T3,pais,LU,Luxemburgo,,134.17
+prc_hpi_q,2019T4,pais,LU,Luxemburgo,,137.22
+prc_hpi_q,2020T1,pais,LU,Luxemburgo,,142.68
+prc_hpi_q,2020T2,pais,LU,Luxemburgo,,148.65
+prc_hpi_q,2020T3,pais,LU,Luxemburgo,,152.74
+prc_hpi_q,2020T4,pais,LU,Luxemburgo,,160.07
+prc_hpi_q,2021T1,pais,LU,Luxemburgo,,167.14
+prc_hpi_q,2021T2,pais,LU,Luxemburgo,,168.7
+prc_hpi_q,2021T3,pais,LU,Luxemburgo,,173.19
+prc_hpi_q,2021T4,pais,LU,Luxemburgo,,179.44
+prc_hpi_q,2022T1,pais,LU,Luxemburgo,,184.23
+prc_hpi_q,2022T2,pais,LU,Luxemburgo,,188.24
+prc_hpi_q,2022T3,pais,LU,Luxemburgo,,192.31
+prc_hpi_q,2022T4,pais,LU,Luxemburgo,,189.35
+prc_hpi_q,2023T1,pais,LU,Luxemburgo,,181.23
+prc_hpi_q,2023T2,pais,LU,Luxemburgo,,177.04
+prc_hpi_q,2023T3,pais,LU,Luxemburgo,,165.5
+prc_hpi_q,2023T4,pais,LU,Luxemburgo,,162.01
+prc_hpi_q,2024T1,pais,LU,Luxemburgo,,160.88
+prc_hpi_q,2024T2,pais,LU,Luxemburgo,,162.57
+prc_hpi_q,2024T3,pais,LU,Luxemburgo,,162.42
+prc_hpi_q,2024T4,pais,LU,Luxemburgo,,164.22
+prc_hpi_q,2025T1,pais,LU,Luxemburgo,,162.45
+prc_hpi_q,2025T2,pais,LU,Luxemburgo,,170.08
+prc_hpi_q,2025T3,pais,LU,Luxemburgo,,163.99
+prc_hpi_q,2025T4,pais,LU,Luxemburgo,,164.04
+prc_hpi_q,2026T1,pais,LU,Luxemburgo,,164.58
+prc_hpi_q,2026T2,pais,LU,Luxemburgo,p,166.4
+prc_hpi_q,2006T1,pais,LV,Letonia,,89.95
+prc_hpi_q,2006T2,pais,LV,Letonia,,99.22
+prc_hpi_q,2006T3,pais,LV,Letonia,,109.54
+prc_hpi_q,2006T4,pais,LV,Letonia,,119.19
+prc_hpi_q,2007T1,pais,LV,Letonia,,134.59
+prc_hpi_q,2007T2,pais,LV,Letonia,,138.58
+prc_hpi_q,2007T3,pais,LV,Letonia,,149.52
+prc_hpi_q,2007T4,pais,LV,Letonia,,146.78
+prc_hpi_q,2008T1,pais,LV,Letonia,,157.05
+prc_hpi_q,2008T2,pais,LV,Letonia,,154.19
+prc_hpi_q,2008T3,pais,LV,Letonia,,143.82
+prc_hpi_q,2008T4,pais,LV,Letonia,,120.71
+prc_hpi_q,2009T1,pais,LV,Letonia,,98.98
+prc_hpi_q,2009T2,pais,LV,Letonia,,89.04
+prc_hpi_q,2009T3,pais,LV,Letonia,,87.6
+prc_hpi_q,2009T4,pais,LV,Letonia,,85.34
+prc_hpi_q,2010T1,pais,LV,Letonia,,78.52
+prc_hpi_q,2010T2,pais,LV,Letonia,,78.8
+prc_hpi_q,2010T3,pais,LV,Letonia,,80.83
+prc_hpi_q,2010T4,pais,LV,Letonia,,83.25
+prc_hpi_q,2011T1,pais,LV,Letonia,,86.98
+prc_hpi_q,2011T2,pais,LV,Letonia,,88.51
+prc_hpi_q,2011T3,pais,LV,Letonia,,91.36
+prc_hpi_q,2011T4,pais,LV,Letonia,,88.05
+prc_hpi_q,2012T1,pais,LV,Letonia,,89.22
+prc_hpi_q,2012T2,pais,LV,Letonia,,90.28
+prc_hpi_q,2012T3,pais,LV,Letonia,,92.54
+prc_hpi_q,2012T4,pais,LV,Letonia,,93.41
+prc_hpi_q,2013T1,pais,LV,Letonia,,93.52
+prc_hpi_q,2013T2,pais,LV,Letonia,,97.37
+prc_hpi_q,2013T3,pais,LV,Letonia,,98.52
+prc_hpi_q,2013T4,pais,LV,Letonia,,101.08
+prc_hpi_q,2014T1,pais,LV,Letonia,,103.39
+prc_hpi_q,2014T2,pais,LV,Letonia,,104.9
+prc_hpi_q,2014T3,pais,LV,Letonia,,109.04
+prc_hpi_q,2014T4,pais,LV,Letonia,,96.57
+prc_hpi_q,2015T1,pais,LV,Letonia,,96.63
+prc_hpi_q,2015T2,pais,LV,Letonia,,100.06
+prc_hpi_q,2015T3,pais,LV,Letonia,,100.4
+prc_hpi_q,2015T4,pais,LV,Letonia,,102.91
+prc_hpi_q,2016T1,pais,LV,Letonia,,103.49
+prc_hpi_q,2016T2,pais,LV,Letonia,,109.52
+prc_hpi_q,2016T3,pais,LV,Letonia,,110.04
+prc_hpi_q,2016T4,pais,LV,Letonia,,110.9
+prc_hpi_q,2017T1,pais,LV,Letonia,,113.11
+prc_hpi_q,2017T2,pais,LV,Letonia,,119.53
+prc_hpi_q,2017T3,pais,LV,Letonia,,119.72
+prc_hpi_q,2017T4,pais,LV,Letonia,,119.69
+prc_hpi_q,2018T1,pais,LV,Letonia,,126.02
+prc_hpi_q,2018T2,pais,LV,Letonia,,129.91
+prc_hpi_q,2018T3,pais,LV,Letonia,,128.34
+prc_hpi_q,2018T4,pais,LV,Letonia,,132.93
+prc_hpi_q,2019T1,pais,LV,Letonia,,134.04
+prc_hpi_q,2019T2,pais,LV,Letonia,,140.19
+prc_hpi_q,2019T3,pais,LV,Letonia,,144.58
+prc_hpi_q,2019T4,pais,LV,Letonia,,144.69
+prc_hpi_q,2020T1,pais,LV,Letonia,,145.77
+prc_hpi_q,2020T2,pais,LV,Letonia,,142.3
+prc_hpi_q,2020T3,pais,LV,Letonia,,147.08
+prc_hpi_q,2020T4,pais,LV,Letonia,,147.92
+prc_hpi_q,2021T1,pais,LV,Letonia,,149.97
+prc_hpi_q,2021T2,pais,LV,Letonia,,159.51
+prc_hpi_q,2021T3,pais,LV,Letonia,,165.31
+prc_hpi_q,2021T4,pais,LV,Letonia,,171.79
+prc_hpi_q,2022T1,pais,LV,Letonia,,176.06
+prc_hpi_q,2022T2,pais,LV,Letonia,,185.56
+prc_hpi_q,2022T3,pais,LV,Letonia,,187.79
+prc_hpi_q,2022T4,pais,LV,Letonia,,186.61
+prc_hpi_q,2023T1,pais,LV,Letonia,,186.4
+prc_hpi_q,2023T2,pais,LV,Letonia,,195.54
+prc_hpi_q,2023T3,pais,LV,Letonia,,193.46
+prc_hpi_q,2023T4,pais,LV,Letonia,,188.14
+prc_hpi_q,2024T1,pais,LV,Letonia,,193.14
+prc_hpi_q,2024T2,pais,LV,Letonia,,196.94
+prc_hpi_q,2024T3,pais,LV,Letonia,,203.62
+prc_hpi_q,2024T4,pais,LV,Letonia,,201.9
+prc_hpi_q,2025T1,pais,LV,Letonia,,203.64
+prc_hpi_q,2025T2,pais,LV,Letonia,,209.67
+prc_hpi_q,2025T3,pais,LV,Letonia,,219.79
+prc_hpi_q,2025T4,pais,LV,Letonia,,223.11
+prc_hpi_q,2026T1,pais,LV,Letonia,,224.65
+prc_hpi_q,2026T2,pais,LV,Letonia,p,233.49
+prc_hpi_q,2005T1,pais,MT,Malta,,56.68
+prc_hpi_q,2005T2,pais,MT,Malta,,56.51
+prc_hpi_q,2005T3,pais,MT,Malta,,61.2
+prc_hpi_q,2005T4,pais,MT,Malta,,59.46
+prc_hpi_q,2006T1,pais,MT,Malta,,62.37
+prc_hpi_q,2006T2,pais,MT,Malta,,69.38
+prc_hpi_q,2006T3,pais,MT,Malta,,71.63
+prc_hpi_q,2006T4,pais,MT,Malta,,76.92
+prc_hpi_q,2007T1,pais,MT,Malta,,80.92
+prc_hpi_q,2007T2,pais,MT,Malta,,84.8
+prc_hpi_q,2007T3,pais,MT,Malta,,86.28
+prc_hpi_q,2007T4,pais,MT,Malta,,87.15
+prc_hpi_q,2008T1,pais,MT,Malta,,94.4
+prc_hpi_q,2008T2,pais,MT,Malta,,90.54
+prc_hpi_q,2008T3,pais,MT,Malta,,96.44
+prc_hpi_q,2008T4,pais,MT,Malta,,95.19
+prc_hpi_q,2009T1,pais,MT,Malta,,91.74
+prc_hpi_q,2009T2,pais,MT,Malta,,89.78
+prc_hpi_q,2009T3,pais,MT,Malta,,90.87
+prc_hpi_q,2009T4,pais,MT,Malta,,87.9
+prc_hpi_q,2010T1,pais,MT,Malta,,91.5
+prc_hpi_q,2010T2,pais,MT,Malta,,91.16
+prc_hpi_q,2010T3,pais,MT,Malta,,94.04
+prc_hpi_q,2010T4,pais,MT,Malta,,87.45
+prc_hpi_q,2011T1,pais,MT,Malta,,88.65
+prc_hpi_q,2011T2,pais,MT,Malta,,90.79
+prc_hpi_q,2011T3,pais,MT,Malta,,91.03
+prc_hpi_q,2011T4,pais,MT,Malta,,88.73
+prc_hpi_q,2012T1,pais,MT,Malta,,90.5
+prc_hpi_q,2012T2,pais,MT,Malta,,89.49
+prc_hpi_q,2012T3,pais,MT,Malta,,96.03
+prc_hpi_q,2012T4,pais,MT,Malta,,94.13
+prc_hpi_q,2013T1,pais,MT,Malta,,91.37
+prc_hpi_q,2013T2,pais,MT,Malta,,90.1
+prc_hpi_q,2013T3,pais,MT,Malta,,94.33
+prc_hpi_q,2013T4,pais,MT,Malta,,92.83
+prc_hpi_q,2014T1,pais,MT,Malta,,92.82
+prc_hpi_q,2014T2,pais,MT,Malta,,92.73
+prc_hpi_q,2014T3,pais,MT,Malta,,94.58
+prc_hpi_q,2014T4,pais,MT,Malta,,97.92
+prc_hpi_q,2015T1,pais,MT,Malta,,95.3
+prc_hpi_q,2015T2,pais,MT,Malta,,96.07
+prc_hpi_q,2015T3,pais,MT,Malta,,102.72
+prc_hpi_q,2015T4,pais,MT,Malta,,105.92
+prc_hpi_q,2016T1,pais,MT,Malta,,100.29
+prc_hpi_q,2016T2,pais,MT,Malta,,102.78
+prc_hpi_q,2016T3,pais,MT,Malta,,107.62
+prc_hpi_q,2016T4,pais,MT,Malta,,111.12
+prc_hpi_q,2017T1,pais,MT,Malta,,105.61
+prc_hpi_q,2017T2,pais,MT,Malta,,108.88
+prc_hpi_q,2017T3,pais,MT,Malta,,113.02
+prc_hpi_q,2017T4,pais,MT,Malta,,116.59
+prc_hpi_q,2018T1,pais,MT,Malta,,111.25
+prc_hpi_q,2018T2,pais,MT,Malta,,115.49
+prc_hpi_q,2018T3,pais,MT,Malta,,119.27
+prc_hpi_q,2018T4,pais,MT,Malta,,123.77
+prc_hpi_q,2019T1,pais,MT,Malta,,118.53
+prc_hpi_q,2019T2,pais,MT,Malta,,122.76
+prc_hpi_q,2019T3,pais,MT,Malta,,126.44
+prc_hpi_q,2019T4,pais,MT,Malta,,130.86
+prc_hpi_q,2020T1,pais,MT,Malta,,125.06
+prc_hpi_q,2020T2,pais,MT,Malta,,127.57
+prc_hpi_q,2020T3,pais,MT,Malta,,129.81
+prc_hpi_q,2020T4,pais,MT,Malta,,133.01
+prc_hpi_q,2021T1,pais,MT,Malta,,130.82
+prc_hpi_q,2021T2,pais,MT,Malta,,134.42
+prc_hpi_q,2021T3,pais,MT,Malta,,137.52
+prc_hpi_q,2021T4,pais,MT,Malta,,138.99
+prc_hpi_q,2022T1,pais,MT,Malta,,139.69
+prc_hpi_q,2022T2,pais,MT,Malta,,144.63
+prc_hpi_q,2022T3,pais,MT,Malta,,146.23
+prc_hpi_q,2022T4,pais,MT,Malta,,147.24
+prc_hpi_q,2023T1,pais,MT,Malta,,149.89
+prc_hpi_q,2023T2,pais,MT,Malta,,152.24
+prc_hpi_q,2023T3,pais,MT,Malta,,154.51
+prc_hpi_q,2023T4,pais,MT,Malta,,157.05
+prc_hpi_q,2024T1,pais,MT,Malta,,159.98
+prc_hpi_q,2024T2,pais,MT,Malta,,162.74
+prc_hpi_q,2024T3,pais,MT,Malta,,165.26
+prc_hpi_q,2024T4,pais,MT,Malta,,167.1
+prc_hpi_q,2025T1,pais,MT,Malta,,169.46
+prc_hpi_q,2025T2,pais,MT,Malta,,171.92
+prc_hpi_q,2025T3,pais,MT,Malta,p,175.11
+prc_hpi_q,2025T4,pais,MT,Malta,p,177.69
+prc_hpi_q,2026T1,pais,MT,Malta,p,180.93
+prc_hpi_q,2026T2,pais,MT,Malta,p,183.86
+prc_hpi_q,2005T1,pais,NL,Países Bajos,,104.59
+prc_hpi_q,2005T2,pais,NL,Países Bajos,,105.68
+prc_hpi_q,2005T3,pais,NL,Países Bajos,,107.22
+prc_hpi_q,2005T4,pais,NL,Países Bajos,,107.71
+prc_hpi_q,2006T1,pais,NL,Países Bajos,,108.87
+prc_hpi_q,2006T2,pais,NL,Países Bajos,,110.28
+prc_hpi_q,2006T3,pais,NL,Países Bajos,,111.55
+prc_hpi_q,2006T4,pais,NL,Países Bajos,,112.56
+prc_hpi_q,2007T1,pais,NL,Países Bajos,,114.02
+prc_hpi_q,2007T2,pais,NL,Países Bajos,,115.06
+prc_hpi_q,2007T3,pais,NL,Países Bajos,,117.27
+prc_hpi_q,2007T4,pais,NL,Países Bajos,,118.4
+prc_hpi_q,2008T1,pais,NL,Países Bajos,,118.46
+prc_hpi_q,2008T2,pais,NL,Países Bajos,,118.67
+prc_hpi_q,2008T3,pais,NL,Países Bajos,,120.17
+prc_hpi_q,2008T4,pais,NL,Países Bajos,,117.64
+prc_hpi_q,2009T1,pais,NL,Países Bajos,,116.48
+prc_hpi_q,2009T2,pais,NL,Países Bajos,,113.12
+prc_hpi_q,2009T3,pais,NL,Países Bajos,,112.14
+prc_hpi_q,2009T4,pais,NL,Países Bajos,,112.1
+prc_hpi_q,2010T1,pais,NL,Países Bajos,,111.67
+prc_hpi_q,2010T2,pais,NL,Países Bajos,,111.54
+prc_hpi_q,2010T3,pais,NL,Países Bajos,,111.68
+prc_hpi_q,2010T4,pais,NL,Países Bajos,,111.02
+prc_hpi_q,2011T1,pais,NL,Países Bajos,,111.19
+prc_hpi_q,2011T2,pais,NL,Países Bajos,,109.59
+prc_hpi_q,2011T3,pais,NL,Países Bajos,,109.17
+prc_hpi_q,2011T4,pais,NL,Países Bajos,,107.15
+prc_hpi_q,2012T1,pais,NL,Países Bajos,,105.19
+prc_hpi_q,2012T2,pais,NL,Países Bajos,,103.45
+prc_hpi_q,2012T3,pais,NL,Países Bajos,,99.39
+prc_hpi_q,2012T4,pais,NL,Países Bajos,,99.79
+prc_hpi_q,2013T1,pais,NL,Países Bajos,,97.07
+prc_hpi_q,2013T2,pais,NL,Países Bajos,,95.04
+prc_hpi_q,2013T3,pais,NL,Países Bajos,,95.69
+prc_hpi_q,2013T4,pais,NL,Países Bajos,,95.42
+prc_hpi_q,2014T1,pais,NL,Países Bajos,,95.82
+prc_hpi_q,2014T2,pais,NL,Países Bajos,,96.37
+prc_hpi_q,2014T3,pais,NL,Países Bajos,,96.94
+prc_hpi_q,2014T4,pais,NL,Países Bajos,,97.31
+prc_hpi_q,2015T1,pais,NL,Países Bajos,,98.29
+prc_hpi_q,2015T2,pais,NL,Países Bajos,,99.2
+prc_hpi_q,2015T3,pais,NL,Países Bajos,,101.02
+prc_hpi_q,2015T4,pais,NL,Países Bajos,,101.5
+prc_hpi_q,2016T1,pais,NL,Países Bajos,,102.52
+prc_hpi_q,2016T2,pais,NL,Países Bajos,,104.03
+prc_hpi_q,2016T3,pais,NL,Países Bajos,,106.58
+prc_hpi_q,2016T4,pais,NL,Países Bajos,,108.03
+prc_hpi_q,2017T1,pais,NL,Países Bajos,,110.2
+prc_hpi_q,2017T2,pais,NL,Países Bajos,,112.06
+prc_hpi_q,2017T3,pais,NL,Países Bajos,,115.22
+prc_hpi_q,2017T4,pais,NL,Países Bajos,,117.74
+prc_hpi_q,2018T1,pais,NL,Países Bajos,,120.32
+prc_hpi_q,2018T2,pais,NL,Países Bajos,,122.64
+prc_hpi_q,2018T3,pais,NL,Países Bajos,,126.45
+prc_hpi_q,2018T4,pais,NL,Países Bajos,,128.2
+prc_hpi_q,2019T1,pais,NL,Países Bajos,,130.34
+prc_hpi_q,2019T2,pais,NL,Países Bajos,,132.15
+prc_hpi_q,2019T3,pais,NL,Países Bajos,,134.49
+prc_hpi_q,2019T4,pais,NL,Países Bajos,,136.54
+prc_hpi_q,2020T1,pais,NL,Países Bajos,,139.3
+prc_hpi_q,2020T2,pais,NL,Países Bajos,,142.6
+prc_hpi_q,2020T3,pais,NL,Países Bajos,,146
+prc_hpi_q,2020T4,pais,NL,Países Bajos,,148.37
+prc_hpi_q,2021T1,pais,NL,Países Bajos,,153.72
+prc_hpi_q,2021T2,pais,NL,Países Bajos,,160.55
+prc_hpi_q,2021T3,pais,NL,Países Bajos,,169.59
+prc_hpi_q,2021T4,pais,NL,Países Bajos,,175.9
+prc_hpi_q,2022T1,pais,NL,Países Bajos,,182.94
+prc_hpi_q,2022T2,pais,NL,Países Bajos,,188.58
+prc_hpi_q,2022T3,pais,NL,Países Bajos,,189.95
+prc_hpi_q,2022T4,pais,NL,Países Bajos,,185.89
+prc_hpi_q,2023T1,pais,NL,Países Bajos,,183.14
+prc_hpi_q,2023T2,pais,NL,Países Bajos,,180.92
+prc_hpi_q,2023T3,pais,NL,Países Bajos,,182.91
+prc_hpi_q,2023T4,pais,NL,Países Bajos,,186.07
+prc_hpi_q,2024T1,pais,NL,Países Bajos,,189.87
+prc_hpi_q,2024T2,pais,NL,Países Bajos,,194.81
+prc_hpi_q,2024T3,pais,NL,Países Bajos,,201.98
+prc_hpi_q,2024T4,pais,NL,Países Bajos,,206.31
+prc_hpi_q,2025T1,pais,NL,Países Bajos,,210.27
+prc_hpi_q,2025T2,pais,NL,Países Bajos,,213.35
+prc_hpi_q,2025T3,pais,NL,Países Bajos,,217.95
+prc_hpi_q,2025T4,pais,NL,Países Bajos,,219.02
+prc_hpi_q,2026T1,pais,NL,Países Bajos,,221.43
+prc_hpi_q,2026T2,pais,NL,Países Bajos,p,222.62
+prc_hpi_q,2005T1,pais,NO,Noruega,d,52.88
+prc_hpi_q,2005T2,pais,NO,Noruega,d,54.35
+prc_hpi_q,2005T3,pais,NO,Noruega,d,54.84
+prc_hpi_q,2005T4,pais,NO,Noruega,d,54.89
+prc_hpi_q,2006T1,pais,NO,Noruega,d,58.31
+prc_hpi_q,2006T2,pais,NO,Noruega,d,61.19
+prc_hpi_q,2006T3,pais,NO,Noruega,d,63.2
+prc_hpi_q,2006T4,pais,NO,Noruega,d,63.95
+prc_hpi_q,2007T1,pais,NO,Noruega,d,67.97
+prc_hpi_q,2007T2,pais,NO,Noruega,d,70.51
+prc_hpi_q,2007T3,pais,NO,Noruega,d,70.41
+prc_hpi_q,2007T4,pais,NO,Noruega,d,68.83
+prc_hpi_q,2008T1,pais,NO,Noruega,d,70.46
+prc_hpi_q,2008T2,pais,NO,Noruega,d,71.33
+prc_hpi_q,2008T3,pais,NO,Noruega,d,68.89
+prc_hpi_q,2008T4,pais,NO,Noruega,d,64.06
+prc_hpi_q,2009T1,pais,NO,Noruega,d,66.72
+prc_hpi_q,2009T2,pais,NO,Noruega,d,70.25
+prc_hpi_q,2009T3,pais,NO,Noruega,d,71.49
+prc_hpi_q,2009T4,pais,NO,Noruega,d,71.49
+prc_hpi_q,2010T1,pais,NO,Noruega,,73.93
+prc_hpi_q,2010T2,pais,NO,Noruega,,76.65
+prc_hpi_q,2010T3,pais,NO,Noruega,,76.27
+prc_hpi_q,2010T4,pais,NO,Noruega,,76.21
+prc_hpi_q,2011T1,pais,NO,Noruega,,80.12
+prc_hpi_q,2011T2,pais,NO,Noruega,,82.16
+prc_hpi_q,2011T3,pais,NO,Noruega,,82.48
+prc_hpi_q,2011T4,pais,NO,Noruega,,83.05
+prc_hpi_q,2012T1,pais,NO,Noruega,,85.07
+prc_hpi_q,2012T2,pais,NO,Noruega,,87.82
+prc_hpi_q,2012T3,pais,NO,Noruega,,88.28
+prc_hpi_q,2012T4,pais,NO,Noruega,,88.73
+prc_hpi_q,2013T1,pais,NO,Noruega,,91.21
+prc_hpi_q,2013T2,pais,NO,Noruega,,92.25
+prc_hpi_q,2013T3,pais,NO,Noruega,,91.75
+prc_hpi_q,2013T4,pais,NO,Noruega,,89.76
+prc_hpi_q,2014T1,pais,NO,Noruega,,90.92
+prc_hpi_q,2014T2,pais,NO,Noruega,,94.26
+prc_hpi_q,2014T3,pais,NO,Noruega,,94.89
+prc_hpi_q,2014T4,pais,NO,Noruega,,94.88
+prc_hpi_q,2015T1,pais,NO,Noruega,,98.29
+prc_hpi_q,2015T2,pais,NO,Noruega,,100.66
+prc_hpi_q,2015T3,pais,NO,Noruega,,100.93
+prc_hpi_q,2015T4,pais,NO,Noruega,,100.12
+prc_hpi_q,2016T1,pais,NO,Noruega,,102.86
+prc_hpi_q,2016T2,pais,NO,Noruega,,107.18
+prc_hpi_q,2016T3,pais,NO,Noruega,,109.87
+prc_hpi_q,2016T4,pais,NO,Noruega,,111.61
+prc_hpi_q,2017T1,pais,NO,Noruega,,114.86
+prc_hpi_q,2017T2,pais,NO,Noruega,,115.54
+prc_hpi_q,2017T3,pais,NO,Noruega,,112.35
+prc_hpi_q,2017T4,pais,NO,Noruega,,112.23
+prc_hpi_q,2018T1,pais,NO,Noruega,,113.57
+prc_hpi_q,2018T2,pais,NO,Noruega,,116.08
+prc_hpi_q,2018T3,pais,NO,Noruega,,116.29
+prc_hpi_q,2018T4,pais,NO,Noruega,,116.16
+prc_hpi_q,2019T1,pais,NO,Noruega,,118.54
+prc_hpi_q,2019T2,pais,NO,Noruega,,121.68
+prc_hpi_q,2019T3,pais,NO,Noruega,,120.52
+prc_hpi_q,2019T4,pais,NO,Noruega,,119.97
+prc_hpi_q,2020T1,pais,NO,Noruega,,122.18
+prc_hpi_q,2020T2,pais,NO,Noruega,,125.53
+prc_hpi_q,2020T3,pais,NO,Noruega,,128.18
+prc_hpi_q,2020T4,pais,NO,Noruega,,128.54
+prc_hpi_q,2021T1,pais,NO,Noruega,,134.2
+prc_hpi_q,2021T2,pais,NO,Noruega,,138.47
+prc_hpi_q,2021T3,pais,NO,Noruega,,139.48
+prc_hpi_q,2021T4,pais,NO,Noruega,,138.48
+prc_hpi_q,2022T1,pais,NO,Noruega,,144.62
+prc_hpi_q,2022T2,pais,NO,Noruega,,147.68
+prc_hpi_q,2022T3,pais,NO,Noruega,,147.93
+prc_hpi_q,2022T4,pais,NO,Noruega,,142.62
+prc_hpi_q,2023T1,pais,NO,Noruega,,147.07
+prc_hpi_q,2023T2,pais,NO,Noruega,,150.5
+prc_hpi_q,2023T3,pais,NO,Noruega,,147.25
+prc_hpi_q,2023T4,pais,NO,Noruega,,145.68
+prc_hpi_q,2024T1,pais,NO,Noruega,,149.75
+prc_hpi_q,2024T2,pais,NO,Noruega,,154.96
+prc_hpi_q,2024T3,pais,NO,Noruega,,154.35
+prc_hpi_q,2024T4,pais,NO,Noruega,,152.59
+prc_hpi_q,2025T1,pais,NO,Noruega,,159.86
+prc_hpi_q,2025T2,pais,NO,Noruega,,163.15
+prc_hpi_q,2025T3,pais,NO,Noruega,,162.28
+prc_hpi_q,2025T4,pais,NO,Noruega,,161.36
+prc_hpi_q,2026T1,pais,NO,Noruega,,167.25
+prc_hpi_q,2026T2,pais,NO,Noruega,,170.02
+prc_hpi_q,2010T1,pais,PL,Polonia,,104.6
+prc_hpi_q,2010T2,pais,PL,Polonia,,105.87
+prc_hpi_q,2010T3,pais,PL,Polonia,,106.02
+prc_hpi_q,2010T4,pais,PL,Polonia,,105.95
+prc_hpi_q,2011T1,pais,PL,Polonia,,105.88
+prc_hpi_q,2011T2,pais,PL,Polonia,,106.57
+prc_hpi_q,2011T3,pais,PL,Polonia,,105.41
+prc_hpi_q,2011T4,pais,PL,Polonia,,104.92
+prc_hpi_q,2012T1,pais,PL,Polonia,,103.5
+prc_hpi_q,2012T2,pais,PL,Polonia,,102.82
+prc_hpi_q,2012T3,pais,PL,Polonia,,101.41
+prc_hpi_q,2012T4,pais,PL,Polonia,,100.29
+prc_hpi_q,2013T1,pais,PL,Polonia,,97.7
+prc_hpi_q,2013T2,pais,PL,Polonia,,97.52
+prc_hpi_q,2013T3,pais,PL,Polonia,,97.43
+prc_hpi_q,2013T4,pais,PL,Polonia,,97.49
+prc_hpi_q,2014T1,pais,PL,Polonia,,97.15
+prc_hpi_q,2014T2,pais,PL,Polonia,,99.3
+prc_hpi_q,2014T3,pais,PL,Polonia,,98.66
+prc_hpi_q,2014T4,pais,PL,Polonia,,98.89
+prc_hpi_q,2015T1,pais,PL,Polonia,,99.06
+prc_hpi_q,2015T2,pais,PL,Polonia,,100.43
+prc_hpi_q,2015T3,pais,PL,Polonia,,100.63
+prc_hpi_q,2015T4,pais,PL,Polonia,,99.88
+prc_hpi_q,2016T1,pais,PL,Polonia,,100
+prc_hpi_q,2016T2,pais,PL,Polonia,,100.84
+prc_hpi_q,2016T3,pais,PL,Polonia,,102.73
+prc_hpi_q,2016T4,pais,PL,Polonia,,103.86
+prc_hpi_q,2017T1,pais,PL,Polonia,,103.33
+prc_hpi_q,2017T2,pais,PL,Polonia,,105.44
+prc_hpi_q,2017T3,pais,PL,Polonia,,106.5
+prc_hpi_q,2017T4,pais,PL,Polonia,,107.86
+prc_hpi_q,2018T1,pais,PL,Polonia,,109.48
+prc_hpi_q,2018T2,pais,PL,Polonia,,111.95
+prc_hpi_q,2018T3,pais,PL,Polonia,,113.43
+prc_hpi_q,2018T4,pais,PL,Polonia,,116.11
+prc_hpi_q,2019T1,pais,PL,Polonia,,118.34
+prc_hpi_q,2019T2,pais,PL,Polonia,,121.1
+prc_hpi_q,2019T3,pais,PL,Polonia,,123.59
+prc_hpi_q,2019T4,pais,PL,Polonia,,127.06
+prc_hpi_q,2020T1,pais,PL,Polonia,,131.66
+prc_hpi_q,2020T2,pais,PL,Polonia,,134.31
+prc_hpi_q,2020T3,pais,PL,Polonia,,137.06
+prc_hpi_q,2020T4,pais,PL,Polonia,,138.42
+prc_hpi_q,2021T1,pais,PL,Polonia,,141.16
+prc_hpi_q,2021T2,pais,PL,Polonia,,145.5
+prc_hpi_q,2021T3,pais,PL,Polonia,,149.28
+prc_hpi_q,2021T4,pais,PL,Polonia,,155.15
+prc_hpi_q,2022T1,pais,PL,Polonia,,160.3
+prc_hpi_q,2022T2,pais,PL,Polonia,,163.5
+prc_hpi_q,2022T3,pais,PL,Polonia,,167.38
+prc_hpi_q,2022T4,pais,PL,Polonia,,169.64
+prc_hpi_q,2023T1,pais,PL,Polonia,,169.52
+prc_hpi_q,2023T2,pais,PL,Polonia,,175
+prc_hpi_q,2023T3,pais,PL,Polonia,,182.88
+prc_hpi_q,2023T4,pais,PL,Polonia,,191.72
+prc_hpi_q,2024T1,pais,PL,Polonia,,200.04
+prc_hpi_q,2024T2,pais,PL,Polonia,,205.92
+prc_hpi_q,2024T3,pais,PL,Polonia,,209.2
+prc_hpi_q,2024T4,pais,PL,Polonia,,211.65
+prc_hpi_q,2025T1,pais,PL,Polonia,,213.2
+prc_hpi_q,2025T2,pais,PL,Polonia,,215.65
+prc_hpi_q,2025T3,pais,PL,Polonia,,217.54
+prc_hpi_q,2025T4,pais,PL,Polonia,,220.82
+prc_hpi_q,2026T1,pais,PL,Polonia,,225.89
+prc_hpi_q,2026T2,pais,PL,Polonia,,229.22
+prc_hpi_q,2008T1,pais,PT,Portugal,,109.23
+prc_hpi_q,2008T2,pais,PT,Portugal,,109.59
+prc_hpi_q,2008T3,pais,PT,Portugal,,106.56
+prc_hpi_q,2008T4,pais,PT,Portugal,,104.74
+prc_hpi_q,2009T1,pais,PT,Portugal,,105.67
+prc_hpi_q,2009T2,pais,PT,Portugal,,106.65
+prc_hpi_q,2009T3,pais,PT,Portugal,,106.7
+prc_hpi_q,2009T4,pais,PT,Portugal,,107.13
+prc_hpi_q,2010T1,pais,PT,Portugal,,107.74
+prc_hpi_q,2010T2,pais,PT,Portugal,,108.16
+prc_hpi_q,2010T3,pais,PT,Portugal,,107.32
+prc_hpi_q,2010T4,pais,PT,Portugal,,106.21
+prc_hpi_q,2011T1,pais,PT,Portugal,,105.45
+prc_hpi_q,2011T2,pais,PT,Portugal,,103.18
+prc_hpi_q,2011T3,pais,PT,Portugal,,101.49
+prc_hpi_q,2011T4,pais,PT,Portugal,,98.25
+prc_hpi_q,2012T1,pais,PT,Portugal,,96.84
+prc_hpi_q,2012T2,pais,PT,Portugal,,94.64
+prc_hpi_q,2012T3,pais,PT,Portugal,,93.7
+prc_hpi_q,2012T4,pais,PT,Portugal,,94.31
+prc_hpi_q,2013T1,pais,PT,Portugal,,92.45
+prc_hpi_q,2013T2,pais,PT,Portugal,,92.25
+prc_hpi_q,2013T3,pais,PT,Portugal,,92.75
+prc_hpi_q,2013T4,pais,PT,Portugal,,94.89
+prc_hpi_q,2014T1,pais,PT,Portugal,,96.16
+prc_hpi_q,2014T2,pais,PT,Portugal,,97.7
+prc_hpi_q,2014T3,pais,PT,Portugal,,97.31
+prc_hpi_q,2014T4,pais,PT,Portugal,,96.98
+prc_hpi_q,2015T1,pais,PT,Portugal,,96.94
+prc_hpi_q,2015T2,pais,PT,Portugal,,100.57
+prc_hpi_q,2015T3,pais,PT,Portugal,,100.65
+prc_hpi_q,2015T4,pais,PT,Portugal,,101.84
+prc_hpi_q,2016T1,pais,PT,Portugal,,103.67
+prc_hpi_q,2016T2,pais,PT,Portugal,,106.91
+prc_hpi_q,2016T3,pais,PT,Portugal,,108.31
+prc_hpi_q,2016T4,pais,PT,Portugal,,109.57
+prc_hpi_q,2017T1,pais,PT,Portugal,,111.89
+prc_hpi_q,2017T2,pais,PT,Portugal,,115.51
+prc_hpi_q,2017T3,pais,PT,Portugal,,119.6
+prc_hpi_q,2017T4,pais,PT,Portugal,,121.06
+prc_hpi_q,2018T1,pais,PT,Portugal,,125.58
+prc_hpi_q,2018T2,pais,PT,Portugal,,128.49
+prc_hpi_q,2018T3,pais,PT,Portugal,,129.72
+prc_hpi_q,2018T4,pais,PT,Portugal,,132.34
+prc_hpi_q,2019T1,pais,PT,Portugal,,137.14
+prc_hpi_q,2019T2,pais,PT,Portugal,,140.65
+prc_hpi_q,2019T3,pais,PT,Portugal,,143.67
+prc_hpi_q,2019T4,pais,PT,Portugal,,146.07
+prc_hpi_q,2020T1,pais,PT,Portugal,,151.67
+prc_hpi_q,2020T2,pais,PT,Portugal,,154.34
+prc_hpi_q,2020T3,pais,PT,Portugal,,153.61
+prc_hpi_q,2020T4,pais,PT,Portugal,,157.69
+prc_hpi_q,2021T1,pais,PT,Portugal,,161.7
+prc_hpi_q,2021T2,pais,PT,Portugal,,166.4
+prc_hpi_q,2021T3,pais,PT,Portugal,,171.3
+prc_hpi_q,2021T4,pais,PT,Portugal,,175.96
+prc_hpi_q,2022T1,pais,PT,Portugal,,182.64
+prc_hpi_q,2022T2,pais,PT,Portugal,,188.31
+prc_hpi_q,2022T3,pais,PT,Portugal,,193.82
+prc_hpi_q,2022T4,pais,PT,Portugal,,195.91
+prc_hpi_q,2023T1,pais,PT,Portugal,,198.55
+prc_hpi_q,2023T2,pais,PT,Portugal,,204.74
+prc_hpi_q,2023T3,pais,PT,Portugal,,208.48
+prc_hpi_q,2023T4,pais,PT,Portugal,,211.27
+prc_hpi_q,2024T1,pais,PT,Portugal,,212.45
+prc_hpi_q,2024T2,pais,PT,Portugal,,220.74
+prc_hpi_q,2024T3,pais,PT,Portugal,,228.89
+prc_hpi_q,2024T4,pais,PT,Portugal,,235.68
+prc_hpi_q,2025T1,pais,PT,Portugal,,247.05
+prc_hpi_q,2025T2,pais,PT,Portugal,,258.78
+prc_hpi_q,2025T3,pais,PT,Portugal,,269.35
+prc_hpi_q,2025T4,pais,PT,Portugal,,280.21
+prc_hpi_q,2026T1,pais,PT,Portugal,,290.98
+prc_hpi_q,2026T2,pais,PT,Portugal,,301.43
+prc_hpi_q,2009T1,pais,RO,Rumanía,,132.7
+prc_hpi_q,2009T2,pais,RO,Rumanía,,126.97
+prc_hpi_q,2009T3,pais,RO,Rumanía,,126.51
+prc_hpi_q,2009T4,pais,RO,Rumanía,,130.93
+prc_hpi_q,2010T1,pais,RO,Rumanía,,123.93
+prc_hpi_q,2010T2,pais,RO,Rumanía,,121.99
+prc_hpi_q,2010T3,pais,RO,Rumanía,,117.48
+prc_hpi_q,2010T4,pais,RO,Rumanía,,114.77
+prc_hpi_q,2011T1,pais,RO,Rumanía,,110.14
+prc_hpi_q,2011T2,pais,RO,Rumanía,,108.11
+prc_hpi_q,2011T3,pais,RO,Rumanía,,102.31
+prc_hpi_q,2011T4,pais,RO,Rumanía,,98.75
+prc_hpi_q,2012T1,pais,RO,Rumanía,,101.74
+prc_hpi_q,2012T2,pais,RO,Rumanía,,101.15
+prc_hpi_q,2012T3,pais,RO,Rumanía,,97.44
+prc_hpi_q,2012T4,pais,RO,Rumanía,,97.71
+prc_hpi_q,2013T1,pais,RO,Rumanía,,100.99
+prc_hpi_q,2013T2,pais,RO,Rumanía,,100.42
+prc_hpi_q,2013T3,pais,RO,Rumanía,,98.04
+prc_hpi_q,2013T4,pais,RO,Rumanía,,97.59
+prc_hpi_q,2014T1,pais,RO,Rumanía,,98.37
+prc_hpi_q,2014T2,pais,RO,Rumanía,,96.88
+prc_hpi_q,2014T3,pais,RO,Rumanía,,96.01
+prc_hpi_q,2014T4,pais,RO,Rumanía,,97.62
+prc_hpi_q,2015T1,pais,RO,Rumanía,,101.01
+prc_hpi_q,2015T2,pais,RO,Rumanía,,99.76
+prc_hpi_q,2015T3,pais,RO,Rumanía,,98.87
+prc_hpi_q,2015T4,pais,RO,Rumanía,,100.36
+prc_hpi_q,2016T1,pais,RO,Rumanía,,103.65
+prc_hpi_q,2016T2,pais,RO,Rumanía,,106.59
+prc_hpi_q,2016T3,pais,RO,Rumanía,,105.86
+prc_hpi_q,2016T4,pais,RO,Rumanía,,107.7
+prc_hpi_q,2017T1,pais,RO,Rumanía,,108.96
+prc_hpi_q,2017T2,pais,RO,Rumanía,,114.27
+prc_hpi_q,2017T3,pais,RO,Rumanía,,112.44
+prc_hpi_q,2017T4,pais,RO,Rumanía,,113.75
+prc_hpi_q,2018T1,pais,RO,Rumanía,,116.1
+prc_hpi_q,2018T2,pais,RO,Rumanía,,119.66
+prc_hpi_q,2018T3,pais,RO,Rumanía,,118.88
+prc_hpi_q,2018T4,pais,RO,Rumanía,,119.83
+prc_hpi_q,2019T1,pais,RO,Rumanía,,119.91
+prc_hpi_q,2019T2,pais,RO,Rumanía,,121.79
+prc_hpi_q,2019T3,pais,RO,Rumanía,,123.57
+prc_hpi_q,2019T4,pais,RO,Rumanía,,125.49
+prc_hpi_q,2020T1,pais,RO,Rumanía,,129.62
+prc_hpi_q,2020T2,pais,RO,Rumanía,,129.77
+prc_hpi_q,2020T3,pais,RO,Rumanía,,126.38
+prc_hpi_q,2020T4,pais,RO,Rumanía,,127.97
+prc_hpi_q,2021T1,pais,RO,Rumanía,,131.45
+prc_hpi_q,2021T2,pais,RO,Rumanía,,133.61
+prc_hpi_q,2021T3,pais,RO,Rumanía,,133.78
+prc_hpi_q,2021T4,pais,RO,Rumanía,,137.51
+prc_hpi_q,2022T1,pais,RO,Rumanía,,139.82
+prc_hpi_q,2022T2,pais,RO,Rumanía,,144.94
+prc_hpi_q,2022T3,pais,RO,Rumanía,,143.2
+prc_hpi_q,2022T4,pais,RO,Rumanía,,146.83
+prc_hpi_q,2023T1,pais,RO,Rumanía,,146.28
+prc_hpi_q,2023T2,pais,RO,Rumanía,,145.14
+prc_hpi_q,2023T3,pais,RO,Rumanía,,150.02
+prc_hpi_q,2023T4,pais,RO,Rumanía,,152.28
+prc_hpi_q,2024T1,pais,RO,Rumanía,,154.26
+prc_hpi_q,2024T2,pais,RO,Rumanía,,155.06
+prc_hpi_q,2024T3,pais,RO,Rumanía,,155.86
+prc_hpi_q,2024T4,pais,RO,Rumanía,,158.36
+prc_hpi_q,2025T1,pais,RO,Rumanía,,161.75
+prc_hpi_q,2025T2,pais,RO,Rumanía,,162.38
+prc_hpi_q,2025T3,pais,RO,Rumanía,,166.14
+prc_hpi_q,2025T4,pais,RO,Rumanía,,168.99
+prc_hpi_q,2026T1,pais,RO,Rumanía,,174.41
+prc_hpi_q,2026T2,pais,RO,Rumanía,,182.04
+prc_hpi_q,2005T1,pais,SE,Suecia,,49.47
+prc_hpi_q,2005T2,pais,SE,Suecia,,51.12
+prc_hpi_q,2005T3,pais,SE,Suecia,,53.09
+prc_hpi_q,2005T4,pais,SE,Suecia,,54.48
+prc_hpi_q,2006T1,pais,SE,Suecia,,56.39
+prc_hpi_q,2006T2,pais,SE,Suecia,,58
+prc_hpi_q,2006T3,pais,SE,Suecia,,59.54
+prc_hpi_q,2006T4,pais,SE,Suecia,,59.9
+prc_hpi_q,2007T1,pais,SE,Suecia,,62.19
+prc_hpi_q,2007T2,pais,SE,Suecia,,65.98
+prc_hpi_q,2007T3,pais,SE,Suecia,,68.36
+prc_hpi_q,2007T4,pais,SE,Suecia,,66.41
+prc_hpi_q,2008T1,pais,SE,Suecia,,66.61
+prc_hpi_q,2008T2,pais,SE,Suecia,,67.9
+prc_hpi_q,2008T3,pais,SE,Suecia,,67.42
+prc_hpi_q,2008T4,pais,SE,Suecia,,63.96
+prc_hpi_q,2009T1,pais,SE,Suecia,,65.72
+prc_hpi_q,2009T2,pais,SE,Suecia,,67.65
+prc_hpi_q,2009T3,pais,SE,Suecia,,69.51
+prc_hpi_q,2009T4,pais,SE,Suecia,,71.38
+prc_hpi_q,2010T1,pais,SE,Suecia,,72.44
+prc_hpi_q,2010T2,pais,SE,Suecia,,73.33
+prc_hpi_q,2010T3,pais,SE,Suecia,,74.44
+prc_hpi_q,2010T4,pais,SE,Suecia,,75.65
+prc_hpi_q,2011T1,pais,SE,Suecia,,76.32
+prc_hpi_q,2011T2,pais,SE,Suecia,,76.34
+prc_hpi_q,2011T3,pais,SE,Suecia,,76.16
+prc_hpi_q,2011T4,pais,SE,Suecia,,74.67
+prc_hpi_q,2012T1,pais,SE,Suecia,,75.55
+prc_hpi_q,2012T2,pais,SE,Suecia,,76.66
+prc_hpi_q,2012T3,pais,SE,Suecia,,77.56
+prc_hpi_q,2012T4,pais,SE,Suecia,,77.53
+prc_hpi_q,2013T1,pais,SE,Suecia,,78.69
+prc_hpi_q,2013T2,pais,SE,Suecia,,80.13
+prc_hpi_q,2013T3,pais,SE,Suecia,,81.54
+prc_hpi_q,2013T4,pais,SE,Suecia,,82.78
+prc_hpi_q,2014T1,pais,SE,Suecia,,85.18
+prc_hpi_q,2014T2,pais,SE,Suecia,,87.07
+prc_hpi_q,2014T3,pais,SE,Suecia,,89.97
+prc_hpi_q,2014T4,pais,SE,Suecia,,91.39
+prc_hpi_q,2015T1,pais,SE,Suecia,,95.21
+prc_hpi_q,2015T2,pais,SE,Suecia,,98.37
+prc_hpi_q,2015T3,pais,SE,Suecia,,102.12
+prc_hpi_q,2015T4,pais,SE,Suecia,,104.3
+prc_hpi_q,2016T1,pais,SE,Suecia,,105.66
+prc_hpi_q,2016T2,pais,SE,Suecia,,106.9
+prc_hpi_q,2016T3,pais,SE,Suecia,,109.35
+prc_hpi_q,2016T4,pais,SE,Suecia,,111.06
+prc_hpi_q,2017T1,pais,SE,Suecia,,114.02
+prc_hpi_q,2017T2,pais,SE,Suecia,,115.97
+prc_hpi_q,2017T3,pais,SE,Suecia,,117.59
+prc_hpi_q,2017T4,pais,SE,Suecia,,114.13
+prc_hpi_q,2018T1,pais,SE,Suecia,,113.24
+prc_hpi_q,2018T2,pais,SE,Suecia,,114.04
+prc_hpi_q,2018T3,pais,SE,Suecia,,115.16
+prc_hpi_q,2018T4,pais,SE,Suecia,,114.96
+prc_hpi_q,2019T1,pais,SE,Suecia,,114.97
+prc_hpi_q,2019T2,pais,SE,Suecia,,116.51
+prc_hpi_q,2019T3,pais,SE,Suecia,,118.54
+prc_hpi_q,2019T4,pais,SE,Suecia,,118.73
+prc_hpi_q,2020T1,pais,SE,Suecia,,120.2
+prc_hpi_q,2020T2,pais,SE,Suecia,,120.3
+prc_hpi_q,2020T3,pais,SE,Suecia,,122.95
+prc_hpi_q,2020T4,pais,SE,Suecia,,124.99
+prc_hpi_q,2021T1,pais,SE,Suecia,,128.9
+prc_hpi_q,2021T2,pais,SE,Suecia,,133.44
+prc_hpi_q,2021T3,pais,SE,Suecia,,136.89
+prc_hpi_q,2021T4,pais,SE,Suecia,,138.62
+prc_hpi_q,2022T1,pais,SE,Suecia,,142.19
+prc_hpi_q,2022T2,pais,SE,Suecia,,142.86
+prc_hpi_q,2022T3,pais,SE,Suecia,,138.46
+prc_hpi_q,2022T4,pais,SE,Suecia,,133.49
+prc_hpi_q,2023T1,pais,SE,Suecia,,132.64
+prc_hpi_q,2023T2,pais,SE,Suecia,,133.21
+prc_hpi_q,2023T3,pais,SE,Suecia,,132.68
+prc_hpi_q,2023T4,pais,SE,Suecia,,129.68
+prc_hpi_q,2024T1,pais,SE,Suecia,,130.53
+prc_hpi_q,2024T2,pais,SE,Suecia,,132.19
+prc_hpi_q,2024T3,pais,SE,Suecia,,132.98
+prc_hpi_q,2024T4,pais,SE,Suecia,,132.43
+prc_hpi_q,2025T1,pais,SE,Suecia,,133.28
+prc_hpi_q,2025T2,pais,SE,Suecia,,132.96
+prc_hpi_q,2025T3,pais,SE,Suecia,,133.4
+prc_hpi_q,2025T4,pais,SE,Suecia,,134
+prc_hpi_q,2026T1,pais,SE,Suecia,,136.76
+prc_hpi_q,2026T2,pais,SE,Suecia,,139.35
+prc_hpi_q,2007T1,pais,SI,Eslovenia,,115.66
+prc_hpi_q,2007T2,pais,SI,Eslovenia,,118.12
+prc_hpi_q,2007T3,pais,SI,Eslovenia,,122.08
+prc_hpi_q,2007T4,pais,SI,Eslovenia,,127.52
+prc_hpi_q,2008T1,pais,SI,Eslovenia,,129.32
+prc_hpi_q,2008T2,pais,SI,Eslovenia,,129.08
+prc_hpi_q,2008T3,pais,SI,Eslovenia,,131.52
+prc_hpi_q,2008T4,pais,SI,Eslovenia,,127.31
+prc_hpi_q,2009T1,pais,SI,Eslovenia,,119.37
+prc_hpi_q,2009T2,pais,SI,Eslovenia,,116.93
+prc_hpi_q,2009T3,pais,SI,Eslovenia,,114.95
+prc_hpi_q,2009T4,pais,SI,Eslovenia,,116.97
+prc_hpi_q,2010T1,pais,SI,Eslovenia,,117.41
+prc_hpi_q,2010T2,pais,SI,Eslovenia,,118.08
+prc_hpi_q,2010T3,pais,SI,Eslovenia,,116.53
+prc_hpi_q,2010T4,pais,SI,Eslovenia,,116.8
+prc_hpi_q,2011T1,pais,SI,Eslovenia,,122.24
+prc_hpi_q,2011T2,pais,SI,Eslovenia,,121.89
+prc_hpi_q,2011T3,pais,SI,Eslovenia,,119.01
+prc_hpi_q,2011T4,pais,SI,Eslovenia,,118.4
+prc_hpi_q,2012T1,pais,SI,Eslovenia,,113.6
+prc_hpi_q,2012T2,pais,SI,Eslovenia,,114.91
+prc_hpi_q,2012T3,pais,SI,Eslovenia,,111.9
+prc_hpi_q,2012T4,pais,SI,Eslovenia,,107.95
+prc_hpi_q,2013T1,pais,SI,Eslovenia,,108.72
+prc_hpi_q,2013T2,pais,SI,Eslovenia,,109.6
+prc_hpi_q,2013T3,pais,SI,Eslovenia,,103.3
+prc_hpi_q,2013T4,pais,SI,Eslovenia,,103.22
+prc_hpi_q,2014T1,pais,SI,Eslovenia,,101.51
+prc_hpi_q,2014T2,pais,SI,Eslovenia,,98.84
+prc_hpi_q,2014T3,pais,SI,Eslovenia,,97.77
+prc_hpi_q,2014T4,pais,SI,Eslovenia,,98.69
+prc_hpi_q,2015T1,pais,SI,Eslovenia,,100.11
+prc_hpi_q,2015T2,pais,SI,Eslovenia,,102.38
+prc_hpi_q,2015T3,pais,SI,Eslovenia,,98.77
+prc_hpi_q,2015T4,pais,SI,Eslovenia,,98.74
+prc_hpi_q,2016T1,pais,SI,Eslovenia,,100.94
+prc_hpi_q,2016T2,pais,SI,Eslovenia,,102.84
+prc_hpi_q,2016T3,pais,SI,Eslovenia,,103.69
+prc_hpi_q,2016T4,pais,SI,Eslovenia,,105.54
+prc_hpi_q,2017T1,pais,SI,Eslovenia,,107.68
+prc_hpi_q,2017T2,pais,SI,Eslovenia,,111.33
+prc_hpi_q,2017T3,pais,SI,Eslovenia,,112.17
+prc_hpi_q,2017T4,pais,SI,Eslovenia,,115.96
+prc_hpi_q,2018T1,pais,SI,Eslovenia,,118.04
+prc_hpi_q,2018T2,pais,SI,Eslovenia,,119.93
+prc_hpi_q,2018T3,pais,SI,Eslovenia,,122.67
+prc_hpi_q,2018T4,pais,SI,Eslovenia,,125.55
+prc_hpi_q,2019T1,pais,SI,Eslovenia,,127.02
+prc_hpi_q,2019T2,pais,SI,Eslovenia,,128.88
+prc_hpi_q,2019T3,pais,SI,Eslovenia,,131.27
+prc_hpi_q,2019T4,pais,SI,Eslovenia,,131.61
+prc_hpi_q,2020T1,pais,SI,Eslovenia,,132.99
+prc_hpi_q,2020T2,pais,SI,Eslovenia,,135.56
+prc_hpi_q,2020T3,pais,SI,Eslovenia,,135.65
+prc_hpi_q,2020T4,pais,SI,Eslovenia,,138.43
+prc_hpi_q,2021T1,pais,SI,Eslovenia,,142.65
+prc_hpi_q,2021T2,pais,SI,Eslovenia,,149.21
+prc_hpi_q,2021T3,pais,SI,Eslovenia,,153.15
+prc_hpi_q,2021T4,pais,SI,Eslovenia,,160.26
+prc_hpi_q,2022T1,pais,SI,Eslovenia,,166.93
+prc_hpi_q,2022T2,pais,SI,Eslovenia,,172.43
+prc_hpi_q,2022T3,pais,SI,Eslovenia,,176.4
+prc_hpi_q,2022T4,pais,SI,Eslovenia,,178.83
+prc_hpi_q,2023T1,pais,SI,Eslovenia,,181.96
+prc_hpi_q,2023T2,pais,SI,Eslovenia,,185.39
+prc_hpi_q,2023T3,pais,SI,Eslovenia,,186.33
+prc_hpi_q,2023T4,pais,SI,Eslovenia,,191.19
+prc_hpi_q,2024T1,pais,SI,Eslovenia,,195.44
+prc_hpi_q,2024T2,pais,SI,Eslovenia,,198.33
+prc_hpi_q,2024T3,pais,SI,Eslovenia,,201.54
+prc_hpi_q,2024T4,pais,SI,Eslovenia,,205.71
+prc_hpi_q,2025T1,pais,SI,Eslovenia,,208.11
+prc_hpi_q,2025T2,pais,SI,Eslovenia,,214.67
+prc_hpi_q,2025T3,pais,SI,Eslovenia,,215.89
+prc_hpi_q,2025T4,pais,SI,Eslovenia,,220.92
+prc_hpi_q,2026T1,pais,SI,Eslovenia,p,227.45
+prc_hpi_q,2026T2,pais,SI,Eslovenia,p,234.23
+prc_hpi_q,2006T1,pais,SK,Eslovaquia,,71.76
+prc_hpi_q,2006T2,pais,SK,Eslovaquia,,74.64
+prc_hpi_q,2006T3,pais,SK,Eslovaquia,,76.58
+prc_hpi_q,2006T4,pais,SK,Eslovaquia,,80.96
+prc_hpi_q,2007T1,pais,SK,Eslovaquia,,87.45
+prc_hpi_q,2007T2,pais,SK,Eslovaquia,,93.62
+prc_hpi_q,2007T3,pais,SK,Eslovaquia,,101.56
+prc_hpi_q,2007T4,pais,SK,Eslovaquia,,109.38
+prc_hpi_q,2008T1,pais,SK,Eslovaquia,,116.6
+prc_hpi_q,2008T2,pais,SK,Eslovaquia,,120.39
+prc_hpi_q,2008T3,pais,SK,Eslovaquia,,114.77
+prc_hpi_q,2008T4,pais,SK,Eslovaquia,,110.44
+prc_hpi_q,2009T1,pais,SK,Eslovaquia,,103.39
+prc_hpi_q,2009T2,pais,SK,Eslovaquia,,98.59
+prc_hpi_q,2009T3,pais,SK,Eslovaquia,,103.19
+prc_hpi_q,2009T4,pais,SK,Eslovaquia,,98.09
+prc_hpi_q,2010T1,pais,SK,Eslovaquia,,97.83
+prc_hpi_q,2010T2,pais,SK,Eslovaquia,,97.23
+prc_hpi_q,2010T3,pais,SK,Eslovaquia,,96.53
+prc_hpi_q,2010T4,pais,SK,Eslovaquia,,96.63
+prc_hpi_q,2011T1,pais,SK,Eslovaquia,,96.78
+prc_hpi_q,2011T2,pais,SK,Eslovaquia,,95.35
+prc_hpi_q,2011T3,pais,SK,Eslovaquia,,95.84
+prc_hpi_q,2011T4,pais,SK,Eslovaquia,,94.42
+prc_hpi_q,2012T1,pais,SK,Eslovaquia,,93.74
+prc_hpi_q,2012T2,pais,SK,Eslovaquia,,92.89
+prc_hpi_q,2012T3,pais,SK,Eslovaquia,,93.51
+prc_hpi_q,2012T4,pais,SK,Eslovaquia,,91.63
+prc_hpi_q,2013T1,pais,SK,Eslovaquia,,93.72
+prc_hpi_q,2013T2,pais,SK,Eslovaquia,,93.93
+prc_hpi_q,2013T3,pais,SK,Eslovaquia,,93.58
+prc_hpi_q,2013T4,pais,SK,Eslovaquia,,93.52
+prc_hpi_q,2014T1,pais,SK,Eslovaquia,,93.4
+prc_hpi_q,2014T2,pais,SK,Eslovaquia,,94.91
+prc_hpi_q,2014T3,pais,SK,Eslovaquia,,94.81
+prc_hpi_q,2014T4,pais,SK,Eslovaquia,,96.7
+prc_hpi_q,2015T1,pais,SK,Eslovaquia,,98.26
+prc_hpi_q,2015T2,pais,SK,Eslovaquia,,100.16
+prc_hpi_q,2015T3,pais,SK,Eslovaquia,,100.23
+prc_hpi_q,2015T4,pais,SK,Eslovaquia,,101.34
+prc_hpi_q,2016T1,pais,SK,Eslovaquia,,103.15
+prc_hpi_q,2016T2,pais,SK,Eslovaquia,,106.06
+prc_hpi_q,2016T3,pais,SK,Eslovaquia,,107.73
+prc_hpi_q,2016T4,pais,SK,Eslovaquia,,109.72
+prc_hpi_q,2017T1,pais,SK,Eslovaquia,,106.88
+prc_hpi_q,2017T2,pais,SK,Eslovaquia,,113.01
+prc_hpi_q,2017T3,pais,SK,Eslovaquia,,115.6
+prc_hpi_q,2017T4,pais,SK,Eslovaquia,,116.16
+prc_hpi_q,2018T1,pais,SK,Eslovaquia,,119.56
+prc_hpi_q,2018T2,pais,SK,Eslovaquia,,120.98
+prc_hpi_q,2018T3,pais,SK,Eslovaquia,,120.68
+prc_hpi_q,2018T4,pais,SK,Eslovaquia,,124.06
+prc_hpi_q,2019T1,pais,SK,Eslovaquia,,126.39
+prc_hpi_q,2019T2,pais,SK,Eslovaquia,,131.03
+prc_hpi_q,2019T3,pais,SK,Eslovaquia,,134.6
+prc_hpi_q,2019T4,pais,SK,Eslovaquia,,137.58
+prc_hpi_q,2020T1,pais,SK,Eslovaquia,,142.98
+prc_hpi_q,2020T2,pais,SK,Eslovaquia,,143.75
+prc_hpi_q,2020T3,pais,SK,Eslovaquia,,145.89
+prc_hpi_q,2020T4,pais,SK,Eslovaquia,,147.47
+prc_hpi_q,2021T1,pais,SK,Eslovaquia,,145.74
+prc_hpi_q,2021T2,pais,SK,Eslovaquia,,150.53
+prc_hpi_q,2021T3,pais,SK,Eslovaquia,,157.59
+prc_hpi_q,2021T4,pais,SK,Eslovaquia,,163.21
+prc_hpi_q,2022T1,pais,SK,Eslovaquia,,166.42
+prc_hpi_q,2022T2,pais,SK,Eslovaquia,,175.57
+prc_hpi_q,2022T3,pais,SK,Eslovaquia,,180.57
+prc_hpi_q,2022T4,pais,SK,Eslovaquia,,179.07
+prc_hpi_q,2023T1,pais,SK,Eslovaquia,,178.82
+prc_hpi_q,2023T2,pais,SK,Eslovaquia,,171.75
+prc_hpi_q,2023T3,pais,SK,Eslovaquia,,173.2
+prc_hpi_q,2023T4,pais,SK,Eslovaquia,,176.56
+prc_hpi_q,2024T1,pais,SK,Eslovaquia,,173.51
+prc_hpi_q,2024T2,pais,SK,Eslovaquia,,178.7
+prc_hpi_q,2024T3,pais,SK,Eslovaquia,,183.88
+prc_hpi_q,2024T4,pais,SK,Eslovaquia,,190.58
+prc_hpi_q,2025T1,pais,SK,Eslovaquia,,194.6
+prc_hpi_q,2025T2,pais,SK,Eslovaquia,,198.85
+prc_hpi_q,2025T3,pais,SK,Eslovaquia,,208.52
+prc_hpi_q,2025T4,pais,SK,Eslovaquia,,214.92
+prc_hpi_q,2026T1,pais,SK,Eslovaquia,,222.7
+prc_hpi_q,2026T2,pais,SK,Eslovaquia,,225.91
+prc_hpi_q,2010T1,pais,TR,Turquía,d,55.63
+prc_hpi_q,2010T2,pais,TR,Turquía,d,56.72
+prc_hpi_q,2010T3,pais,TR,Turquía,d,57.53
+prc_hpi_q,2010T4,pais,TR,Turquía,d,58.59
+prc_hpi_q,2011T1,pais,TR,Turquía,d,60.21
+prc_hpi_q,2011T2,pais,TR,Turquía,d,61.91
+prc_hpi_q,2011T3,pais,TR,Turquía,d,62.52
+prc_hpi_q,2011T4,pais,TR,Turquía,d,63.94
+prc_hpi_q,2012T1,pais,TR,Turquía,d,66.21
+prc_hpi_q,2012T2,pais,TR,Turquía,d,68.32
+prc_hpi_q,2012T3,pais,TR,Turquía,d,70.14
+prc_hpi_q,2012T4,pais,TR,Turquía,d,71.03
+prc_hpi_q,2013T1,pais,TR,Turquía,d,73.38
+prc_hpi_q,2013T2,pais,TR,Turquía,d,75.9
+prc_hpi_q,2013T3,pais,TR,Turquía,d,78.09
+prc_hpi_q,2013T4,pais,TR,Turquía,d,79.83
+prc_hpi_q,2014T1,pais,TR,Turquía,d,82.06
+prc_hpi_q,2014T2,pais,TR,Turquía,d,84.86
+prc_hpi_q,2014T3,pais,TR,Turquía,d,88.06
+prc_hpi_q,2014T4,pais,TR,Turquía,d,90.57
+prc_hpi_q,2015T1,pais,TR,Turquía,d,94.63
+prc_hpi_q,2015T2,pais,TR,Turquía,d,98.93
+prc_hpi_q,2015T3,pais,TR,Turquía,d,101.68
+prc_hpi_q,2015T4,pais,TR,Turquía,d,104.76
+prc_hpi_q,2016T1,pais,TR,Turquía,d,108.17
+prc_hpi_q,2016T2,pais,TR,Turquía,d,111.58
+prc_hpi_q,2016T3,pais,TR,Turquía,d,114.41
+prc_hpi_q,2016T4,pais,TR,Turquía,d,116.97
+prc_hpi_q,2017T1,pais,TR,Turquía,d,121.06
+prc_hpi_q,2017T2,pais,TR,Turquía,d,124.67
+prc_hpi_q,2017T3,pais,TR,Turquía,d,125.89
+prc_hpi_q,2017T4,pais,TR,Turquía,d,128.28
+prc_hpi_q,2018T1,pais,TR,Turquía,d,130.91
+prc_hpi_q,2018T2,pais,TR,Turquía,d,135.13
+prc_hpi_q,2018T3,pais,TR,Turquía,d,135.94
+prc_hpi_q,2018T4,pais,TR,Turquía,d,137.08
+prc_hpi_q,2019T1,pais,TR,Turquía,d,136.27
+prc_hpi_q,2019T2,pais,TR,Turquía,d,138.54
+prc_hpi_q,2019T3,pais,TR,Turquía,d,142.43
+prc_hpi_q,2019T4,pais,TR,Turquía,d,147.74
+prc_hpi_q,2020T1,pais,TR,Turquía,d,156.62
+prc_hpi_q,2020T2,pais,TR,Turquía,d,165.7
+prc_hpi_q,2020T3,pais,TR,Turquía,d,183.01
+prc_hpi_q,2020T4,pais,TR,Turquía,d,194.04
+prc_hpi_q,2021T1,pais,TR,Turquía,d,205.92
+prc_hpi_q,2021T2,pais,TR,Turquía,d,222.54
+prc_hpi_q,2021T3,pais,TR,Turquía,d,243.95
+prc_hpi_q,2021T4,pais,TR,Turquía,d,289.52
+prc_hpi_q,2022T1,pais,TR,Turquía,d,395.86
+prc_hpi_q,2022T2,pais,TR,Turquía,d,541.4
+prc_hpi_q,2022T3,pais,TR,Turquía,d,684.29
+prc_hpi_q,2022T4,pais,TR,Turquía,d,783.05
+prc_hpi_q,2023T1,pais,TR,Turquía,d,960.71
+prc_hpi_q,2023T2,pais,TR,Turquía,d,1112.22
+prc_hpi_q,2023T3,pais,TR,Turquía,d,1325.85
+prc_hpi_q,2023T4,pais,TR,Turquía,d,1466.37
+prc_hpi_q,2024T1,pais,TR,Turquía,d,1569.31
+prc_hpi_q,2024T2,pais,TR,Turquía,d,1664.83
+prc_hpi_q,2024T3,pais,TR,Turquía,d,1767.04
+prc_hpi_q,2024T4,pais,TR,Turquía,d,1884.94
+prc_hpi_q,2005T1,pais,UK,Reino Unido,,76.28
+prc_hpi_q,2005T2,pais,UK,Reino Unido,,78.53
+prc_hpi_q,2005T3,pais,UK,Reino Unido,,80.42
+prc_hpi_q,2005T4,pais,UK,Reino Unido,,80.59
+prc_hpi_q,2006T1,pais,UK,Reino Unido,,81.09
+prc_hpi_q,2006T2,pais,UK,Reino Unido,,84.14
+prc_hpi_q,2006T3,pais,UK,Reino Unido,,86.76
+prc_hpi_q,2006T4,pais,UK,Reino Unido,,88.42
+prc_hpi_q,2007T1,pais,UK,Reino Unido,,89.68
+prc_hpi_q,2007T2,pais,UK,Reino Unido,,93.09
+prc_hpi_q,2007T3,pais,UK,Reino Unido,,95.71
+prc_hpi_q,2007T4,pais,UK,Reino Unido,,95.67
+prc_hpi_q,2008T1,pais,UK,Reino Unido,,93.16
+prc_hpi_q,2008T2,pais,UK,Reino Unido,,92.56
+prc_hpi_q,2008T3,pais,UK,Reino Unido,,88.91
+prc_hpi_q,2008T4,pais,UK,Reino Unido,,83.01
+prc_hpi_q,2009T1,pais,UK,Reino Unido,,78.69
+prc_hpi_q,2009T2,pais,UK,Reino Unido,,79.75
+prc_hpi_q,2009T3,pais,UK,Reino Unido,,82.84
+prc_hpi_q,2009T4,pais,UK,Reino Unido,,84.48
+prc_hpi_q,2010T1,pais,UK,Reino Unido,,84.82
+prc_hpi_q,2010T2,pais,UK,Reino Unido,,86.4
+prc_hpi_q,2010T3,pais,UK,Reino Unido,,87.62
+prc_hpi_q,2010T4,pais,UK,Reino Unido,,85.76
+prc_hpi_q,2011T1,pais,UK,Reino Unido,,84.16
+prc_hpi_q,2011T2,pais,UK,Reino Unido,,84.84
+prc_hpi_q,2011T3,pais,UK,Reino Unido,,85.84
+prc_hpi_q,2011T4,pais,UK,Reino Unido,,84.68
+prc_hpi_q,2012T1,pais,UK,Reino Unido,,83.79
+prc_hpi_q,2012T2,pais,UK,Reino Unido,,85.3
+prc_hpi_q,2012T3,pais,UK,Reino Unido,,86.25
+prc_hpi_q,2012T4,pais,UK,Reino Unido,,85.45
+prc_hpi_q,2013T1,pais,UK,Reino Unido,,84.93
+prc_hpi_q,2013T2,pais,UK,Reino Unido,,86.64
+prc_hpi_q,2013T3,pais,UK,Reino Unido,,88.73
+prc_hpi_q,2013T4,pais,UK,Reino Unido,,89.24
+prc_hpi_q,2014T1,pais,UK,Reino Unido,,90.41
+prc_hpi_q,2014T2,pais,UK,Reino Unido,,93.69
+prc_hpi_q,2014T3,pais,UK,Reino Unido,,96.67
+prc_hpi_q,2014T4,pais,UK,Reino Unido,,96.83
+prc_hpi_q,2015T1,pais,UK,Reino Unido,,96.52
+prc_hpi_q,2015T2,pais,UK,Reino Unido,,98.6
+prc_hpi_q,2015T3,pais,UK,Reino Unido,,101.83
+prc_hpi_q,2015T4,pais,UK,Reino Unido,,103.05
+prc_hpi_q,2016T1,pais,UK,Reino Unido,,104.21
+prc_hpi_q,2016T2,pais,UK,Reino Unido,,106.48
+prc_hpi_q,2016T3,pais,UK,Reino Unido,,108.66
+prc_hpi_q,2016T4,pais,UK,Reino Unido,,108.59
+prc_hpi_q,2017T1,pais,UK,Reino Unido,,108.81
+prc_hpi_q,2017T2,pais,UK,Reino Unido,,111.23
+prc_hpi_q,2017T3,pais,UK,Reino Unido,,113.75
+prc_hpi_q,2017T4,pais,UK,Reino Unido,,113.65
+prc_hpi_q,2018T1,pais,UK,Reino Unido,,113.57
+prc_hpi_q,2018T2,pais,UK,Reino Unido,,114.86
+prc_hpi_q,2018T3,pais,UK,Reino Unido,,117.12
+prc_hpi_q,2018T4,pais,UK,Reino Unido,,116.55
+prc_hpi_q,2019T1,pais,UK,Reino Unido,,115.2
+prc_hpi_q,2019T2,pais,UK,Reino Unido,,115.99
+prc_hpi_q,2019T3,pais,UK,Reino Unido,,117.96
+prc_hpi_q,2019T4,pais,UK,Reino Unido,,117.51
+prc_hpi_q,2020T1,pais,UK,Reino Unido,,117.52
+prc_hpi_q,2020T2,pais,UK,Reino Unido,,117.58
+prc_hpi_q,2020T3,pais,UK,Reino Unido,,121.15
