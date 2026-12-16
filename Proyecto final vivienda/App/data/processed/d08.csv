@@ -1,0 +1,1228 @@
+tabla,periodo,nivel,codigo,territorio,medida,sexo,edad,tamano_hogar,valor
+59535,2021,nacional,00,España,Hogares,Ambos sexos,Todas las edades,1 persona,5001166
+59535,2021,nacional,00,España,Hogares,Ambos sexos,Todas las edades,2 personas,5203749
+59535,2021,nacional,00,España,Hogares,Ambos sexos,Todas las edades,3 personas,3837982
+59535,2021,nacional,00,España,Hogares,Ambos sexos,Todas las edades,4 personas,3123216
+59535,2021,nacional,00,España,Hogares,Ambos sexos,Todas las edades,5 o más personas,1373110
+59535,2021,nacional,00,España,Hogares,Hombre,65 años o más,1 persona,609734
+59535,2021,nacional,00,España,Hogares,Hombre,Menos de 65 años,1 persona,1684442
+59535,2021,nacional,00,España,Hogares,Mujer,65 años o más,1 persona,1479441
+59535,2021,nacional,00,España,Hogares,Mujer,Menos de 65 años,1 persona,1227549
+censo2021_miembros,2021,nacional,00,España,Personas,Ambos sexos,Todas las edades,1 persona,5001166
+censo2021_miembros,2021,nacional,00,España,Personas,Ambos sexos,Todas las edades,2 personas,10407498
+censo2021_miembros,2021,nacional,00,España,Personas,Ambos sexos,Todas las edades,3 personas,11513946
+censo2021_miembros,2021,nacional,00,España,Personas,Ambos sexos,Todas las edades,4 personas,12492864
+censo2021_miembros,2021,nacional,00,España,Personas,Ambos sexos,Todas las edades,5 o más personas,7651498
+censo2021_miembros,2021,nacional,00,España,Personas,Ambos sexos,Todas las edades,Establecimiento colectivo,333826
+censo21_personas,2021,nacional,00,España,Personas,Hombre,0 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,0 años,2 personas,11660
+censo21_personas,2021,nacional,00,España,Personas,Hombre,0 años,3 personas,51410
+censo21_personas,2021,nacional,00,España,Personas,Hombre,0 años,4 personas,55950
+censo21_personas,2021,nacional,00,España,Personas,Hombre,0 años,5 o más personas,53880
+59552,2021,nacional,00,España,Personas,Hombre,0 años,Establecimiento colectivo,530
+censo21_personas,2021,nacional,00,España,Personas,Hombre,1 año,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,1 año,2 personas,12190
+censo21_personas,2021,nacional,00,España,Personas,Hombre,1 año,3 personas,57730
+censo21_personas,2021,nacional,00,España,Personas,Hombre,1 año,4 personas,62030
+censo21_personas,2021,nacional,00,España,Personas,Hombre,1 año,5 o más personas,56030
+59552,2021,nacional,00,España,Personas,Hombre,1 año,Establecimiento colectivo,551
+censo21_personas,2021,nacional,00,España,Personas,Hombre,10 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,10 años,2 personas,13770
+censo21_personas,2021,nacional,00,España,Personas,Hombre,10 años,3 personas,49920
+censo21_personas,2021,nacional,00,España,Personas,Hombre,10 años,4 personas,112450
+censo21_personas,2021,nacional,00,España,Personas,Hombre,10 años,5 o más personas,77560
+59552,2021,nacional,00,España,Personas,Hombre,10 años,Establecimiento colectivo,619
+censo21_personas,2021,nacional,00,España,Personas,Hombre,100 y más años,1 persona,640
+censo21_personas,2021,nacional,00,España,Personas,Hombre,100 y más años,2 personas,710
+censo21_personas,2021,nacional,00,España,Personas,Hombre,100 y más años,3 personas,320
+censo21_personas,2021,nacional,00,España,Personas,Hombre,100 y más años,4 personas,210
+censo21_personas,2021,nacional,00,España,Personas,Hombre,100 y más años,5 o más personas,150
+59552,2021,nacional,00,España,Personas,Hombre,100 y más años,Establecimiento colectivo,178
+censo21_personas,2021,nacional,00,España,Personas,Hombre,11 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,11 años,2 personas,13590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,11 años,3 personas,52020
+censo21_personas,2021,nacional,00,España,Personas,Hombre,11 años,4 personas,115460
+censo21_personas,2021,nacional,00,España,Personas,Hombre,11 años,5 o más personas,76860
+59552,2021,nacional,00,España,Personas,Hombre,11 años,Establecimiento colectivo,641
+censo21_personas,2021,nacional,00,España,Personas,Hombre,12 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,12 años,2 personas,14430
+censo21_personas,2021,nacional,00,España,Personas,Hombre,12 años,3 personas,55340
+censo21_personas,2021,nacional,00,España,Personas,Hombre,12 años,4 personas,118730
+censo21_personas,2021,nacional,00,España,Personas,Hombre,12 años,5 o más personas,80920
+59552,2021,nacional,00,España,Personas,Hombre,12 años,Establecimiento colectivo,743
+censo21_personas,2021,nacional,00,España,Personas,Hombre,13 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,13 años,2 personas,15410
+censo21_personas,2021,nacional,00,España,Personas,Hombre,13 años,3 personas,53930
+censo21_personas,2021,nacional,00,España,Personas,Hombre,13 años,4 personas,114970
+censo21_personas,2021,nacional,00,España,Personas,Hombre,13 años,5 o más personas,75120
+59552,2021,nacional,00,España,Personas,Hombre,13 años,Establecimiento colectivo,784
+censo21_personas,2021,nacional,00,España,Personas,Hombre,14 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,14 años,2 personas,15850
+censo21_personas,2021,nacional,00,España,Personas,Hombre,14 años,3 personas,53810
+censo21_personas,2021,nacional,00,España,Personas,Hombre,14 años,4 personas,112990
+censo21_personas,2021,nacional,00,España,Personas,Hombre,14 años,5 o más personas,72250
+59552,2021,nacional,00,España,Personas,Hombre,14 años,Establecimiento colectivo,860
+censo21_personas,2021,nacional,00,España,Personas,Hombre,15 años,1 persona,10
+censo21_personas,2021,nacional,00,España,Personas,Hombre,15 años,2 personas,16120
+censo21_personas,2021,nacional,00,España,Personas,Hombre,15 años,3 personas,54200
+censo21_personas,2021,nacional,00,España,Personas,Hombre,15 años,4 personas,110380
+censo21_personas,2021,nacional,00,España,Personas,Hombre,15 años,5 o más personas,70470
+59552,2021,nacional,00,España,Personas,Hombre,15 años,Establecimiento colectivo,1061
+censo21_personas,2021,nacional,00,España,Personas,Hombre,16 años,1 persona,980
+censo21_personas,2021,nacional,00,España,Personas,Hombre,16 años,2 personas,17660
+censo21_personas,2021,nacional,00,España,Personas,Hombre,16 años,3 personas,54460
+censo21_personas,2021,nacional,00,España,Personas,Hombre,16 años,4 personas,108050
+censo21_personas,2021,nacional,00,España,Personas,Hombre,16 años,5 o más personas,68030
+59552,2021,nacional,00,España,Personas,Hombre,16 años,Establecimiento colectivo,1505
+censo21_personas,2021,nacional,00,España,Personas,Hombre,17 años,1 persona,1480
+censo21_personas,2021,nacional,00,España,Personas,Hombre,17 años,2 personas,17620
+censo21_personas,2021,nacional,00,España,Personas,Hombre,17 años,3 personas,56800
+censo21_personas,2021,nacional,00,España,Personas,Hombre,17 años,4 personas,106470
+censo21_personas,2021,nacional,00,España,Personas,Hombre,17 años,5 o más personas,65120
+59552,2021,nacional,00,España,Personas,Hombre,17 años,Establecimiento colectivo,2342
+censo21_personas,2021,nacional,00,España,Personas,Hombre,18 años,1 persona,1930
+censo21_personas,2021,nacional,00,España,Personas,Hombre,18 años,2 personas,19470
+censo21_personas,2021,nacional,00,España,Personas,Hombre,18 años,3 personas,56200
+censo21_personas,2021,nacional,00,España,Personas,Hombre,18 años,4 personas,102100
+censo21_personas,2021,nacional,00,España,Personas,Hombre,18 años,5 o más personas,63380
+59552,2021,nacional,00,España,Personas,Hombre,18 años,Establecimiento colectivo,2719
+censo21_personas,2021,nacional,00,España,Personas,Hombre,19 años,1 persona,3070
+censo21_personas,2021,nacional,00,España,Personas,Hombre,19 años,2 personas,21000
+censo21_personas,2021,nacional,00,España,Personas,Hombre,19 años,3 personas,56310
+censo21_personas,2021,nacional,00,España,Personas,Hombre,19 años,4 personas,99880
+censo21_personas,2021,nacional,00,España,Personas,Hombre,19 años,5 o más personas,61830
+59552,2021,nacional,00,España,Personas,Hombre,19 años,Establecimiento colectivo,2382
+censo21_personas,2021,nacional,00,España,Personas,Hombre,2 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,2 años,2 personas,10780
+censo21_personas,2021,nacional,00,España,Personas,Hombre,2 años,3 personas,54660
+censo21_personas,2021,nacional,00,España,Personas,Hombre,2 años,4 personas,70500
+censo21_personas,2021,nacional,00,España,Personas,Hombre,2 años,5 o más personas,57180
+59552,2021,nacional,00,España,Personas,Hombre,2 años,Establecimiento colectivo,491
+censo21_personas,2021,nacional,00,España,Personas,Hombre,20 años,1 persona,4410
+censo21_personas,2021,nacional,00,España,Personas,Hombre,20 años,2 personas,23870
+censo21_personas,2021,nacional,00,España,Personas,Hombre,20 años,3 personas,58890
+censo21_personas,2021,nacional,00,España,Personas,Hombre,20 años,4 personas,96260
+censo21_personas,2021,nacional,00,España,Personas,Hombre,20 años,5 o más personas,61070
+59552,2021,nacional,00,España,Personas,Hombre,20 años,Establecimiento colectivo,1898
+censo21_personas,2021,nacional,00,España,Personas,Hombre,21 años,1 persona,5490
+censo21_personas,2021,nacional,00,España,Personas,Hombre,21 años,2 personas,25560
+censo21_personas,2021,nacional,00,España,Personas,Hombre,21 años,3 personas,61320
+censo21_personas,2021,nacional,00,España,Personas,Hombre,21 años,4 personas,91140
+censo21_personas,2021,nacional,00,España,Personas,Hombre,21 años,5 o más personas,57400
+59552,2021,nacional,00,España,Personas,Hombre,21 años,Establecimiento colectivo,1685
+censo21_personas,2021,nacional,00,España,Personas,Hombre,22 años,1 persona,6940
+censo21_personas,2021,nacional,00,España,Personas,Hombre,22 años,2 personas,27040
+censo21_personas,2021,nacional,00,España,Personas,Hombre,22 años,3 personas,60420
+censo21_personas,2021,nacional,00,España,Personas,Hombre,22 años,4 personas,86640
+censo21_personas,2021,nacional,00,España,Personas,Hombre,22 años,5 o más personas,55260
+59552,2021,nacional,00,España,Personas,Hombre,22 años,Establecimiento colectivo,1724
+censo21_personas,2021,nacional,00,España,Personas,Hombre,23 años,1 persona,9520
+censo21_personas,2021,nacional,00,España,Personas,Hombre,23 años,2 personas,29980
+censo21_personas,2021,nacional,00,España,Personas,Hombre,23 años,3 personas,63760
+censo21_personas,2021,nacional,00,España,Personas,Hombre,23 años,4 personas,84190
+censo21_personas,2021,nacional,00,España,Personas,Hombre,23 años,5 o más personas,55830
+59552,2021,nacional,00,España,Personas,Hombre,23 años,Establecimiento colectivo,1788
+censo21_personas,2021,nacional,00,España,Personas,Hombre,24 años,1 persona,11150
+censo21_personas,2021,nacional,00,España,Personas,Hombre,24 años,2 personas,32820
+censo21_personas,2021,nacional,00,España,Personas,Hombre,24 años,3 personas,64040
+censo21_personas,2021,nacional,00,España,Personas,Hombre,24 años,4 personas,80390
+censo21_personas,2021,nacional,00,España,Personas,Hombre,24 años,5 o más personas,52330
+59552,2021,nacional,00,España,Personas,Hombre,24 años,Establecimiento colectivo,1868
+censo21_personas,2021,nacional,00,España,Personas,Hombre,25 años,1 persona,13570
+censo21_personas,2021,nacional,00,España,Personas,Hombre,25 años,2 personas,35420
+censo21_personas,2021,nacional,00,España,Personas,Hombre,25 años,3 personas,68210
+censo21_personas,2021,nacional,00,España,Personas,Hombre,25 años,4 personas,75950
+censo21_personas,2021,nacional,00,España,Personas,Hombre,25 años,5 o más personas,52150
+59552,2021,nacional,00,España,Personas,Hombre,25 años,Establecimiento colectivo,2037
+censo21_personas,2021,nacional,00,España,Personas,Hombre,26 años,1 persona,16980
+censo21_personas,2021,nacional,00,España,Personas,Hombre,26 años,2 personas,40320
+censo21_personas,2021,nacional,00,España,Personas,Hombre,26 años,3 personas,68230
+censo21_personas,2021,nacional,00,España,Personas,Hombre,26 años,4 personas,73700
+censo21_personas,2021,nacional,00,España,Personas,Hombre,26 años,5 o más personas,49770
+59552,2021,nacional,00,España,Personas,Hombre,26 años,Establecimiento colectivo,2057
+censo21_personas,2021,nacional,00,España,Personas,Hombre,27 años,1 persona,20960
+censo21_personas,2021,nacional,00,España,Personas,Hombre,27 años,2 personas,45490
+censo21_personas,2021,nacional,00,España,Personas,Hombre,27 años,3 personas,70580
+censo21_personas,2021,nacional,00,España,Personas,Hombre,27 años,4 personas,71960
+censo21_personas,2021,nacional,00,España,Personas,Hombre,27 años,5 o más personas,49000
+59552,2021,nacional,00,España,Personas,Hombre,27 años,Establecimiento colectivo,2084
+censo21_personas,2021,nacional,00,España,Personas,Hombre,28 años,1 persona,24790
+censo21_personas,2021,nacional,00,España,Personas,Hombre,28 años,2 personas,51060
+censo21_personas,2021,nacional,00,España,Personas,Hombre,28 años,3 personas,72860
+censo21_personas,2021,nacional,00,España,Personas,Hombre,28 años,4 personas,70180
+censo21_personas,2021,nacional,00,España,Personas,Hombre,28 años,5 o más personas,48610
+59552,2021,nacional,00,España,Personas,Hombre,28 años,Establecimiento colectivo,2106
+censo21_personas,2021,nacional,00,España,Personas,Hombre,29 años,1 persona,25470
+censo21_personas,2021,nacional,00,España,Personas,Hombre,29 años,2 personas,55840
+censo21_personas,2021,nacional,00,España,Personas,Hombre,29 años,3 personas,73020
+censo21_personas,2021,nacional,00,España,Personas,Hombre,29 años,4 personas,64970
+censo21_personas,2021,nacional,00,España,Personas,Hombre,29 años,5 o más personas,46220
+59552,2021,nacional,00,España,Personas,Hombre,29 años,Establecimiento colectivo,2059
+censo21_personas,2021,nacional,00,España,Personas,Hombre,3 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,3 años,2 personas,10950
+censo21_personas,2021,nacional,00,España,Personas,Hombre,3 años,3 personas,54180
+censo21_personas,2021,nacional,00,España,Personas,Hombre,3 años,4 personas,82590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,3 años,5 o más personas,60880
+59552,2021,nacional,00,España,Personas,Hombre,3 años,Establecimiento colectivo,438
+censo21_personas,2021,nacional,00,España,Personas,Hombre,30 años,1 persona,28350
+censo21_personas,2021,nacional,00,España,Personas,Hombre,30 años,2 personas,58240
+censo21_personas,2021,nacional,00,España,Personas,Hombre,30 años,3 personas,74740
+censo21_personas,2021,nacional,00,España,Personas,Hombre,30 años,4 personas,59990
+censo21_personas,2021,nacional,00,España,Personas,Hombre,30 años,5 o más personas,46530
+59552,2021,nacional,00,España,Personas,Hombre,30 años,Establecimiento colectivo,2289
+censo21_personas,2021,nacional,00,España,Personas,Hombre,31 años,1 persona,30620
+censo21_personas,2021,nacional,00,España,Personas,Hombre,31 años,2 personas,60800
+censo21_personas,2021,nacional,00,España,Personas,Hombre,31 años,3 personas,78220
+censo21_personas,2021,nacional,00,España,Personas,Hombre,31 años,4 personas,59840
+censo21_personas,2021,nacional,00,España,Personas,Hombre,31 años,5 o más personas,46440
+59552,2021,nacional,00,España,Personas,Hombre,31 años,Establecimiento colectivo,2323
+censo21_personas,2021,nacional,00,España,Personas,Hombre,32 años,1 persona,31980
+censo21_personas,2021,nacional,00,España,Personas,Hombre,32 años,2 personas,61370
+censo21_personas,2021,nacional,00,España,Personas,Hombre,32 años,3 personas,78400
+censo21_personas,2021,nacional,00,España,Personas,Hombre,32 años,4 personas,59910
+censo21_personas,2021,nacional,00,España,Personas,Hombre,32 años,5 o más personas,44360
+59552,2021,nacional,00,España,Personas,Hombre,32 años,Establecimiento colectivo,2224
+censo21_personas,2021,nacional,00,España,Personas,Hombre,33 años,1 persona,33860
+censo21_personas,2021,nacional,00,España,Personas,Hombre,33 años,2 personas,62160
+censo21_personas,2021,nacional,00,España,Personas,Hombre,33 años,3 personas,79900
+censo21_personas,2021,nacional,00,España,Personas,Hombre,33 años,4 personas,58770
+censo21_personas,2021,nacional,00,España,Personas,Hombre,33 años,5 o más personas,45460
+59552,2021,nacional,00,España,Personas,Hombre,33 años,Establecimiento colectivo,2111
+censo21_personas,2021,nacional,00,España,Personas,Hombre,34 años,1 persona,35080
+censo21_personas,2021,nacional,00,España,Personas,Hombre,34 años,2 personas,62510
+censo21_personas,2021,nacional,00,España,Personas,Hombre,34 años,3 personas,82150
+censo21_personas,2021,nacional,00,España,Personas,Hombre,34 años,4 personas,60860
+censo21_personas,2021,nacional,00,España,Personas,Hombre,34 años,5 o más personas,45860
+59552,2021,nacional,00,España,Personas,Hombre,34 años,Establecimiento colectivo,2052
+censo21_personas,2021,nacional,00,España,Personas,Hombre,35 años,1 persona,36820
+censo21_personas,2021,nacional,00,España,Personas,Hombre,35 años,2 personas,60930
+censo21_personas,2021,nacional,00,España,Personas,Hombre,35 años,3 personas,85840
+censo21_personas,2021,nacional,00,España,Personas,Hombre,35 años,4 personas,66580
+censo21_personas,2021,nacional,00,España,Personas,Hombre,35 años,5 o más personas,48350
+59552,2021,nacional,00,España,Personas,Hombre,35 años,Establecimiento colectivo,2016
+censo21_personas,2021,nacional,00,España,Personas,Hombre,36 años,1 persona,38120
+censo21_personas,2021,nacional,00,España,Personas,Hombre,36 años,2 personas,60620
+censo21_personas,2021,nacional,00,España,Personas,Hombre,36 años,3 personas,87230
+censo21_personas,2021,nacional,00,España,Personas,Hombre,36 años,4 personas,73710
+censo21_personas,2021,nacional,00,España,Personas,Hombre,36 años,5 o más personas,49970
+59552,2021,nacional,00,España,Personas,Hombre,36 años,Establecimiento colectivo,1926
+censo21_personas,2021,nacional,00,España,Personas,Hombre,37 años,1 persona,38590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,37 años,2 personas,60560
+censo21_personas,2021,nacional,00,España,Personas,Hombre,37 años,3 personas,88380
+censo21_personas,2021,nacional,00,España,Personas,Hombre,37 años,4 personas,79460
+censo21_personas,2021,nacional,00,España,Personas,Hombre,37 años,5 o más personas,52860
+59552,2021,nacional,00,España,Personas,Hombre,37 años,Establecimiento colectivo,1946
+censo21_personas,2021,nacional,00,España,Personas,Hombre,38 años,1 persona,40440
+censo21_personas,2021,nacional,00,España,Personas,Hombre,38 años,2 personas,59880
+censo21_personas,2021,nacional,00,España,Personas,Hombre,38 años,3 personas,92000
+censo21_personas,2021,nacional,00,España,Personas,Hombre,38 años,4 personas,90560
+censo21_personas,2021,nacional,00,España,Personas,Hombre,38 años,5 o más personas,56980
+59552,2021,nacional,00,España,Personas,Hombre,38 años,Establecimiento colectivo,1946
+censo21_personas,2021,nacional,00,España,Personas,Hombre,39 años,1 persona,43220
+censo21_personas,2021,nacional,00,España,Personas,Hombre,39 años,2 personas,59150
+censo21_personas,2021,nacional,00,España,Personas,Hombre,39 años,3 personas,93030
+censo21_personas,2021,nacional,00,España,Personas,Hombre,39 años,4 personas,97330
+censo21_personas,2021,nacional,00,España,Personas,Hombre,39 años,5 o más personas,59570
+59552,2021,nacional,00,España,Personas,Hombre,39 años,Establecimiento colectivo,1960
+censo21_personas,2021,nacional,00,España,Personas,Hombre,4 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,4 años,2 personas,11420
+censo21_personas,2021,nacional,00,España,Personas,Hombre,4 años,3 personas,50990
+censo21_personas,2021,nacional,00,España,Personas,Hombre,4 años,4 personas,92140
+censo21_personas,2021,nacional,00,España,Personas,Hombre,4 años,5 o más personas,65340
+59552,2021,nacional,00,España,Personas,Hombre,4 años,Establecimiento colectivo,488
+censo21_personas,2021,nacional,00,España,Personas,Hombre,40 años,1 persona,45900
+censo21_personas,2021,nacional,00,España,Personas,Hombre,40 años,2 personas,60310
+censo21_personas,2021,nacional,00,España,Personas,Hombre,40 años,3 personas,97530
+censo21_personas,2021,nacional,00,España,Personas,Hombre,40 años,4 personas,107350
+censo21_personas,2021,nacional,00,España,Personas,Hombre,40 años,5 o más personas,63300
+59552,2021,nacional,00,España,Personas,Hombre,40 años,Establecimiento colectivo,2033
+censo21_personas,2021,nacional,00,España,Personas,Hombre,41 años,1 persona,47540
+censo21_personas,2021,nacional,00,España,Personas,Hombre,41 años,2 personas,61070
+censo21_personas,2021,nacional,00,España,Personas,Hombre,41 años,3 personas,95880
+censo21_personas,2021,nacional,00,España,Personas,Hombre,41 años,4 personas,112430
+censo21_personas,2021,nacional,00,España,Personas,Hombre,41 años,5 o más personas,62880
+59552,2021,nacional,00,España,Personas,Hombre,41 años,Establecimiento colectivo,1890
+censo21_personas,2021,nacional,00,España,Personas,Hombre,42 años,1 persona,49020
+censo21_personas,2021,nacional,00,España,Personas,Hombre,42 años,2 personas,63200
+censo21_personas,2021,nacional,00,España,Personas,Hombre,42 años,3 personas,101570
+censo21_personas,2021,nacional,00,España,Personas,Hombre,42 años,4 personas,119770
+censo21_personas,2021,nacional,00,España,Personas,Hombre,42 años,5 o más personas,65470
+59552,2021,nacional,00,España,Personas,Hombre,42 años,Establecimiento colectivo,2015
+censo21_personas,2021,nacional,00,España,Personas,Hombre,43 años,1 persona,51230
+censo21_personas,2021,nacional,00,España,Personas,Hombre,43 años,2 personas,63240
+censo21_personas,2021,nacional,00,España,Personas,Hombre,43 años,3 personas,101980
+censo21_personas,2021,nacional,00,España,Personas,Hombre,43 años,4 personas,126180
+censo21_personas,2021,nacional,00,España,Personas,Hombre,43 años,5 o más personas,66830
+59552,2021,nacional,00,España,Personas,Hombre,43 años,Establecimiento colectivo,2003
+censo21_personas,2021,nacional,00,España,Personas,Hombre,44 años,1 persona,51850
+censo21_personas,2021,nacional,00,España,Personas,Hombre,44 años,2 personas,62840
+censo21_personas,2021,nacional,00,España,Personas,Hombre,44 años,3 personas,99440
+censo21_personas,2021,nacional,00,España,Personas,Hombre,44 años,4 personas,132670
+censo21_personas,2021,nacional,00,España,Personas,Hombre,44 años,5 o más personas,67250
+59552,2021,nacional,00,España,Personas,Hombre,44 años,Establecimiento colectivo,2017
+censo21_personas,2021,nacional,00,España,Personas,Hombre,45 años,1 persona,52520
+censo21_personas,2021,nacional,00,España,Personas,Hombre,45 años,2 personas,61730
+censo21_personas,2021,nacional,00,España,Personas,Hombre,45 años,3 personas,97860
+censo21_personas,2021,nacional,00,España,Personas,Hombre,45 años,4 personas,129340
+censo21_personas,2021,nacional,00,España,Personas,Hombre,45 años,5 o más personas,65580
+59552,2021,nacional,00,España,Personas,Hombre,45 años,Establecimiento colectivo,1979
+censo21_personas,2021,nacional,00,España,Personas,Hombre,46 años,1 persona,52550
+censo21_personas,2021,nacional,00,España,Personas,Hombre,46 años,2 personas,63480
+censo21_personas,2021,nacional,00,España,Personas,Hombre,46 años,3 personas,97850
+censo21_personas,2021,nacional,00,España,Personas,Hombre,46 años,4 personas,128110
+censo21_personas,2021,nacional,00,España,Personas,Hombre,46 años,5 o más personas,63910
+59552,2021,nacional,00,España,Personas,Hombre,46 años,Establecimiento colectivo,1973
+censo21_personas,2021,nacional,00,España,Personas,Hombre,47 años,1 persona,51960
+censo21_personas,2021,nacional,00,España,Personas,Hombre,47 años,2 personas,61390
+censo21_personas,2021,nacional,00,España,Personas,Hombre,47 años,3 personas,93500
+censo21_personas,2021,nacional,00,España,Personas,Hombre,47 años,4 personas,124670
+censo21_personas,2021,nacional,00,España,Personas,Hombre,47 años,5 o más personas,61810
+59552,2021,nacional,00,España,Personas,Hombre,47 años,Establecimiento colectivo,1970
+censo21_personas,2021,nacional,00,España,Personas,Hombre,48 años,1 persona,50180
+censo21_personas,2021,nacional,00,España,Personas,Hombre,48 años,2 personas,62000
+censo21_personas,2021,nacional,00,España,Personas,Hombre,48 años,3 personas,93340
+censo21_personas,2021,nacional,00,España,Personas,Hombre,48 años,4 personas,123920
+censo21_personas,2021,nacional,00,España,Personas,Hombre,48 años,5 o más personas,60580
+59552,2021,nacional,00,España,Personas,Hombre,48 años,Establecimiento colectivo,1998
+censo21_personas,2021,nacional,00,España,Personas,Hombre,49 años,1 persona,50930
+censo21_personas,2021,nacional,00,España,Personas,Hombre,49 años,2 personas,63050
+censo21_personas,2021,nacional,00,España,Personas,Hombre,49 años,3 personas,91840
+censo21_personas,2021,nacional,00,España,Personas,Hombre,49 años,4 personas,120070
+censo21_personas,2021,nacional,00,España,Personas,Hombre,49 años,5 o más personas,59430
+59552,2021,nacional,00,España,Personas,Hombre,49 años,Establecimiento colectivo,1949
+censo21_personas,2021,nacional,00,España,Personas,Hombre,5 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,5 años,2 personas,10990
+censo21_personas,2021,nacional,00,España,Personas,Hombre,5 años,3 personas,47280
+censo21_personas,2021,nacional,00,España,Personas,Hombre,5 años,4 personas,101320
+censo21_personas,2021,nacional,00,España,Personas,Hombre,5 años,5 o más personas,68160
+59552,2021,nacional,00,España,Personas,Hombre,5 años,Establecimiento colectivo,473
+censo21_personas,2021,nacional,00,España,Personas,Hombre,50 años,1 persona,49090
+censo21_personas,2021,nacional,00,España,Personas,Hombre,50 años,2 personas,62510
+censo21_personas,2021,nacional,00,España,Personas,Hombre,50 años,3 personas,90520
+censo21_personas,2021,nacional,00,España,Personas,Hombre,50 años,4 personas,116220
+censo21_personas,2021,nacional,00,España,Personas,Hombre,50 años,5 o más personas,56260
+59552,2021,nacional,00,España,Personas,Hombre,50 años,Establecimiento colectivo,2066
+censo21_personas,2021,nacional,00,España,Personas,Hombre,51 años,1 persona,49430
+censo21_personas,2021,nacional,00,España,Personas,Hombre,51 años,2 personas,63890
+censo21_personas,2021,nacional,00,España,Personas,Hombre,51 años,3 personas,91750
+censo21_personas,2021,nacional,00,España,Personas,Hombre,51 años,4 personas,113110
+censo21_personas,2021,nacional,00,España,Personas,Hombre,51 años,5 o más personas,53960
+59552,2021,nacional,00,España,Personas,Hombre,51 años,Establecimiento colectivo,2174
+censo21_personas,2021,nacional,00,España,Personas,Hombre,52 años,1 persona,50180
+censo21_personas,2021,nacional,00,España,Personas,Hombre,52 años,2 personas,65810
+censo21_personas,2021,nacional,00,España,Personas,Hombre,52 años,3 personas,90110
+censo21_personas,2021,nacional,00,España,Personas,Hombre,52 años,4 personas,110790
+censo21_personas,2021,nacional,00,España,Personas,Hombre,52 años,5 o más personas,52130
+59552,2021,nacional,00,España,Personas,Hombre,52 años,Establecimiento colectivo,2111
+censo21_personas,2021,nacional,00,España,Personas,Hombre,53 años,1 persona,49090
+censo21_personas,2021,nacional,00,España,Personas,Hombre,53 años,2 personas,66520
+censo21_personas,2021,nacional,00,España,Personas,Hombre,53 años,3 personas,91630
+censo21_personas,2021,nacional,00,España,Personas,Hombre,53 años,4 personas,108870
+censo21_personas,2021,nacional,00,España,Personas,Hombre,53 años,5 o más personas,50010
+59552,2021,nacional,00,España,Personas,Hombre,53 años,Establecimiento colectivo,2139
+censo21_personas,2021,nacional,00,España,Personas,Hombre,54 años,1 persona,49470
+censo21_personas,2021,nacional,00,España,Personas,Hombre,54 años,2 personas,66570
+censo21_personas,2021,nacional,00,España,Personas,Hombre,54 años,3 personas,90770
+censo21_personas,2021,nacional,00,España,Personas,Hombre,54 años,4 personas,102020
+censo21_personas,2021,nacional,00,España,Personas,Hombre,54 años,5 o más personas,47770
+59552,2021,nacional,00,España,Personas,Hombre,54 años,Establecimiento colectivo,2017
+censo21_personas,2021,nacional,00,España,Personas,Hombre,55 años,1 persona,48110
+censo21_personas,2021,nacional,00,España,Personas,Hombre,55 años,2 personas,68970
+censo21_personas,2021,nacional,00,España,Personas,Hombre,55 años,3 personas,90870
+censo21_personas,2021,nacional,00,España,Personas,Hombre,55 años,4 personas,97880
+censo21_personas,2021,nacional,00,España,Personas,Hombre,55 años,5 o más personas,45450
+59552,2021,nacional,00,España,Personas,Hombre,55 años,Establecimiento colectivo,2099
+censo21_personas,2021,nacional,00,España,Personas,Hombre,56 años,1 persona,47460
+censo21_personas,2021,nacional,00,España,Personas,Hombre,56 años,2 personas,74250
+censo21_personas,2021,nacional,00,España,Personas,Hombre,56 años,3 personas,92670
+censo21_personas,2021,nacional,00,España,Personas,Hombre,56 años,4 personas,95140
+censo21_personas,2021,nacional,00,España,Personas,Hombre,56 años,5 o más personas,42140
+59552,2021,nacional,00,España,Personas,Hombre,56 años,Establecimiento colectivo,2102
+censo21_personas,2021,nacional,00,España,Personas,Hombre,57 años,1 persona,45060
+censo21_personas,2021,nacional,00,España,Personas,Hombre,57 años,2 personas,72120
+censo21_personas,2021,nacional,00,España,Personas,Hombre,57 años,3 personas,94860
+censo21_personas,2021,nacional,00,España,Personas,Hombre,57 años,4 personas,86540
+censo21_personas,2021,nacional,00,España,Personas,Hombre,57 años,5 o más personas,39620
+59552,2021,nacional,00,España,Personas,Hombre,57 años,Establecimiento colectivo,2019
+censo21_personas,2021,nacional,00,España,Personas,Hombre,58 años,1 persona,42740
+censo21_personas,2021,nacional,00,España,Personas,Hombre,58 años,2 personas,73790
+censo21_personas,2021,nacional,00,España,Personas,Hombre,58 años,3 personas,89810
+censo21_personas,2021,nacional,00,España,Personas,Hombre,58 años,4 personas,77050
+censo21_personas,2021,nacional,00,España,Personas,Hombre,58 años,5 o más personas,35650
+59552,2021,nacional,00,España,Personas,Hombre,58 años,Establecimiento colectivo,1937
+censo21_personas,2021,nacional,00,España,Personas,Hombre,59 años,1 persona,42930
+censo21_personas,2021,nacional,00,España,Personas,Hombre,59 años,2 personas,78490
+censo21_personas,2021,nacional,00,España,Personas,Hombre,59 años,3 personas,87530
+censo21_personas,2021,nacional,00,España,Personas,Hombre,59 años,4 personas,69190
+censo21_personas,2021,nacional,00,España,Personas,Hombre,59 años,5 o más personas,33130
+59552,2021,nacional,00,España,Personas,Hombre,59 años,Establecimiento colectivo,1872
+censo21_personas,2021,nacional,00,España,Personas,Hombre,6 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,6 años,2 personas,11410
+censo21_personas,2021,nacional,00,España,Personas,Hombre,6 años,3 personas,45070
+censo21_personas,2021,nacional,00,España,Personas,Hombre,6 años,4 personas,101770
+censo21_personas,2021,nacional,00,España,Personas,Hombre,6 años,5 o más personas,68510
+59552,2021,nacional,00,España,Personas,Hombre,6 años,Establecimiento colectivo,501
+censo21_personas,2021,nacional,00,España,Personas,Hombre,60 años,1 persona,42390
+censo21_personas,2021,nacional,00,España,Personas,Hombre,60 años,2 personas,83730
+censo21_personas,2021,nacional,00,España,Personas,Hombre,60 años,3 personas,87830
+censo21_personas,2021,nacional,00,España,Personas,Hombre,60 años,4 personas,63270
+censo21_personas,2021,nacional,00,España,Personas,Hombre,60 años,5 o más personas,32880
+59552,2021,nacional,00,España,Personas,Hombre,60 años,Establecimiento colectivo,1904
+censo21_personas,2021,nacional,00,España,Personas,Hombre,61 años,1 persona,40320
+censo21_personas,2021,nacional,00,España,Personas,Hombre,61 años,2 personas,87460
+censo21_personas,2021,nacional,00,España,Personas,Hombre,61 años,3 personas,86540
+censo21_personas,2021,nacional,00,España,Personas,Hombre,61 años,4 personas,57540
+censo21_personas,2021,nacional,00,España,Personas,Hombre,61 años,5 o más personas,30020
+59552,2021,nacional,00,España,Personas,Hombre,61 años,Establecimiento colectivo,1815
+censo21_personas,2021,nacional,00,España,Personas,Hombre,62 años,1 persona,39590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,62 años,2 personas,91390
+censo21_personas,2021,nacional,00,España,Personas,Hombre,62 años,3 personas,82560
+censo21_personas,2021,nacional,00,España,Personas,Hombre,62 años,4 personas,53220
+censo21_personas,2021,nacional,00,España,Personas,Hombre,62 años,5 o más personas,26750
+59552,2021,nacional,00,España,Personas,Hombre,62 años,Establecimiento colectivo,1771
+censo21_personas,2021,nacional,00,España,Personas,Hombre,63 años,1 persona,37590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,63 años,2 personas,93780
+censo21_personas,2021,nacional,00,España,Personas,Hombre,63 años,3 personas,78630
+censo21_personas,2021,nacional,00,España,Personas,Hombre,63 años,4 personas,44220
+censo21_personas,2021,nacional,00,España,Personas,Hombre,63 años,5 o más personas,25800
+59552,2021,nacional,00,España,Personas,Hombre,63 años,Establecimiento colectivo,1770
+censo21_personas,2021,nacional,00,España,Personas,Hombre,64 años,1 persona,36070
+censo21_personas,2021,nacional,00,España,Personas,Hombre,64 años,2 personas,92560
+censo21_personas,2021,nacional,00,España,Personas,Hombre,64 años,3 personas,72410
+censo21_personas,2021,nacional,00,España,Personas,Hombre,64 años,4 personas,38610
+censo21_personas,2021,nacional,00,España,Personas,Hombre,64 años,5 o más personas,23160
+59552,2021,nacional,00,España,Personas,Hombre,64 años,Establecimiento colectivo,1640
+censo21_personas,2021,nacional,00,España,Personas,Hombre,65 años,1 persona,33850
+censo21_personas,2021,nacional,00,España,Personas,Hombre,65 años,2 personas,97450
+censo21_personas,2021,nacional,00,España,Personas,Hombre,65 años,3 personas,67390
+censo21_personas,2021,nacional,00,España,Personas,Hombre,65 años,4 personas,33700
+censo21_personas,2021,nacional,00,España,Personas,Hombre,65 años,5 o más personas,21020
+59552,2021,nacional,00,España,Personas,Hombre,65 años,Establecimiento colectivo,1700
+censo21_personas,2021,nacional,00,España,Personas,Hombre,66 años,1 persona,32920
+censo21_personas,2021,nacional,00,España,Personas,Hombre,66 años,2 personas,94840
+censo21_personas,2021,nacional,00,España,Personas,Hombre,66 años,3 personas,61820
+censo21_personas,2021,nacional,00,España,Personas,Hombre,66 años,4 personas,29090
+censo21_personas,2021,nacional,00,España,Personas,Hombre,66 años,5 o más personas,20190
+59552,2021,nacional,00,España,Personas,Hombre,66 años,Establecimiento colectivo,1644
+censo21_personas,2021,nacional,00,España,Personas,Hombre,67 años,1 persona,31730
+censo21_personas,2021,nacional,00,España,Personas,Hombre,67 años,2 personas,100580
+censo21_personas,2021,nacional,00,España,Personas,Hombre,67 años,3 personas,58570
+censo21_personas,2021,nacional,00,España,Personas,Hombre,67 años,4 personas,25960
+censo21_personas,2021,nacional,00,España,Personas,Hombre,67 años,5 o más personas,18670
+59552,2021,nacional,00,España,Personas,Hombre,67 años,Establecimiento colectivo,1624
+censo21_personas,2021,nacional,00,España,Personas,Hombre,68 años,1 persona,31950
+censo21_personas,2021,nacional,00,España,Personas,Hombre,68 años,2 personas,101270
+censo21_personas,2021,nacional,00,España,Personas,Hombre,68 años,3 personas,56200
+censo21_personas,2021,nacional,00,España,Personas,Hombre,68 años,4 personas,25030
+censo21_personas,2021,nacional,00,España,Personas,Hombre,68 años,5 o más personas,18190
+59552,2021,nacional,00,España,Personas,Hombre,68 años,Establecimiento colectivo,1599
+censo21_personas,2021,nacional,00,España,Personas,Hombre,69 años,1 persona,29140
+censo21_personas,2021,nacional,00,España,Personas,Hombre,69 años,2 personas,99110
+censo21_personas,2021,nacional,00,España,Personas,Hombre,69 años,3 personas,50160
+censo21_personas,2021,nacional,00,España,Personas,Hombre,69 años,4 personas,20850
+censo21_personas,2021,nacional,00,España,Personas,Hombre,69 años,5 o más personas,16940
+59552,2021,nacional,00,España,Personas,Hombre,69 años,Establecimiento colectivo,1521
+censo21_personas,2021,nacional,00,España,Personas,Hombre,7 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,7 años,2 personas,11480
+censo21_personas,2021,nacional,00,España,Personas,Hombre,7 años,3 personas,45370
+censo21_personas,2021,nacional,00,España,Personas,Hombre,7 años,4 personas,101830
+censo21_personas,2021,nacional,00,España,Personas,Hombre,7 años,5 o más personas,69950
+59552,2021,nacional,00,España,Personas,Hombre,7 años,Establecimiento colectivo,484
+censo21_personas,2021,nacional,00,España,Personas,Hombre,70 años,1 persona,28160
+censo21_personas,2021,nacional,00,España,Personas,Hombre,70 años,2 personas,96290
+censo21_personas,2021,nacional,00,España,Personas,Hombre,70 años,3 personas,46550
+censo21_personas,2021,nacional,00,España,Personas,Hombre,70 años,4 personas,19350
+censo21_personas,2021,nacional,00,España,Personas,Hombre,70 años,5 o más personas,15200
+59552,2021,nacional,00,España,Personas,Hombre,70 años,Establecimiento colectivo,1540
+censo21_personas,2021,nacional,00,España,Personas,Hombre,71 años,1 persona,27940
+censo21_personas,2021,nacional,00,España,Personas,Hombre,71 años,2 personas,101980
+censo21_personas,2021,nacional,00,España,Personas,Hombre,71 años,3 personas,45150
+censo21_personas,2021,nacional,00,España,Personas,Hombre,71 años,4 personas,18170
+censo21_personas,2021,nacional,00,España,Personas,Hombre,71 años,5 o más personas,15460
+59552,2021,nacional,00,España,Personas,Hombre,71 años,Establecimiento colectivo,1556
+censo21_personas,2021,nacional,00,España,Personas,Hombre,72 años,1 persona,29700
+censo21_personas,2021,nacional,00,España,Personas,Hombre,72 años,2 personas,107860
+censo21_personas,2021,nacional,00,España,Personas,Hombre,72 años,3 personas,46590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,72 años,4 personas,17710
+censo21_personas,2021,nacional,00,España,Personas,Hombre,72 años,5 o más personas,15290
+59552,2021,nacional,00,España,Personas,Hombre,72 años,Establecimiento colectivo,1686
+censo21_personas,2021,nacional,00,España,Personas,Hombre,73 años,1 persona,27060
+censo21_personas,2021,nacional,00,España,Personas,Hombre,73 años,2 personas,97490
+censo21_personas,2021,nacional,00,España,Personas,Hombre,73 años,3 personas,40050
+censo21_personas,2021,nacional,00,España,Personas,Hombre,73 años,4 personas,15550
+censo21_personas,2021,nacional,00,España,Personas,Hombre,73 años,5 o más personas,13040
+59552,2021,nacional,00,España,Personas,Hombre,73 años,Establecimiento colectivo,1579
+censo21_personas,2021,nacional,00,España,Personas,Hombre,74 años,1 persona,25570
+censo21_personas,2021,nacional,00,España,Personas,Hombre,74 años,2 personas,92060
+censo21_personas,2021,nacional,00,España,Personas,Hombre,74 años,3 personas,35650
+censo21_personas,2021,nacional,00,España,Personas,Hombre,74 años,4 personas,14230
+censo21_personas,2021,nacional,00,España,Personas,Hombre,74 años,5 o más personas,12600
+59552,2021,nacional,00,España,Personas,Hombre,74 años,Establecimiento colectivo,1569
+censo21_personas,2021,nacional,00,España,Personas,Hombre,75 años,1 persona,25240
+censo21_personas,2021,nacional,00,España,Personas,Hombre,75 años,2 personas,97390
+censo21_personas,2021,nacional,00,España,Personas,Hombre,75 años,3 personas,36980
+censo21_personas,2021,nacional,00,España,Personas,Hombre,75 años,4 personas,13590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,75 años,5 o más personas,12950
+59552,2021,nacional,00,España,Personas,Hombre,75 años,Establecimiento colectivo,1705
+censo21_personas,2021,nacional,00,España,Personas,Hombre,76 años,1 persona,24210
+censo21_personas,2021,nacional,00,España,Personas,Hombre,76 años,2 personas,89880
+censo21_personas,2021,nacional,00,España,Personas,Hombre,76 años,3 personas,32330
+censo21_personas,2021,nacional,00,España,Personas,Hombre,76 años,4 personas,12790
+censo21_personas,2021,nacional,00,España,Personas,Hombre,76 años,5 o más personas,11130
+59552,2021,nacional,00,España,Personas,Hombre,76 años,Establecimiento colectivo,1699
+censo21_personas,2021,nacional,00,España,Personas,Hombre,77 años,1 persona,23140
+censo21_personas,2021,nacional,00,España,Personas,Hombre,77 años,2 personas,88200
+censo21_personas,2021,nacional,00,España,Personas,Hombre,77 años,3 personas,31360
+censo21_personas,2021,nacional,00,España,Personas,Hombre,77 años,4 personas,11360
+censo21_personas,2021,nacional,00,España,Personas,Hombre,77 años,5 o más personas,11030
+59552,2021,nacional,00,España,Personas,Hombre,77 años,Establecimiento colectivo,1724
+censo21_personas,2021,nacional,00,España,Personas,Hombre,78 años,1 persona,19000
+censo21_personas,2021,nacional,00,España,Personas,Hombre,78 años,2 personas,73270
+censo21_personas,2021,nacional,00,España,Personas,Hombre,78 años,3 personas,26060
+censo21_personas,2021,nacional,00,España,Personas,Hombre,78 años,4 personas,9110
+censo21_personas,2021,nacional,00,España,Personas,Hombre,78 años,5 o más personas,9080
+59552,2021,nacional,00,España,Personas,Hombre,78 años,Establecimiento colectivo,1516
+censo21_personas,2021,nacional,00,España,Personas,Hombre,79 años,1 persona,17450
+censo21_personas,2021,nacional,00,España,Personas,Hombre,79 años,2 personas,64080
+censo21_personas,2021,nacional,00,España,Personas,Hombre,79 años,3 personas,21870
+censo21_personas,2021,nacional,00,España,Personas,Hombre,79 años,4 personas,7730
+censo21_personas,2021,nacional,00,España,Personas,Hombre,79 años,5 o más personas,8050
+59552,2021,nacional,00,España,Personas,Hombre,79 años,Establecimiento colectivo,1589
+censo21_personas,2021,nacional,00,España,Personas,Hombre,8 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,8 años,2 personas,11600
+censo21_personas,2021,nacional,00,España,Personas,Hombre,8 años,3 personas,46600
+censo21_personas,2021,nacional,00,España,Personas,Hombre,8 años,4 personas,107860
+censo21_personas,2021,nacional,00,España,Personas,Hombre,8 años,5 o más personas,74300
+59552,2021,nacional,00,España,Personas,Hombre,8 años,Establecimiento colectivo,575
+censo21_personas,2021,nacional,00,España,Personas,Hombre,80 años,1 persona,20200
+censo21_personas,2021,nacional,00,España,Personas,Hombre,80 años,2 personas,76430
+censo21_personas,2021,nacional,00,España,Personas,Hombre,80 años,3 personas,25940
+censo21_personas,2021,nacional,00,España,Personas,Hombre,80 años,4 personas,9460
+censo21_personas,2021,nacional,00,España,Personas,Hombre,80 años,5 o más personas,9500
+59552,2021,nacional,00,España,Personas,Hombre,80 años,Establecimiento colectivo,1838
+censo21_personas,2021,nacional,00,España,Personas,Hombre,81 años,1 persona,13810
+censo21_personas,2021,nacional,00,España,Personas,Hombre,81 años,2 personas,46410
+censo21_personas,2021,nacional,00,España,Personas,Hombre,81 años,3 personas,15540
+censo21_personas,2021,nacional,00,España,Personas,Hombre,81 años,4 personas,6060
+censo21_personas,2021,nacional,00,España,Personas,Hombre,81 años,5 o más personas,5950
+59552,2021,nacional,00,España,Personas,Hombre,81 años,Establecimiento colectivo,1301
+censo21_personas,2021,nacional,00,España,Personas,Hombre,82 años,1 persona,14520
+censo21_personas,2021,nacional,00,España,Personas,Hombre,82 años,2 personas,49970
+censo21_personas,2021,nacional,00,España,Personas,Hombre,82 años,3 personas,17080
+censo21_personas,2021,nacional,00,España,Personas,Hombre,82 años,4 personas,5820
+censo21_personas,2021,nacional,00,España,Personas,Hombre,82 años,5 o más personas,6030
+59552,2021,nacional,00,España,Personas,Hombre,82 años,Establecimiento colectivo,1557
+censo21_personas,2021,nacional,00,España,Personas,Hombre,83 años,1 persona,15740
+censo21_personas,2021,nacional,00,España,Personas,Hombre,83 años,2 personas,52810
+censo21_personas,2021,nacional,00,España,Personas,Hombre,83 años,3 personas,17630
+censo21_personas,2021,nacional,00,España,Personas,Hombre,83 años,4 personas,6570
+censo21_personas,2021,nacional,00,España,Personas,Hombre,83 años,5 o más personas,6230
+59552,2021,nacional,00,España,Personas,Hombre,83 años,Establecimiento colectivo,1792
+censo21_personas,2021,nacional,00,España,Personas,Hombre,84 años,1 persona,16730
+censo21_personas,2021,nacional,00,España,Personas,Hombre,84 años,2 personas,51110
+censo21_personas,2021,nacional,00,España,Personas,Hombre,84 años,3 personas,17010
+censo21_personas,2021,nacional,00,España,Personas,Hombre,84 años,4 personas,6540
+censo21_personas,2021,nacional,00,España,Personas,Hombre,84 años,5 o más personas,6410
+59552,2021,nacional,00,España,Personas,Hombre,84 años,Establecimiento colectivo,1972
+censo21_personas,2021,nacional,00,España,Personas,Hombre,85 años,1 persona,16140
+censo21_personas,2021,nacional,00,España,Personas,Hombre,85 años,2 personas,46230
+censo21_personas,2021,nacional,00,España,Personas,Hombre,85 años,3 personas,15090
+censo21_personas,2021,nacional,00,España,Personas,Hombre,85 años,4 personas,5790
+censo21_personas,2021,nacional,00,España,Personas,Hombre,85 años,5 o más personas,5770
+59552,2021,nacional,00,España,Personas,Hombre,85 años,Establecimiento colectivo,1872
+censo21_personas,2021,nacional,00,España,Personas,Hombre,86 años,1 persona,16270
+censo21_personas,2021,nacional,00,España,Personas,Hombre,86 años,2 personas,39830
+censo21_personas,2021,nacional,00,España,Personas,Hombre,86 años,3 personas,13270
+censo21_personas,2021,nacional,00,España,Personas,Hombre,86 años,4 personas,4720
+censo21_personas,2021,nacional,00,España,Personas,Hombre,86 años,5 o más personas,5150
+59552,2021,nacional,00,España,Personas,Hombre,86 años,Establecimiento colectivo,1976
+censo21_personas,2021,nacional,00,España,Personas,Hombre,87 años,1 persona,15820
+censo21_personas,2021,nacional,00,España,Personas,Hombre,87 años,2 personas,35900
+censo21_personas,2021,nacional,00,España,Personas,Hombre,87 años,3 personas,11930
+censo21_personas,2021,nacional,00,España,Personas,Hombre,87 años,4 personas,4770
+censo21_personas,2021,nacional,00,España,Personas,Hombre,87 años,5 o más personas,4420
+59552,2021,nacional,00,España,Personas,Hombre,87 años,Establecimiento colectivo,1952
+censo21_personas,2021,nacional,00,España,Personas,Hombre,88 años,1 persona,13750
+censo21_personas,2021,nacional,00,España,Personas,Hombre,88 años,2 personas,30590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,88 años,3 personas,9560
+censo21_personas,2021,nacional,00,España,Personas,Hombre,88 años,4 personas,3990
+censo21_personas,2021,nacional,00,España,Personas,Hombre,88 años,5 o más personas,3940
+59552,2021,nacional,00,España,Personas,Hombre,88 años,Establecimiento colectivo,1885
+censo21_personas,2021,nacional,00,España,Personas,Hombre,89 años,1 persona,12280
+censo21_personas,2021,nacional,00,España,Personas,Hombre,89 años,2 personas,23770
+censo21_personas,2021,nacional,00,España,Personas,Hombre,89 años,3 personas,8220
+censo21_personas,2021,nacional,00,España,Personas,Hombre,89 años,4 personas,3520
+censo21_personas,2021,nacional,00,España,Personas,Hombre,89 años,5 o más personas,3370
+59552,2021,nacional,00,España,Personas,Hombre,89 años,Establecimiento colectivo,1774
+censo21_personas,2021,nacional,00,España,Personas,Hombre,9 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Hombre,9 años,2 personas,12680
+censo21_personas,2021,nacional,00,España,Personas,Hombre,9 años,3 personas,48230
+censo21_personas,2021,nacional,00,España,Personas,Hombre,9 años,4 personas,111410
+censo21_personas,2021,nacional,00,España,Personas,Hombre,9 años,5 o más personas,74000
+59552,2021,nacional,00,España,Personas,Hombre,9 años,Establecimiento colectivo,585
+censo21_personas,2021,nacional,00,España,Personas,Hombre,90 años,1 persona,10820
+censo21_personas,2021,nacional,00,España,Personas,Hombre,90 años,2 personas,18580
+censo21_personas,2021,nacional,00,España,Personas,Hombre,90 años,3 personas,6490
+censo21_personas,2021,nacional,00,España,Personas,Hombre,90 años,4 personas,2850
+censo21_personas,2021,nacional,00,España,Personas,Hombre,90 años,5 o más personas,2700
+59552,2021,nacional,00,España,Personas,Hombre,90 años,Establecimiento colectivo,1573
+censo21_personas,2021,nacional,00,España,Personas,Hombre,91 años,1 persona,8610
+censo21_personas,2021,nacional,00,España,Personas,Hombre,91 años,2 personas,14360
+censo21_personas,2021,nacional,00,España,Personas,Hombre,91 años,3 personas,5120
+censo21_personas,2021,nacional,00,España,Personas,Hombre,91 años,4 personas,2380
+censo21_personas,2021,nacional,00,España,Personas,Hombre,91 años,5 o más personas,2210
+59552,2021,nacional,00,España,Personas,Hombre,91 años,Establecimiento colectivo,1451
+censo21_personas,2021,nacional,00,España,Personas,Hombre,92 años,1 persona,6360
+censo21_personas,2021,nacional,00,España,Personas,Hombre,92 años,2 personas,10270
+censo21_personas,2021,nacional,00,España,Personas,Hombre,92 años,3 personas,4100
+censo21_personas,2021,nacional,00,España,Personas,Hombre,92 años,4 personas,2000
+censo21_personas,2021,nacional,00,España,Personas,Hombre,92 años,5 o más personas,1770
+59552,2021,nacional,00,España,Personas,Hombre,92 años,Establecimiento colectivo,1236
+censo21_personas,2021,nacional,00,España,Personas,Hombre,93 años,1 persona,5450
+censo21_personas,2021,nacional,00,España,Personas,Hombre,93 años,2 personas,7390
+censo21_personas,2021,nacional,00,España,Personas,Hombre,93 años,3 personas,2660
+censo21_personas,2021,nacional,00,España,Personas,Hombre,93 años,4 personas,1350
+censo21_personas,2021,nacional,00,España,Personas,Hombre,93 años,5 o más personas,1330
+59552,2021,nacional,00,España,Personas,Hombre,93 años,Establecimiento colectivo,952
+censo21_personas,2021,nacional,00,España,Personas,Hombre,94 años,1 persona,4060
+censo21_personas,2021,nacional,00,España,Personas,Hombre,94 años,2 personas,5360
+censo21_personas,2021,nacional,00,España,Personas,Hombre,94 años,3 personas,2550
+censo21_personas,2021,nacional,00,España,Personas,Hombre,94 años,4 personas,1050
+censo21_personas,2021,nacional,00,España,Personas,Hombre,94 años,5 o más personas,840
+59552,2021,nacional,00,España,Personas,Hombre,94 años,Establecimiento colectivo,803
+censo21_personas,2021,nacional,00,España,Personas,Hombre,95 años,1 persona,3290
+censo21_personas,2021,nacional,00,España,Personas,Hombre,95 años,2 personas,3590
+censo21_personas,2021,nacional,00,España,Personas,Hombre,95 años,3 personas,1560
+censo21_personas,2021,nacional,00,España,Personas,Hombre,95 años,4 personas,620
+censo21_personas,2021,nacional,00,España,Personas,Hombre,95 años,5 o más personas,610
+59552,2021,nacional,00,España,Personas,Hombre,95 años,Establecimiento colectivo,606
+censo21_personas,2021,nacional,00,España,Personas,Hombre,96 años,1 persona,2160
+censo21_personas,2021,nacional,00,España,Personas,Hombre,96 años,2 personas,2670
+censo21_personas,2021,nacional,00,España,Personas,Hombre,96 años,3 personas,1030
+censo21_personas,2021,nacional,00,España,Personas,Hombre,96 años,4 personas,500
+censo21_personas,2021,nacional,00,España,Personas,Hombre,96 años,5 o más personas,410
+59552,2021,nacional,00,España,Personas,Hombre,96 años,Establecimiento colectivo,452
+censo21_personas,2021,nacional,00,España,Personas,Hombre,97 años,1 persona,1370
+censo21_personas,2021,nacional,00,España,Personas,Hombre,97 años,2 personas,1500
+censo21_personas,2021,nacional,00,España,Personas,Hombre,97 años,3 personas,660
+censo21_personas,2021,nacional,00,España,Personas,Hombre,97 años,4 personas,380
+censo21_personas,2021,nacional,00,España,Personas,Hombre,97 años,5 o más personas,300
+59552,2021,nacional,00,España,Personas,Hombre,97 años,Establecimiento colectivo,356
+censo21_personas,2021,nacional,00,España,Personas,Hombre,98 años,1 persona,880
+censo21_personas,2021,nacional,00,España,Personas,Hombre,98 años,2 personas,980
+censo21_personas,2021,nacional,00,España,Personas,Hombre,98 años,3 personas,440
+censo21_personas,2021,nacional,00,España,Personas,Hombre,98 años,4 personas,250
+censo21_personas,2021,nacional,00,España,Personas,Hombre,98 años,5 o más personas,220
+59552,2021,nacional,00,España,Personas,Hombre,98 años,Establecimiento colectivo,226
+censo21_personas,2021,nacional,00,España,Personas,Hombre,99 años,1 persona,750
+censo21_personas,2021,nacional,00,España,Personas,Hombre,99 años,2 personas,640
+censo21_personas,2021,nacional,00,España,Personas,Hombre,99 años,3 personas,320
+censo21_personas,2021,nacional,00,España,Personas,Hombre,99 años,4 personas,80
+censo21_personas,2021,nacional,00,España,Personas,Hombre,99 años,5 o más personas,150
+59552,2021,nacional,00,España,Personas,Hombre,99 años,Establecimiento colectivo,142
+censo21_personas,2021,nacional,00,España,Personas,Mujer,0 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,0 años,2 personas,11140
+censo21_personas,2021,nacional,00,España,Personas,Mujer,0 años,3 personas,49680
+censo21_personas,2021,nacional,00,España,Personas,Mujer,0 años,4 personas,53280
+censo21_personas,2021,nacional,00,España,Personas,Mujer,0 años,5 o más personas,49810
+59552,2021,nacional,00,España,Personas,Mujer,0 años,Establecimiento colectivo,452
+censo21_personas,2021,nacional,00,España,Personas,Mujer,1 año,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,1 año,2 personas,10810
+censo21_personas,2021,nacional,00,España,Personas,Mujer,1 año,3 personas,55110
+censo21_personas,2021,nacional,00,España,Personas,Mujer,1 año,4 personas,59160
+censo21_personas,2021,nacional,00,España,Personas,Mujer,1 año,5 o más personas,51590
+59552,2021,nacional,00,España,Personas,Mujer,1 año,Establecimiento colectivo,496
+censo21_personas,2021,nacional,00,España,Personas,Mujer,10 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,10 años,2 personas,13060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,10 años,3 personas,49150
+censo21_personas,2021,nacional,00,España,Personas,Mujer,10 años,4 personas,106140
+censo21_personas,2021,nacional,00,España,Personas,Mujer,10 años,5 o más personas,72100
+59552,2021,nacional,00,España,Personas,Mujer,10 años,Establecimiento colectivo,541
+censo21_personas,2021,nacional,00,España,Personas,Mujer,100 y más años,1 persona,3670
+censo21_personas,2021,nacional,00,España,Personas,Mujer,100 y más años,2 personas,2650
+censo21_personas,2021,nacional,00,España,Personas,Mujer,100 y más años,3 personas,1650
+censo21_personas,2021,nacional,00,España,Personas,Mujer,100 y más años,4 personas,690
+censo21_personas,2021,nacional,00,España,Personas,Mujer,100 y más años,5 o más personas,580
+59552,2021,nacional,00,España,Personas,Mujer,100 y más años,Establecimiento colectivo,1427
+censo21_personas,2021,nacional,00,España,Personas,Mujer,11 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,11 años,2 personas,13470
+censo21_personas,2021,nacional,00,España,Personas,Mujer,11 años,3 personas,49950
+censo21_personas,2021,nacional,00,España,Personas,Mujer,11 años,4 personas,106760
+censo21_personas,2021,nacional,00,España,Personas,Mujer,11 años,5 o más personas,71070
+59552,2021,nacional,00,España,Personas,Mujer,11 años,Establecimiento colectivo,536
+censo21_personas,2021,nacional,00,España,Personas,Mujer,12 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,12 años,2 personas,14150
+censo21_personas,2021,nacional,00,España,Personas,Mujer,12 años,3 personas,52410
+censo21_personas,2021,nacional,00,España,Personas,Mujer,12 años,4 personas,113830
+censo21_personas,2021,nacional,00,España,Personas,Mujer,12 años,5 o más personas,74640
+59552,2021,nacional,00,España,Personas,Mujer,12 años,Establecimiento colectivo,624
+censo21_personas,2021,nacional,00,España,Personas,Mujer,13 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,13 años,2 personas,15170
+censo21_personas,2021,nacional,00,España,Personas,Mujer,13 años,3 personas,52560
+censo21_personas,2021,nacional,00,España,Personas,Mujer,13 años,4 personas,109240
+censo21_personas,2021,nacional,00,España,Personas,Mujer,13 años,5 o más personas,68940
+59552,2021,nacional,00,España,Personas,Mujer,13 años,Establecimiento colectivo,594
+censo21_personas,2021,nacional,00,España,Personas,Mujer,14 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,14 años,2 personas,15270
+censo21_personas,2021,nacional,00,España,Personas,Mujer,14 años,3 personas,52820
+censo21_personas,2021,nacional,00,España,Personas,Mujer,14 años,4 personas,108940
+censo21_personas,2021,nacional,00,España,Personas,Mujer,14 años,5 o más personas,67930
+59552,2021,nacional,00,España,Personas,Mujer,14 años,Establecimiento colectivo,682
+censo21_personas,2021,nacional,00,España,Personas,Mujer,15 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,15 años,2 personas,16490
+censo21_personas,2021,nacional,00,España,Personas,Mujer,15 años,3 personas,54290
+censo21_personas,2021,nacional,00,España,Personas,Mujer,15 años,4 personas,106890
+censo21_personas,2021,nacional,00,España,Personas,Mujer,15 años,5 o más personas,63790
+59552,2021,nacional,00,España,Personas,Mujer,15 años,Establecimiento colectivo,739
+censo21_personas,2021,nacional,00,España,Personas,Mujer,16 años,1 persona,960
+censo21_personas,2021,nacional,00,España,Personas,Mujer,16 años,2 personas,16820
+censo21_personas,2021,nacional,00,España,Personas,Mujer,16 años,3 personas,53030
+censo21_personas,2021,nacional,00,España,Personas,Mujer,16 años,4 personas,103400
+censo21_personas,2021,nacional,00,España,Personas,Mujer,16 años,5 o más personas,63520
+59552,2021,nacional,00,España,Personas,Mujer,16 años,Establecimiento colectivo,754
+censo21_personas,2021,nacional,00,España,Personas,Mujer,17 años,1 persona,1280
+censo21_personas,2021,nacional,00,España,Personas,Mujer,17 años,2 personas,17820
+censo21_personas,2021,nacional,00,España,Personas,Mujer,17 años,3 personas,55250
+censo21_personas,2021,nacional,00,España,Personas,Mujer,17 años,4 personas,100160
+censo21_personas,2021,nacional,00,España,Personas,Mujer,17 años,5 o más personas,60960
+59552,2021,nacional,00,España,Personas,Mujer,17 años,Establecimiento colectivo,835
+censo21_personas,2021,nacional,00,España,Personas,Mujer,18 años,1 persona,2010
+censo21_personas,2021,nacional,00,España,Personas,Mujer,18 años,2 personas,18380
+censo21_personas,2021,nacional,00,España,Personas,Mujer,18 años,3 personas,54300
+censo21_personas,2021,nacional,00,España,Personas,Mujer,18 años,4 personas,94210
+censo21_personas,2021,nacional,00,España,Personas,Mujer,18 años,5 o más personas,57080
+59552,2021,nacional,00,España,Personas,Mujer,18 años,Establecimiento colectivo,835
+censo21_personas,2021,nacional,00,España,Personas,Mujer,19 años,1 persona,3270
+censo21_personas,2021,nacional,00,España,Personas,Mujer,19 años,2 personas,21050
+censo21_personas,2021,nacional,00,España,Personas,Mujer,19 años,3 personas,56160
+censo21_personas,2021,nacional,00,España,Personas,Mujer,19 años,4 personas,91590
+censo21_personas,2021,nacional,00,España,Personas,Mujer,19 años,5 o más personas,57170
+59552,2021,nacional,00,España,Personas,Mujer,19 años,Establecimiento colectivo,941
+censo21_personas,2021,nacional,00,España,Personas,Mujer,2 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,2 años,2 personas,10390
+censo21_personas,2021,nacional,00,España,Personas,Mujer,2 años,3 personas,52940
+censo21_personas,2021,nacional,00,España,Personas,Mujer,2 años,4 personas,66660
+censo21_personas,2021,nacional,00,España,Personas,Mujer,2 años,5 o más personas,53930
+59552,2021,nacional,00,España,Personas,Mujer,2 años,Establecimiento colectivo,466
+censo21_personas,2021,nacional,00,España,Personas,Mujer,20 años,1 persona,4400
+censo21_personas,2021,nacional,00,España,Personas,Mujer,20 años,2 personas,23090
+censo21_personas,2021,nacional,00,España,Personas,Mujer,20 años,3 personas,57790
+censo21_personas,2021,nacional,00,España,Personas,Mujer,20 años,4 personas,92200
+censo21_personas,2021,nacional,00,España,Personas,Mujer,20 años,5 o más personas,54210
+59552,2021,nacional,00,España,Personas,Mujer,20 años,Establecimiento colectivo,911
+censo21_personas,2021,nacional,00,España,Personas,Mujer,21 años,1 persona,5530
+censo21_personas,2021,nacional,00,España,Personas,Mujer,21 años,2 personas,24830
+censo21_personas,2021,nacional,00,España,Personas,Mujer,21 años,3 personas,58110
+censo21_personas,2021,nacional,00,España,Personas,Mujer,21 años,4 personas,86950
+censo21_personas,2021,nacional,00,España,Personas,Mujer,21 años,5 o más personas,53000
+59552,2021,nacional,00,España,Personas,Mujer,21 años,Establecimiento colectivo,1018
+censo21_personas,2021,nacional,00,España,Personas,Mujer,22 años,1 persona,6890
+censo21_personas,2021,nacional,00,España,Personas,Mujer,22 años,2 personas,27020
+censo21_personas,2021,nacional,00,España,Personas,Mujer,22 años,3 personas,59700
+censo21_personas,2021,nacional,00,España,Personas,Mujer,22 años,4 personas,80290
+censo21_personas,2021,nacional,00,España,Personas,Mujer,22 años,5 o más personas,49880
+59552,2021,nacional,00,España,Personas,Mujer,22 años,Establecimiento colectivo,985
+censo21_personas,2021,nacional,00,España,Personas,Mujer,23 años,1 persona,8500
+censo21_personas,2021,nacional,00,España,Personas,Mujer,23 años,2 personas,32010
+censo21_personas,2021,nacional,00,España,Personas,Mujer,23 años,3 personas,61070
+censo21_personas,2021,nacional,00,España,Personas,Mujer,23 años,4 personas,80320
+censo21_personas,2021,nacional,00,España,Personas,Mujer,23 años,5 o más personas,49040
+59552,2021,nacional,00,España,Personas,Mujer,23 años,Establecimiento colectivo,1059
+censo21_personas,2021,nacional,00,España,Personas,Mujer,24 años,1 persona,10120
+censo21_personas,2021,nacional,00,España,Personas,Mujer,24 años,2 personas,34340
+censo21_personas,2021,nacional,00,España,Personas,Mujer,24 años,3 personas,64370
+censo21_personas,2021,nacional,00,España,Personas,Mujer,24 años,4 personas,76590
+censo21_personas,2021,nacional,00,España,Personas,Mujer,24 años,5 o más personas,47800
+59552,2021,nacional,00,España,Personas,Mujer,24 años,Establecimiento colectivo,1028
+censo21_personas,2021,nacional,00,España,Personas,Mujer,25 años,1 persona,12670
+censo21_personas,2021,nacional,00,España,Personas,Mujer,25 años,2 personas,39310
+censo21_personas,2021,nacional,00,España,Personas,Mujer,25 años,3 personas,64210
+censo21_personas,2021,nacional,00,España,Personas,Mujer,25 años,4 personas,73060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,25 años,5 o más personas,46280
+59552,2021,nacional,00,España,Personas,Mujer,25 años,Establecimiento colectivo,1091
+censo21_personas,2021,nacional,00,España,Personas,Mujer,26 años,1 persona,14970
+censo21_personas,2021,nacional,00,España,Personas,Mujer,26 años,2 personas,45360
+censo21_personas,2021,nacional,00,España,Personas,Mujer,26 años,3 personas,67110
+censo21_personas,2021,nacional,00,España,Personas,Mujer,26 años,4 personas,69160
+censo21_personas,2021,nacional,00,España,Personas,Mujer,26 años,5 o más personas,45400
+59552,2021,nacional,00,España,Personas,Mujer,26 años,Establecimiento colectivo,1117
+censo21_personas,2021,nacional,00,España,Personas,Mujer,27 años,1 persona,17760
+censo21_personas,2021,nacional,00,España,Personas,Mujer,27 años,2 personas,50140
+censo21_personas,2021,nacional,00,España,Personas,Mujer,27 años,3 personas,67540
+censo21_personas,2021,nacional,00,España,Personas,Mujer,27 años,4 personas,66000
+censo21_personas,2021,nacional,00,España,Personas,Mujer,27 años,5 o más personas,46490
+59552,2021,nacional,00,España,Personas,Mujer,27 años,Establecimiento colectivo,1046
+censo21_personas,2021,nacional,00,España,Personas,Mujer,28 años,1 persona,20960
+censo21_personas,2021,nacional,00,España,Personas,Mujer,28 años,2 personas,57320
+censo21_personas,2021,nacional,00,España,Personas,Mujer,28 años,3 personas,71380
+censo21_personas,2021,nacional,00,España,Personas,Mujer,28 años,4 personas,64070
+censo21_personas,2021,nacional,00,España,Personas,Mujer,28 años,5 o más personas,46790
+59552,2021,nacional,00,España,Personas,Mujer,28 años,Establecimiento colectivo,1080
+censo21_personas,2021,nacional,00,España,Personas,Mujer,29 años,1 persona,21500
+censo21_personas,2021,nacional,00,España,Personas,Mujer,29 años,2 personas,59290
+censo21_personas,2021,nacional,00,España,Personas,Mujer,29 años,3 personas,71540
+censo21_personas,2021,nacional,00,España,Personas,Mujer,29 años,4 personas,60150
+censo21_personas,2021,nacional,00,España,Personas,Mujer,29 años,5 o más personas,45790
+59552,2021,nacional,00,España,Personas,Mujer,29 años,Establecimiento colectivo,1007
+censo21_personas,2021,nacional,00,España,Personas,Mujer,3 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,3 años,2 personas,10660
+censo21_personas,2021,nacional,00,España,Personas,Mujer,3 años,3 personas,50300
+censo21_personas,2021,nacional,00,España,Personas,Mujer,3 años,4 personas,75920
+censo21_personas,2021,nacional,00,España,Personas,Mujer,3 años,5 o más personas,56450
+59552,2021,nacional,00,España,Personas,Mujer,3 años,Establecimiento colectivo,412
+censo21_personas,2021,nacional,00,España,Personas,Mujer,30 años,1 persona,22300
+censo21_personas,2021,nacional,00,España,Personas,Mujer,30 años,2 personas,61910
+censo21_personas,2021,nacional,00,España,Personas,Mujer,30 años,3 personas,73280
+censo21_personas,2021,nacional,00,España,Personas,Mujer,30 años,4 personas,60560
+censo21_personas,2021,nacional,00,España,Personas,Mujer,30 años,5 o más personas,46050
+59552,2021,nacional,00,España,Personas,Mujer,30 años,Establecimiento colectivo,1034
+censo21_personas,2021,nacional,00,España,Personas,Mujer,31 años,1 persona,22920
+censo21_personas,2021,nacional,00,España,Personas,Mujer,31 años,2 personas,62480
+censo21_personas,2021,nacional,00,España,Personas,Mujer,31 años,3 personas,75570
+censo21_personas,2021,nacional,00,España,Personas,Mujer,31 años,4 personas,60680
+censo21_personas,2021,nacional,00,España,Personas,Mujer,31 años,5 o más personas,47190
+59552,2021,nacional,00,España,Personas,Mujer,31 años,Establecimiento colectivo,1056
+censo21_personas,2021,nacional,00,España,Personas,Mujer,32 años,1 persona,24410
+censo21_personas,2021,nacional,00,España,Personas,Mujer,32 años,2 personas,62360
+censo21_personas,2021,nacional,00,España,Personas,Mujer,32 años,3 personas,78140
+censo21_personas,2021,nacional,00,España,Personas,Mujer,32 años,4 personas,62350
+censo21_personas,2021,nacional,00,España,Personas,Mujer,32 años,5 o más personas,48080
+59552,2021,nacional,00,España,Personas,Mujer,32 años,Establecimiento colectivo,1112
+censo21_personas,2021,nacional,00,España,Personas,Mujer,33 años,1 persona,24870
+censo21_personas,2021,nacional,00,España,Personas,Mujer,33 años,2 personas,61250
+censo21_personas,2021,nacional,00,España,Personas,Mujer,33 años,3 personas,81470
+censo21_personas,2021,nacional,00,España,Personas,Mujer,33 años,4 personas,65370
+censo21_personas,2021,nacional,00,España,Personas,Mujer,33 años,5 o más personas,49510
+59552,2021,nacional,00,España,Personas,Mujer,33 años,Establecimiento colectivo,1040
+censo21_personas,2021,nacional,00,España,Personas,Mujer,34 años,1 persona,23000
+censo21_personas,2021,nacional,00,España,Personas,Mujer,34 años,2 personas,60200
+censo21_personas,2021,nacional,00,España,Personas,Mujer,34 años,3 personas,82900
+censo21_personas,2021,nacional,00,España,Personas,Mujer,34 años,4 personas,71130
+censo21_personas,2021,nacional,00,España,Personas,Mujer,34 años,5 o más personas,52720
+59552,2021,nacional,00,España,Personas,Mujer,34 años,Establecimiento colectivo,1065
+censo21_personas,2021,nacional,00,España,Personas,Mujer,35 años,1 persona,24630
+censo21_personas,2021,nacional,00,España,Personas,Mujer,35 años,2 personas,58040
+censo21_personas,2021,nacional,00,España,Personas,Mujer,35 años,3 personas,84370
+censo21_personas,2021,nacional,00,España,Personas,Mujer,35 años,4 personas,78620
+censo21_personas,2021,nacional,00,España,Personas,Mujer,35 años,5 o más personas,54680
+59552,2021,nacional,00,España,Personas,Mujer,35 años,Establecimiento colectivo,1097
+censo21_personas,2021,nacional,00,España,Personas,Mujer,36 años,1 persona,24740
+censo21_personas,2021,nacional,00,España,Personas,Mujer,36 años,2 personas,57510
+censo21_personas,2021,nacional,00,España,Personas,Mujer,36 años,3 personas,86610
+censo21_personas,2021,nacional,00,España,Personas,Mujer,36 años,4 personas,85550
+censo21_personas,2021,nacional,00,España,Personas,Mujer,36 años,5 o más personas,57500
+59552,2021,nacional,00,España,Personas,Mujer,36 años,Establecimiento colectivo,1097
+censo21_personas,2021,nacional,00,España,Personas,Mujer,37 años,1 persona,24060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,37 años,2 personas,56150
+censo21_personas,2021,nacional,00,España,Personas,Mujer,37 años,3 personas,88170
+censo21_personas,2021,nacional,00,España,Personas,Mujer,37 años,4 personas,94920
+censo21_personas,2021,nacional,00,España,Personas,Mujer,37 años,5 o más personas,58220
+59552,2021,nacional,00,España,Personas,Mujer,37 años,Establecimiento colectivo,1043
+censo21_personas,2021,nacional,00,España,Personas,Mujer,38 años,1 persona,24660
+censo21_personas,2021,nacional,00,España,Personas,Mujer,38 años,2 personas,56680
+censo21_personas,2021,nacional,00,España,Personas,Mujer,38 años,3 personas,90920
+censo21_personas,2021,nacional,00,España,Personas,Mujer,38 años,4 personas,103260
+censo21_personas,2021,nacional,00,España,Personas,Mujer,38 años,5 o más personas,60890
+59552,2021,nacional,00,España,Personas,Mujer,38 años,Establecimiento colectivo,1131
+censo21_personas,2021,nacional,00,España,Personas,Mujer,39 años,1 persona,25350
+censo21_personas,2021,nacional,00,España,Personas,Mujer,39 años,2 personas,57310
+censo21_personas,2021,nacional,00,España,Personas,Mujer,39 años,3 personas,93160
+censo21_personas,2021,nacional,00,España,Personas,Mujer,39 años,4 personas,111350
+censo21_personas,2021,nacional,00,España,Personas,Mujer,39 años,5 o más personas,63780
+59552,2021,nacional,00,España,Personas,Mujer,39 años,Establecimiento colectivo,1065
+censo21_personas,2021,nacional,00,España,Personas,Mujer,4 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,4 años,2 personas,10140
+censo21_personas,2021,nacional,00,España,Personas,Mujer,4 años,3 personas,48000
+censo21_personas,2021,nacional,00,España,Personas,Mujer,4 años,4 personas,87270
+censo21_personas,2021,nacional,00,España,Personas,Mujer,4 años,5 o más personas,59940
+59552,2021,nacional,00,España,Personas,Mujer,4 años,Establecimiento colectivo,419
+censo21_personas,2021,nacional,00,España,Personas,Mujer,40 años,1 persona,26250
+censo21_personas,2021,nacional,00,España,Personas,Mujer,40 años,2 personas,58450
+censo21_personas,2021,nacional,00,España,Personas,Mujer,40 años,3 personas,95830
+censo21_personas,2021,nacional,00,España,Personas,Mujer,40 años,4 personas,117090
+censo21_personas,2021,nacional,00,España,Personas,Mujer,40 años,5 o más personas,66700
+59552,2021,nacional,00,España,Personas,Mujer,40 años,Establecimiento colectivo,1182
+censo21_personas,2021,nacional,00,España,Personas,Mujer,41 años,1 persona,27130
+censo21_personas,2021,nacional,00,España,Personas,Mujer,41 años,2 personas,60820
+censo21_personas,2021,nacional,00,España,Personas,Mujer,41 años,3 personas,98360
+censo21_personas,2021,nacional,00,España,Personas,Mujer,41 años,4 personas,125070
+censo21_personas,2021,nacional,00,España,Personas,Mujer,41 años,5 o más personas,66990
+59552,2021,nacional,00,España,Personas,Mujer,41 años,Establecimiento colectivo,1144
+censo21_personas,2021,nacional,00,España,Personas,Mujer,42 años,1 persona,29000
+censo21_personas,2021,nacional,00,España,Personas,Mujer,42 años,2 personas,62770
+censo21_personas,2021,nacional,00,España,Personas,Mujer,42 años,3 personas,102740
+censo21_personas,2021,nacional,00,España,Personas,Mujer,42 años,4 personas,131480
+censo21_personas,2021,nacional,00,España,Personas,Mujer,42 años,5 o más personas,67790
+59552,2021,nacional,00,España,Personas,Mujer,42 años,Establecimiento colectivo,1192
+censo21_personas,2021,nacional,00,España,Personas,Mujer,43 años,1 persona,28190
+censo21_personas,2021,nacional,00,España,Personas,Mujer,43 años,2 personas,65780
+censo21_personas,2021,nacional,00,España,Personas,Mujer,43 años,3 personas,105310
+censo21_personas,2021,nacional,00,España,Personas,Mujer,43 años,4 personas,133710
+censo21_personas,2021,nacional,00,España,Personas,Mujer,43 años,5 o más personas,65630
+59552,2021,nacional,00,España,Personas,Mujer,43 años,Establecimiento colectivo,1217
+censo21_personas,2021,nacional,00,España,Personas,Mujer,44 años,1 persona,30900
+censo21_personas,2021,nacional,00,España,Personas,Mujer,44 años,2 personas,65820
+censo21_personas,2021,nacional,00,España,Personas,Mujer,44 años,3 personas,105530
+censo21_personas,2021,nacional,00,España,Personas,Mujer,44 años,4 personas,136460
+censo21_personas,2021,nacional,00,España,Personas,Mujer,44 años,5 o más personas,64960
+59552,2021,nacional,00,España,Personas,Mujer,44 años,Establecimiento colectivo,1301
+censo21_personas,2021,nacional,00,España,Personas,Mujer,45 años,1 persona,30880
+censo21_personas,2021,nacional,00,España,Personas,Mujer,45 años,2 personas,66940
+censo21_personas,2021,nacional,00,España,Personas,Mujer,45 años,3 personas,106020
+censo21_personas,2021,nacional,00,España,Personas,Mujer,45 años,4 personas,132880
+censo21_personas,2021,nacional,00,España,Personas,Mujer,45 años,5 o más personas,61350
+59552,2021,nacional,00,España,Personas,Mujer,45 años,Establecimiento colectivo,1210
+censo21_personas,2021,nacional,00,España,Personas,Mujer,46 años,1 persona,29480
+censo21_personas,2021,nacional,00,España,Personas,Mujer,46 años,2 personas,68290
+censo21_personas,2021,nacional,00,España,Personas,Mujer,46 años,3 personas,105790
+censo21_personas,2021,nacional,00,España,Personas,Mujer,46 años,4 personas,133450
+censo21_personas,2021,nacional,00,España,Personas,Mujer,46 años,5 o más personas,59420
+59552,2021,nacional,00,España,Personas,Mujer,46 años,Establecimiento colectivo,1236
+censo21_personas,2021,nacional,00,España,Personas,Mujer,47 años,1 persona,30140
+censo21_personas,2021,nacional,00,España,Personas,Mujer,47 años,2 personas,67680
+censo21_personas,2021,nacional,00,España,Personas,Mujer,47 años,3 personas,104050
+censo21_personas,2021,nacional,00,España,Personas,Mujer,47 años,4 personas,128400
+censo21_personas,2021,nacional,00,España,Personas,Mujer,47 años,5 o más personas,56190
+59552,2021,nacional,00,España,Personas,Mujer,47 años,Establecimiento colectivo,1191
+censo21_personas,2021,nacional,00,España,Personas,Mujer,48 años,1 persona,30330
+censo21_personas,2021,nacional,00,España,Personas,Mujer,48 años,2 personas,68220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,48 años,3 personas,104030
+censo21_personas,2021,nacional,00,España,Personas,Mujer,48 años,4 personas,125530
+censo21_personas,2021,nacional,00,España,Personas,Mujer,48 años,5 o más personas,55450
+59552,2021,nacional,00,España,Personas,Mujer,48 años,Establecimiento colectivo,1251
+censo21_personas,2021,nacional,00,España,Personas,Mujer,49 años,1 persona,29780
+censo21_personas,2021,nacional,00,España,Personas,Mujer,49 años,2 personas,70560
+censo21_personas,2021,nacional,00,España,Personas,Mujer,49 años,3 personas,105600
+censo21_personas,2021,nacional,00,España,Personas,Mujer,49 años,4 personas,118960
+censo21_personas,2021,nacional,00,España,Personas,Mujer,49 años,5 o más personas,50680
+59552,2021,nacional,00,España,Personas,Mujer,49 años,Establecimiento colectivo,1234
+censo21_personas,2021,nacional,00,España,Personas,Mujer,5 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,5 años,2 personas,10870
+censo21_personas,2021,nacional,00,España,Personas,Mujer,5 años,3 personas,46870
+censo21_personas,2021,nacional,00,España,Personas,Mujer,5 años,4 personas,93180
+censo21_personas,2021,nacional,00,España,Personas,Mujer,5 años,5 o más personas,63160
+59552,2021,nacional,00,España,Personas,Mujer,5 años,Establecimiento colectivo,455
+censo21_personas,2021,nacional,00,España,Personas,Mujer,50 años,1 persona,31000
+censo21_personas,2021,nacional,00,España,Personas,Mujer,50 años,2 personas,73730
+censo21_personas,2021,nacional,00,España,Personas,Mujer,50 años,3 personas,102050
+censo21_personas,2021,nacional,00,España,Personas,Mujer,50 años,4 personas,115220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,50 años,5 o más personas,51480
+59552,2021,nacional,00,España,Personas,Mujer,50 años,Establecimiento colectivo,1282
+censo21_personas,2021,nacional,00,España,Personas,Mujer,51 años,1 persona,30130
+censo21_personas,2021,nacional,00,España,Personas,Mujer,51 años,2 personas,74820
+censo21_personas,2021,nacional,00,España,Personas,Mujer,51 años,3 personas,104090
+censo21_personas,2021,nacional,00,España,Personas,Mujer,51 años,4 personas,112130
+censo21_personas,2021,nacional,00,España,Personas,Mujer,51 años,5 o más personas,48460
+59552,2021,nacional,00,España,Personas,Mujer,51 años,Establecimiento colectivo,1255
+censo21_personas,2021,nacional,00,España,Personas,Mujer,52 años,1 persona,30610
+censo21_personas,2021,nacional,00,España,Personas,Mujer,52 años,2 personas,77410
+censo21_personas,2021,nacional,00,España,Personas,Mujer,52 años,3 personas,104850
+censo21_personas,2021,nacional,00,España,Personas,Mujer,52 años,4 personas,107590
+censo21_personas,2021,nacional,00,España,Personas,Mujer,52 años,5 o más personas,47530
+59552,2021,nacional,00,España,Personas,Mujer,52 años,Establecimiento colectivo,1231
+censo21_personas,2021,nacional,00,España,Personas,Mujer,53 años,1 persona,33640
+censo21_personas,2021,nacional,00,España,Personas,Mujer,53 años,2 personas,81420
+censo21_personas,2021,nacional,00,España,Personas,Mujer,53 años,3 personas,108310
+censo21_personas,2021,nacional,00,España,Personas,Mujer,53 años,4 personas,103620
+censo21_personas,2021,nacional,00,España,Personas,Mujer,53 años,5 o más personas,44760
+59552,2021,nacional,00,España,Personas,Mujer,53 años,Establecimiento colectivo,1308
+censo21_personas,2021,nacional,00,España,Personas,Mujer,54 años,1 persona,33520
+censo21_personas,2021,nacional,00,España,Personas,Mujer,54 años,2 personas,83220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,54 años,3 personas,107400
+censo21_personas,2021,nacional,00,España,Personas,Mujer,54 años,4 personas,95340
+censo21_personas,2021,nacional,00,España,Personas,Mujer,54 años,5 o más personas,43140
+59552,2021,nacional,00,España,Personas,Mujer,54 años,Establecimiento colectivo,1263
+censo21_personas,2021,nacional,00,España,Personas,Mujer,55 años,1 persona,35360
+censo21_personas,2021,nacional,00,España,Personas,Mujer,55 años,2 personas,88820
+censo21_personas,2021,nacional,00,España,Personas,Mujer,55 años,3 personas,106650
+censo21_personas,2021,nacional,00,España,Personas,Mujer,55 años,4 personas,89580
+censo21_personas,2021,nacional,00,España,Personas,Mujer,55 años,5 o más personas,40560
+59552,2021,nacional,00,España,Personas,Mujer,55 años,Establecimiento colectivo,1297
+censo21_personas,2021,nacional,00,España,Personas,Mujer,56 años,1 persona,38040
+censo21_personas,2021,nacional,00,España,Personas,Mujer,56 años,2 personas,93690
+censo21_personas,2021,nacional,00,España,Personas,Mujer,56 años,3 personas,108120
+censo21_personas,2021,nacional,00,España,Personas,Mujer,56 años,4 personas,85050
+censo21_personas,2021,nacional,00,España,Personas,Mujer,56 años,5 o más personas,38360
+59552,2021,nacional,00,España,Personas,Mujer,56 años,Establecimiento colectivo,1259
+censo21_personas,2021,nacional,00,España,Personas,Mujer,57 años,1 persona,37430
+censo21_personas,2021,nacional,00,España,Personas,Mujer,57 años,2 personas,94720
+censo21_personas,2021,nacional,00,España,Personas,Mujer,57 años,3 personas,102420
+censo21_personas,2021,nacional,00,España,Personas,Mujer,57 años,4 personas,74060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,57 años,5 o más personas,35800
+59552,2021,nacional,00,España,Personas,Mujer,57 años,Establecimiento colectivo,1236
+censo21_personas,2021,nacional,00,España,Personas,Mujer,58 años,1 persona,38160
+censo21_personas,2021,nacional,00,España,Personas,Mujer,58 años,2 personas,97520
+censo21_personas,2021,nacional,00,España,Personas,Mujer,58 años,3 personas,98680
+censo21_personas,2021,nacional,00,España,Personas,Mujer,58 años,4 personas,66860
+censo21_personas,2021,nacional,00,España,Personas,Mujer,58 años,5 o más personas,32030
+59552,2021,nacional,00,España,Personas,Mujer,58 años,Establecimiento colectivo,1300
+censo21_personas,2021,nacional,00,España,Personas,Mujer,59 años,1 persona,39400
+censo21_personas,2021,nacional,00,España,Personas,Mujer,59 años,2 personas,104880
+censo21_personas,2021,nacional,00,España,Personas,Mujer,59 años,3 personas,96780
+censo21_personas,2021,nacional,00,España,Personas,Mujer,59 años,4 personas,57370
+censo21_personas,2021,nacional,00,España,Personas,Mujer,59 años,5 o más personas,29760
+59552,2021,nacional,00,España,Personas,Mujer,59 años,Establecimiento colectivo,1221
+censo21_personas,2021,nacional,00,España,Personas,Mujer,6 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,6 años,2 personas,11090
+censo21_personas,2021,nacional,00,España,Personas,Mujer,6 años,3 personas,44250
+censo21_personas,2021,nacional,00,España,Personas,Mujer,6 años,4 personas,97980
+censo21_personas,2021,nacional,00,España,Personas,Mujer,6 años,5 o más personas,64280
+59552,2021,nacional,00,España,Personas,Mujer,6 años,Establecimiento colectivo,428
+censo21_personas,2021,nacional,00,España,Personas,Mujer,60 años,1 persona,41560
+censo21_personas,2021,nacional,00,España,Personas,Mujer,60 años,2 personas,112020
+censo21_personas,2021,nacional,00,España,Personas,Mujer,60 años,3 personas,91860
+censo21_personas,2021,nacional,00,España,Personas,Mujer,60 años,4 personas,52260
+censo21_personas,2021,nacional,00,España,Personas,Mujer,60 años,5 o más personas,30380
+59552,2021,nacional,00,España,Personas,Mujer,60 años,Establecimiento colectivo,1182
+censo21_personas,2021,nacional,00,España,Personas,Mujer,61 años,1 persona,43430
+censo21_personas,2021,nacional,00,España,Personas,Mujer,61 años,2 personas,114480
+censo21_personas,2021,nacional,00,España,Personas,Mujer,61 años,3 personas,88030
+censo21_personas,2021,nacional,00,España,Personas,Mujer,61 años,4 personas,45790
+censo21_personas,2021,nacional,00,España,Personas,Mujer,61 años,5 o más personas,26640
+59552,2021,nacional,00,España,Personas,Mujer,61 años,Establecimiento colectivo,1147
+censo21_personas,2021,nacional,00,España,Personas,Mujer,62 años,1 persona,44130
+censo21_personas,2021,nacional,00,España,Personas,Mujer,62 años,2 personas,117990
+censo21_personas,2021,nacional,00,España,Personas,Mujer,62 años,3 personas,83400
+censo21_personas,2021,nacional,00,España,Personas,Mujer,62 años,4 personas,42010
+censo21_personas,2021,nacional,00,España,Personas,Mujer,62 años,5 o más personas,25360
+59552,2021,nacional,00,España,Personas,Mujer,62 años,Establecimiento colectivo,1190
+censo21_personas,2021,nacional,00,España,Personas,Mujer,63 años,1 persona,46270
+censo21_personas,2021,nacional,00,España,Personas,Mujer,63 años,2 personas,120120
+censo21_personas,2021,nacional,00,España,Personas,Mujer,63 años,3 personas,77460
+censo21_personas,2021,nacional,00,España,Personas,Mujer,63 años,4 personas,36620
+censo21_personas,2021,nacional,00,España,Personas,Mujer,63 años,5 o más personas,24600
+59552,2021,nacional,00,España,Personas,Mujer,63 años,Establecimiento colectivo,1126
+censo21_personas,2021,nacional,00,España,Personas,Mujer,64 años,1 persona,44530
+censo21_personas,2021,nacional,00,España,Personas,Mujer,64 años,2 personas,114550
+censo21_personas,2021,nacional,00,España,Personas,Mujer,64 años,3 personas,69610
+censo21_personas,2021,nacional,00,España,Personas,Mujer,64 años,4 personas,30480
+censo21_personas,2021,nacional,00,España,Personas,Mujer,64 años,5 o más personas,22360
+59552,2021,nacional,00,España,Personas,Mujer,64 años,Establecimiento colectivo,1149
+censo21_personas,2021,nacional,00,España,Personas,Mujer,65 años,1 persona,46910
+censo21_personas,2021,nacional,00,España,Personas,Mujer,65 años,2 personas,116490
+censo21_personas,2021,nacional,00,España,Personas,Mujer,65 años,3 personas,63520
+censo21_personas,2021,nacional,00,España,Personas,Mujer,65 años,4 personas,27690
+censo21_personas,2021,nacional,00,España,Personas,Mujer,65 años,5 o más personas,21170
+59552,2021,nacional,00,España,Personas,Mujer,65 años,Establecimiento colectivo,1189
+censo21_personas,2021,nacional,00,España,Personas,Mujer,66 años,1 persona,45740
+censo21_personas,2021,nacional,00,España,Personas,Mujer,66 años,2 personas,113470
+censo21_personas,2021,nacional,00,España,Personas,Mujer,66 años,3 personas,58000
+censo21_personas,2021,nacional,00,España,Personas,Mujer,66 años,4 personas,23450
+censo21_personas,2021,nacional,00,España,Personas,Mujer,66 años,5 o más personas,19890
+59552,2021,nacional,00,España,Personas,Mujer,66 años,Establecimiento colectivo,1171
+censo21_personas,2021,nacional,00,España,Personas,Mujer,67 años,1 persona,47380
+censo21_personas,2021,nacional,00,España,Personas,Mujer,67 años,2 personas,115470
+censo21_personas,2021,nacional,00,España,Personas,Mujer,67 años,3 personas,55600
+censo21_personas,2021,nacional,00,España,Personas,Mujer,67 años,4 personas,22500
+censo21_personas,2021,nacional,00,España,Personas,Mujer,67 años,5 o más personas,18740
+59552,2021,nacional,00,España,Personas,Mujer,67 años,Establecimiento colectivo,1213
+censo21_personas,2021,nacional,00,España,Personas,Mujer,68 años,1 persona,46570
+censo21_personas,2021,nacional,00,España,Personas,Mujer,68 años,2 personas,116240
+censo21_personas,2021,nacional,00,España,Personas,Mujer,68 años,3 personas,51320
+censo21_personas,2021,nacional,00,España,Personas,Mujer,68 años,4 personas,21320
+censo21_personas,2021,nacional,00,España,Personas,Mujer,68 años,5 o más personas,18440
+59552,2021,nacional,00,España,Personas,Mujer,68 años,Establecimiento colectivo,1236
+censo21_personas,2021,nacional,00,España,Personas,Mujer,69 años,1 persona,48070
+censo21_personas,2021,nacional,00,España,Personas,Mujer,69 años,2 personas,110450
+censo21_personas,2021,nacional,00,España,Personas,Mujer,69 años,3 personas,46490
+censo21_personas,2021,nacional,00,España,Personas,Mujer,69 años,4 personas,18910
+censo21_personas,2021,nacional,00,España,Personas,Mujer,69 años,5 o más personas,17160
+59552,2021,nacional,00,España,Personas,Mujer,69 años,Establecimiento colectivo,1284
+censo21_personas,2021,nacional,00,España,Personas,Mujer,7 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,7 años,2 personas,10840
+censo21_personas,2021,nacional,00,España,Personas,Mujer,7 años,3 personas,42840
+censo21_personas,2021,nacional,00,España,Personas,Mujer,7 años,4 personas,97450
+censo21_personas,2021,nacional,00,España,Personas,Mujer,7 años,5 o más personas,64670
+59552,2021,nacional,00,España,Personas,Mujer,7 años,Establecimiento colectivo,469
+censo21_personas,2021,nacional,00,España,Personas,Mujer,70 años,1 persona,49790
+censo21_personas,2021,nacional,00,España,Personas,Mujer,70 años,2 personas,107240
+censo21_personas,2021,nacional,00,España,Personas,Mujer,70 años,3 personas,44510
+censo21_personas,2021,nacional,00,España,Personas,Mujer,70 años,4 personas,17370
+censo21_personas,2021,nacional,00,España,Personas,Mujer,70 años,5 o más personas,16960
+59552,2021,nacional,00,España,Personas,Mujer,70 años,Establecimiento colectivo,1370
+censo21_personas,2021,nacional,00,España,Personas,Mujer,71 años,1 persona,52940
+censo21_personas,2021,nacional,00,España,Personas,Mujer,71 años,2 personas,112060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,71 años,3 personas,44020
+censo21_personas,2021,nacional,00,España,Personas,Mujer,71 años,4 personas,17600
+censo21_personas,2021,nacional,00,España,Personas,Mujer,71 años,5 o más personas,16690
+59552,2021,nacional,00,España,Personas,Mujer,71 años,Establecimiento colectivo,1618
+censo21_personas,2021,nacional,00,España,Personas,Mujer,72 años,1 persona,57130
+censo21_personas,2021,nacional,00,España,Personas,Mujer,72 años,2 personas,118010
+censo21_personas,2021,nacional,00,España,Personas,Mujer,72 años,3 personas,43330
+censo21_personas,2021,nacional,00,España,Personas,Mujer,72 años,4 personas,17550
+censo21_personas,2021,nacional,00,España,Personas,Mujer,72 años,5 o más personas,16090
+59552,2021,nacional,00,España,Personas,Mujer,72 años,Establecimiento colectivo,1760
+censo21_personas,2021,nacional,00,España,Personas,Mujer,73 años,1 persona,53320
+censo21_personas,2021,nacional,00,España,Personas,Mujer,73 años,2 personas,107300
+censo21_personas,2021,nacional,00,España,Personas,Mujer,73 años,3 personas,37090
+censo21_personas,2021,nacional,00,España,Personas,Mujer,73 años,4 personas,15440
+censo21_personas,2021,nacional,00,España,Personas,Mujer,73 años,5 o más personas,15150
+59552,2021,nacional,00,España,Personas,Mujer,73 años,Establecimiento colectivo,1840
+censo21_personas,2021,nacional,00,España,Personas,Mujer,74 años,1 persona,54060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,74 años,2 personas,100060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,74 años,3 personas,35360
+censo21_personas,2021,nacional,00,España,Personas,Mujer,74 años,4 personas,14170
+censo21_personas,2021,nacional,00,España,Personas,Mujer,74 años,5 o más personas,14700
+59552,2021,nacional,00,España,Personas,Mujer,74 años,Establecimiento colectivo,1970
+censo21_personas,2021,nacional,00,España,Personas,Mujer,75 años,1 persona,58760
+censo21_personas,2021,nacional,00,España,Personas,Mujer,75 años,2 personas,101390
+censo21_personas,2021,nacional,00,España,Personas,Mujer,75 años,3 personas,36630
+censo21_personas,2021,nacional,00,España,Personas,Mujer,75 años,4 personas,14040
+censo21_personas,2021,nacional,00,España,Personas,Mujer,75 años,5 o más personas,13980
+59552,2021,nacional,00,España,Personas,Mujer,75 años,Establecimiento colectivo,2249
+censo21_personas,2021,nacional,00,España,Personas,Mujer,76 años,1 persona,58180
+censo21_personas,2021,nacional,00,España,Personas,Mujer,76 años,2 personas,93730
+censo21_personas,2021,nacional,00,España,Personas,Mujer,76 años,3 personas,32600
+censo21_personas,2021,nacional,00,España,Personas,Mujer,76 años,4 personas,13630
+censo21_personas,2021,nacional,00,España,Personas,Mujer,76 años,5 o más personas,12720
+59552,2021,nacional,00,España,Personas,Mujer,76 años,Establecimiento colectivo,2387
+censo21_personas,2021,nacional,00,España,Personas,Mujer,77 años,1 persona,58190
+censo21_personas,2021,nacional,00,España,Personas,Mujer,77 años,2 personas,89650
+censo21_personas,2021,nacional,00,España,Personas,Mujer,77 años,3 personas,31110
+censo21_personas,2021,nacional,00,España,Personas,Mujer,77 años,4 personas,12400
+censo21_personas,2021,nacional,00,España,Personas,Mujer,77 años,5 o más personas,12620
+59552,2021,nacional,00,España,Personas,Mujer,77 años,Establecimiento colectivo,2702
+censo21_personas,2021,nacional,00,España,Personas,Mujer,78 años,1 persona,53040
+censo21_personas,2021,nacional,00,España,Personas,Mujer,78 años,2 personas,74270
+censo21_personas,2021,nacional,00,España,Personas,Mujer,78 años,3 personas,25790
+censo21_personas,2021,nacional,00,España,Personas,Mujer,78 años,4 personas,10850
+censo21_personas,2021,nacional,00,España,Personas,Mujer,78 años,5 o más personas,11370
+59552,2021,nacional,00,España,Personas,Mujer,78 años,Establecimiento colectivo,2660
+censo21_personas,2021,nacional,00,España,Personas,Mujer,79 años,1 persona,49990
+censo21_personas,2021,nacional,00,España,Personas,Mujer,79 años,2 personas,66520
+censo21_personas,2021,nacional,00,España,Personas,Mujer,79 años,3 personas,21840
+censo21_personas,2021,nacional,00,España,Personas,Mujer,79 años,4 personas,9230
+censo21_personas,2021,nacional,00,España,Personas,Mujer,79 años,5 o más personas,10280
+59552,2021,nacional,00,España,Personas,Mujer,79 años,Establecimiento colectivo,2782
+censo21_personas,2021,nacional,00,España,Personas,Mujer,8 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,8 años,2 personas,11930
+censo21_personas,2021,nacional,00,España,Personas,Mujer,8 años,3 personas,44690
+censo21_personas,2021,nacional,00,España,Personas,Mujer,8 años,4 personas,101760
+censo21_personas,2021,nacional,00,España,Personas,Mujer,8 años,5 o más personas,67450
+59552,2021,nacional,00,España,Personas,Mujer,8 años,Establecimiento colectivo,503
+censo21_personas,2021,nacional,00,España,Personas,Mujer,80 años,1 persona,63640
+censo21_personas,2021,nacional,00,España,Personas,Mujer,80 años,2 personas,77860
+censo21_personas,2021,nacional,00,España,Personas,Mujer,80 años,3 personas,26610
+censo21_personas,2021,nacional,00,España,Personas,Mujer,80 años,4 personas,11120
+censo21_personas,2021,nacional,00,España,Personas,Mujer,80 años,5 o más personas,11180
+59552,2021,nacional,00,España,Personas,Mujer,80 años,Establecimiento colectivo,3807
+censo21_personas,2021,nacional,00,España,Personas,Mujer,81 años,1 persona,43140
+censo21_personas,2021,nacional,00,España,Personas,Mujer,81 años,2 personas,48750
+censo21_personas,2021,nacional,00,España,Personas,Mujer,81 años,3 personas,17400
+censo21_personas,2021,nacional,00,España,Personas,Mujer,81 años,4 personas,7240
+censo21_personas,2021,nacional,00,España,Personas,Mujer,81 años,5 o más personas,7360
+59552,2021,nacional,00,España,Personas,Mujer,81 años,Establecimiento colectivo,2909
+censo21_personas,2021,nacional,00,España,Personas,Mujer,82 años,1 persona,49430
+censo21_personas,2021,nacional,00,España,Personas,Mujer,82 años,2 personas,53220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,82 años,3 personas,18990
+censo21_personas,2021,nacional,00,España,Personas,Mujer,82 años,4 personas,8180
+censo21_personas,2021,nacional,00,España,Personas,Mujer,82 años,5 o más personas,8460
+59552,2021,nacional,00,España,Personas,Mujer,82 años,Establecimiento colectivo,3536
+censo21_personas,2021,nacional,00,España,Personas,Mujer,83 años,1 persona,55670
+censo21_personas,2021,nacional,00,España,Personas,Mujer,83 años,2 personas,54340
+censo21_personas,2021,nacional,00,España,Personas,Mujer,83 años,3 personas,18360
+censo21_personas,2021,nacional,00,España,Personas,Mujer,83 años,4 personas,8650
+censo21_personas,2021,nacional,00,España,Personas,Mujer,83 años,5 o más personas,8820
+59552,2021,nacional,00,España,Personas,Mujer,83 años,Establecimiento colectivo,4330
+censo21_personas,2021,nacional,00,España,Personas,Mujer,84 años,1 persona,61240
+censo21_personas,2021,nacional,00,España,Personas,Mujer,84 años,2 personas,55150
+censo21_personas,2021,nacional,00,España,Personas,Mujer,84 años,3 personas,20220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,84 años,4 personas,9120
+censo21_personas,2021,nacional,00,España,Personas,Mujer,84 años,5 o más personas,8980
+59552,2021,nacional,00,España,Personas,Mujer,84 años,Establecimiento colectivo,5280
+censo21_personas,2021,nacional,00,España,Personas,Mujer,85 años,1 persona,57090
+censo21_personas,2021,nacional,00,España,Personas,Mujer,85 años,2 personas,48890
+censo21_personas,2021,nacional,00,España,Personas,Mujer,85 años,3 personas,16990
+censo21_personas,2021,nacional,00,España,Personas,Mujer,85 años,4 personas,8490
+censo21_personas,2021,nacional,00,España,Personas,Mujer,85 años,5 o más personas,8610
+59552,2021,nacional,00,España,Personas,Mujer,85 años,Establecimiento colectivo,5357
+censo21_personas,2021,nacional,00,España,Personas,Mujer,86 años,1 persona,55350
+censo21_personas,2021,nacional,00,España,Personas,Mujer,86 años,2 personas,43860
+censo21_personas,2021,nacional,00,España,Personas,Mujer,86 años,3 personas,16370
+censo21_personas,2021,nacional,00,España,Personas,Mujer,86 años,4 personas,8220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,86 años,5 o más personas,7710
+59552,2021,nacional,00,España,Personas,Mujer,86 años,Establecimiento colectivo,5581
+censo21_personas,2021,nacional,00,España,Personas,Mujer,87 años,1 persona,52620
+censo21_personas,2021,nacional,00,España,Personas,Mujer,87 años,2 personas,38070
+censo21_personas,2021,nacional,00,España,Personas,Mujer,87 años,3 personas,15180
+censo21_personas,2021,nacional,00,España,Personas,Mujer,87 años,4 personas,7710
+censo21_personas,2021,nacional,00,España,Personas,Mujer,87 años,5 o más personas,7540
+59552,2021,nacional,00,España,Personas,Mujer,87 años,Establecimiento colectivo,6108
+censo21_personas,2021,nacional,00,España,Personas,Mujer,88 años,1 persona,51310
+censo21_personas,2021,nacional,00,España,Personas,Mujer,88 años,2 personas,34090
+censo21_personas,2021,nacional,00,España,Personas,Mujer,88 años,3 personas,13780
+censo21_personas,2021,nacional,00,España,Personas,Mujer,88 años,4 personas,6820
+censo21_personas,2021,nacional,00,España,Personas,Mujer,88 años,5 o más personas,6720
+59552,2021,nacional,00,España,Personas,Mujer,88 años,Establecimiento colectivo,6382
+censo21_personas,2021,nacional,00,España,Personas,Mujer,89 años,1 persona,41700
+censo21_personas,2021,nacional,00,España,Personas,Mujer,89 años,2 personas,27770
+censo21_personas,2021,nacional,00,España,Personas,Mujer,89 años,3 personas,10980
+censo21_personas,2021,nacional,00,España,Personas,Mujer,89 años,4 personas,5880
+censo21_personas,2021,nacional,00,España,Personas,Mujer,89 años,5 o más personas,5870
+59552,2021,nacional,00,España,Personas,Mujer,89 años,Establecimiento colectivo,6118
+censo21_personas,2021,nacional,00,España,Personas,Mujer,9 años,1 persona,0
+censo21_personas,2021,nacional,00,España,Personas,Mujer,9 años,2 personas,11770
+censo21_personas,2021,nacional,00,España,Personas,Mujer,9 años,3 personas,46750
+censo21_personas,2021,nacional,00,España,Personas,Mujer,9 años,4 personas,106220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,9 años,5 o más personas,68490
+59552,2021,nacional,00,España,Personas,Mujer,9 años,Establecimiento colectivo,477
+censo21_personas,2021,nacional,00,España,Personas,Mujer,90 años,1 persona,39060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,90 años,2 personas,24460
+censo21_personas,2021,nacional,00,España,Personas,Mujer,90 años,3 personas,10200
+censo21_personas,2021,nacional,00,España,Personas,Mujer,90 años,4 personas,5730
+censo21_personas,2021,nacional,00,España,Personas,Mujer,90 años,5 o más personas,5300
+59552,2021,nacional,00,España,Personas,Mujer,90 años,Establecimiento colectivo,5955
+censo21_personas,2021,nacional,00,España,Personas,Mujer,91 años,1 persona,31380
+censo21_personas,2021,nacional,00,España,Personas,Mujer,91 años,2 personas,18240
+censo21_personas,2021,nacional,00,España,Personas,Mujer,91 años,3 personas,8710
+censo21_personas,2021,nacional,00,España,Personas,Mujer,91 años,4 personas,4970
+censo21_personas,2021,nacional,00,España,Personas,Mujer,91 años,5 o más personas,4450
+59552,2021,nacional,00,España,Personas,Mujer,91 años,Establecimiento colectivo,5483
+censo21_personas,2021,nacional,00,España,Personas,Mujer,92 años,1 persona,25810
+censo21_personas,2021,nacional,00,España,Personas,Mujer,92 años,2 personas,15750
+censo21_personas,2021,nacional,00,España,Personas,Mujer,92 años,3 personas,7610
+censo21_personas,2021,nacional,00,España,Personas,Mujer,92 años,4 personas,4290
+censo21_personas,2021,nacional,00,España,Personas,Mujer,92 años,5 o más personas,3510
+59552,2021,nacional,00,España,Personas,Mujer,92 años,Establecimiento colectivo,4941
+censo21_personas,2021,nacional,00,España,Personas,Mujer,93 años,1 persona,19600
+censo21_personas,2021,nacional,00,España,Personas,Mujer,93 años,2 personas,11990
+censo21_personas,2021,nacional,00,España,Personas,Mujer,93 años,3 personas,6270
+censo21_personas,2021,nacional,00,España,Personas,Mujer,93 años,4 personas,3220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,93 años,5 o más personas,2580
+59552,2021,nacional,00,España,Personas,Mujer,93 años,Establecimiento colectivo,4217
+censo21_personas,2021,nacional,00,España,Personas,Mujer,94 años,1 persona,15870
+censo21_personas,2021,nacional,00,España,Personas,Mujer,94 años,2 personas,9060
+censo21_personas,2021,nacional,00,España,Personas,Mujer,94 años,3 personas,5040
+censo21_personas,2021,nacional,00,España,Personas,Mujer,94 años,4 personas,2540
+censo21_personas,2021,nacional,00,España,Personas,Mujer,94 años,5 o más personas,2250
+59552,2021,nacional,00,España,Personas,Mujer,94 años,Establecimiento colectivo,3873
+censo21_personas,2021,nacional,00,España,Personas,Mujer,95 años,1 persona,11750
+censo21_personas,2021,nacional,00,España,Personas,Mujer,95 años,2 personas,7110
+censo21_personas,2021,nacional,00,España,Personas,Mujer,95 años,3 personas,3830
+censo21_personas,2021,nacional,00,España,Personas,Mujer,95 años,4 personas,1890
+censo21_personas,2021,nacional,00,España,Personas,Mujer,95 años,5 o más personas,1610
+59552,2021,nacional,00,España,Personas,Mujer,95 años,Establecimiento colectivo,3004
+censo21_personas,2021,nacional,00,España,Personas,Mujer,96 años,1 persona,8030
+censo21_personas,2021,nacional,00,España,Personas,Mujer,96 años,2 personas,5120
+censo21_personas,2021,nacional,00,España,Personas,Mujer,96 años,3 personas,2870
+censo21_personas,2021,nacional,00,España,Personas,Mujer,96 años,4 personas,1560
+censo21_personas,2021,nacional,00,España,Personas,Mujer,96 años,5 o más personas,1160
+59552,2021,nacional,00,España,Personas,Mujer,96 años,Establecimiento colectivo,2385
+censo21_personas,2021,nacional,00,España,Personas,Mujer,97 años,1 persona,6320
+censo21_personas,2021,nacional,00,España,Personas,Mujer,97 años,2 personas,3140
+censo21_personas,2021,nacional,00,España,Personas,Mujer,97 años,3 personas,2460
+censo21_personas,2021,nacional,00,España,Personas,Mujer,97 años,4 personas,990
+censo21_personas,2021,nacional,00,España,Personas,Mujer,97 años,5 o más personas,980
+59552,2021,nacional,00,España,Personas,Mujer,97 años,Establecimiento colectivo,1813
+censo21_personas,2021,nacional,00,España,Personas,Mujer,98 años,1 persona,4600
+censo21_personas,2021,nacional,00,España,Personas,Mujer,98 años,2 personas,2220
+censo21_personas,2021,nacional,00,España,Personas,Mujer,98 años,3 personas,1640
+censo21_personas,2021,nacional,00,España,Personas,Mujer,98 años,4 personas,750
+censo21_personas,2021,nacional,00,España,Personas,Mujer,98 años,5 o más personas,670
+59552,2021,nacional,00,España,Personas,Mujer,98 años,Establecimiento colectivo,1344
+censo21_personas,2021,nacional,00,España,Personas,Mujer,99 años,1 persona,2830
+censo21_personas,2021,nacional,00,España,Personas,Mujer,99 años,2 personas,1570
+censo21_personas,2021,nacional,00,España,Personas,Mujer,99 años,3 personas,1150
+censo21_personas,2021,nacional,00,España,Personas,Mujer,99 años,4 personas,620
+censo21_personas,2021,nacional,00,España,Personas,Mujer,99 años,5 o más personas,530
+59552,2021,nacional,00,España,Personas,Mujer,99 años,Establecimiento colectivo,922

@@ -1,0 +1,2129 @@
+tabla,periodo,nivel,codigo,territorio,tipo_vivienda,medida,valor
+79540,2007,nacional,00,España,General,Media anual,83.155
+79540,2008,nacional,00,España,General,Media anual,81.897
+79540,2009,nacional,00,España,General,Media anual,76.42
+79540,2010,nacional,00,España,General,Media anual,74.898
+79540,2011,nacional,00,España,General,Media anual,69.386
+79540,2012,nacional,00,España,General,Media anual,59.853
+79540,2013,nacional,00,España,General,Media anual,53.509
+79540,2014,nacional,00,España,General,Media anual,53.669
+79540,2015,nacional,00,España,General,Media anual,55.585
+79540,2016,nacional,00,España,General,Media anual,58.177
+79540,2017,nacional,00,España,General,Media anual,61.776
+79540,2018,nacional,00,España,General,Media anual,65.921
+79540,2019,nacional,00,España,General,Media anual,69.257
+79540,2020,nacional,00,España,General,Media anual,70.722
+79540,2021,nacional,00,España,General,Media anual,73.332
+79540,2022,nacional,00,España,General,Media anual,78.75
+79540,2023,nacional,00,España,General,Media anual,81.867
+79540,2024,nacional,00,España,General,Media anual,88.749
+79540,2025,nacional,00,España,General,Media anual,100
+79540,2007,nacional,00,España,General,Variación anual,9.8
+79540,2008,nacional,00,España,General,Variación anual,-1.5
+79540,2009,nacional,00,España,General,Variación anual,-6.7
+79540,2010,nacional,00,España,General,Variación anual,-2
+79540,2011,nacional,00,España,General,Variación anual,-7.4
+79540,2012,nacional,00,España,General,Variación anual,-13.7
+79540,2013,nacional,00,España,General,Variación anual,-10.6
+79540,2014,nacional,00,España,General,Variación anual,0.3
+79540,2015,nacional,00,España,General,Variación anual,3.6
+79540,2016,nacional,00,España,General,Variación anual,4.7
+79540,2017,nacional,00,España,General,Variación anual,6.2
+79540,2018,nacional,00,España,General,Variación anual,6.7
+79540,2019,nacional,00,España,General,Variación anual,5.1
+79540,2020,nacional,00,España,General,Variación anual,2.1
+79540,2021,nacional,00,España,General,Variación anual,3.7
+79540,2022,nacional,00,España,General,Variación anual,7.4
+79540,2023,nacional,00,España,General,Variación anual,4
+79540,2024,nacional,00,España,General,Variación anual,8.4
+79540,2025,nacional,00,España,General,Variación anual,12.7
+79540,2007,nacional,00,España,Vivienda nueva,Media anual,63.288
+79540,2008,nacional,00,España,Vivienda nueva,Media anual,65.94
+79540,2009,nacional,00,España,Vivienda nueva,Media anual,63.213
+79540,2010,nacional,00,España,Vivienda nueva,Media anual,61.531
+79540,2011,nacional,00,España,Vivienda nueva,Media anual,58.351
+79540,2012,nacional,00,España,Vivienda nueva,Media anual,51.181
+79540,2013,nacional,00,España,Vivienda nueva,Media anual,45.85
+79540,2014,nacional,00,España,Vivienda nueva,Media anual,46.248
+79540,2015,nacional,00,España,Vivienda nueva,Media anual,48.438
+79540,2016,nacional,00,España,Vivienda nueva,Media anual,51.598
+79540,2017,nacional,00,España,Vivienda nueva,Media anual,54.659
+79540,2018,nacional,00,España,Vivienda nueva,Media anual,58.147
+79540,2019,nacional,00,España,Vivienda nueva,Media anual,62.403
+79540,2020,nacional,00,España,Vivienda nueva,Media anual,66.457
+79540,2021,nacional,00,España,Vivienda nueva,Media anual,69.524
+79540,2022,nacional,00,España,Vivienda nueva,Media anual,75.032
+79540,2023,nacional,00,España,Vivienda nueva,Media anual,81.053
+79540,2024,nacional,00,España,Vivienda nueva,Media anual,89.851
+79540,2025,nacional,00,España,Vivienda nueva,Media anual,100
+79540,2007,nacional,00,España,Vivienda nueva,Variación anual,11.9
+79540,2008,nacional,00,España,Vivienda nueva,Variación anual,4.2
+79540,2009,nacional,00,España,Vivienda nueva,Variación anual,-4.1
+79540,2010,nacional,00,España,Vivienda nueva,Variación anual,-2.7
+79540,2011,nacional,00,España,Vivienda nueva,Variación anual,-5.2
+79540,2012,nacional,00,España,Vivienda nueva,Variación anual,-12.3
+79540,2013,nacional,00,España,Vivienda nueva,Variación anual,-10.4
+79540,2014,nacional,00,España,Vivienda nueva,Variación anual,0.9
+79540,2015,nacional,00,España,Vivienda nueva,Variación anual,4.7
+79540,2016,nacional,00,España,Vivienda nueva,Variación anual,6.5
+79540,2017,nacional,00,España,Vivienda nueva,Variación anual,5.9
+79540,2018,nacional,00,España,Vivienda nueva,Variación anual,6.4
+79540,2019,nacional,00,España,Vivienda nueva,Variación anual,7.3
+79540,2020,nacional,00,España,Vivienda nueva,Variación anual,6.5
+79540,2021,nacional,00,España,Vivienda nueva,Variación anual,4.6
+79540,2022,nacional,00,España,Vivienda nueva,Variación anual,7.9
+79540,2023,nacional,00,España,Vivienda nueva,Variación anual,8
+79540,2024,nacional,00,España,Vivienda nueva,Variación anual,10.9
+79540,2025,nacional,00,España,Vivienda nueva,Variación anual,11.3
+79540,2007,nacional,00,España,Vivienda segunda mano,Media anual,94.904
+79540,2008,nacional,00,España,Vivienda segunda mano,Media anual,88.988
+79540,2009,nacional,00,España,Vivienda segunda mano,Media anual,80.981
+79540,2010,nacional,00,España,Vivienda segunda mano,Media anual,80.013
+79540,2011,nacional,00,España,Vivienda segunda mano,Media anual,72.452
+79540,2012,nacional,00,España,Vivienda segunda mano,Media anual,61.699
+79540,2013,nacional,00,España,Vivienda segunda mano,Media anual,54.971
+79540,2014,nacional,00,España,Vivienda segunda mano,Media anual,55.021
+79540,2015,nacional,00,España,Vivienda segunda mano,Media anual,56.877
+79540,2016,nacional,00,España,Vivienda segunda mano,Media anual,59.361
+79540,2017,nacional,00,España,Vivienda segunda mano,Media anual,63.071
+79540,2018,nacional,00,España,Vivienda segunda mano,Media anual,67.334
+79540,2019,nacional,00,España,Vivienda segunda mano,Media anual,70.523
+79540,2020,nacional,00,España,Vivienda segunda mano,Media anual,71.517
+79540,2021,nacional,00,España,Vivienda segunda mano,Media anual,74.079
+79540,2022,nacional,00,España,Vivienda segunda mano,Media anual,79.473
+79540,2023,nacional,00,España,Vivienda segunda mano,Media anual,82.011
+79540,2024,nacional,00,España,Vivienda segunda mano,Media anual,88.566
+79540,2025,nacional,00,España,Vivienda segunda mano,Media anual,100
+79540,2007,nacional,00,España,Vivienda segunda mano,Variación anual,8.2
+79540,2008,nacional,00,España,Vivienda segunda mano,Variación anual,-6.2
+79540,2009,nacional,00,España,Vivienda segunda mano,Variación anual,-9
+79540,2010,nacional,00,España,Vivienda segunda mano,Variación anual,-1.2
+79540,2011,nacional,00,España,Vivienda segunda mano,Variación anual,-9.4
+79540,2012,nacional,00,España,Vivienda segunda mano,Variación anual,-14.8
+79540,2013,nacional,00,España,Vivienda segunda mano,Variación anual,-10.9
+79540,2014,nacional,00,España,Vivienda segunda mano,Variación anual,0.1
+79540,2015,nacional,00,España,Vivienda segunda mano,Variación anual,3.4
+79540,2016,nacional,00,España,Vivienda segunda mano,Variación anual,4.4
+79540,2017,nacional,00,España,Vivienda segunda mano,Variación anual,6.3
+79540,2018,nacional,00,España,Vivienda segunda mano,Variación anual,6.8
+79540,2019,nacional,00,España,Vivienda segunda mano,Variación anual,4.7
+79540,2020,nacional,00,España,Vivienda segunda mano,Variación anual,1.4
+79540,2021,nacional,00,España,Vivienda segunda mano,Variación anual,3.6
+79540,2022,nacional,00,España,Vivienda segunda mano,Variación anual,7.3
+79540,2023,nacional,00,España,Vivienda segunda mano,Variación anual,3.2
+79540,2024,nacional,00,España,Vivienda segunda mano,Variación anual,8
+79540,2025,nacional,00,España,Vivienda segunda mano,Variación anual,12.9
+79540,2007,ccaa,01,Andalucía,General,Media anual,73.635
+79540,2008,ccaa,01,Andalucía,General,Media anual,75.09
+79540,2009,ccaa,01,Andalucía,General,Media anual,72.65
+79540,2010,ccaa,01,Andalucía,General,Media anual,71.504
+79540,2011,ccaa,01,Andalucía,General,Media anual,67.244
+79540,2012,ccaa,01,Andalucía,General,Media anual,59.313
+79540,2013,ccaa,01,Andalucía,General,Media anual,54.098
+79540,2014,ccaa,01,Andalucía,General,Media anual,54.184
+79540,2015,ccaa,01,Andalucía,General,Media anual,55.815
+79540,2016,ccaa,01,Andalucía,General,Media anual,57.401
+79540,2017,ccaa,01,Andalucía,General,Media anual,59.22
+79540,2018,ccaa,01,Andalucía,General,Media anual,62.162
+79540,2019,ccaa,01,Andalucía,General,Media anual,65.503
+79540,2020,ccaa,01,Andalucía,General,Media anual,67.033
+79540,2021,ccaa,01,Andalucía,General,Media anual,70.103
+79540,2022,ccaa,01,Andalucía,General,Media anual,76.347
+79540,2023,ccaa,01,Andalucía,General,Media anual,80.133
+79540,2024,ccaa,01,Andalucía,General,Media anual,88.451
+79540,2025,ccaa,01,Andalucía,General,Media anual,100
+79540,2007,ccaa,01,Andalucía,General,Variación anual,12.7
+79540,2008,ccaa,01,Andalucía,General,Variación anual,2
+79540,2009,ccaa,01,Andalucía,General,Variación anual,-3.2
+79540,2010,ccaa,01,Andalucía,General,Variación anual,-1.6
+79540,2011,ccaa,01,Andalucía,General,Variación anual,-6
+79540,2012,ccaa,01,Andalucía,General,Variación anual,-11.8
+79540,2013,ccaa,01,Andalucía,General,Variación anual,-8.8
+79540,2014,ccaa,01,Andalucía,General,Variación anual,0.2
+79540,2015,ccaa,01,Andalucía,General,Variación anual,3
+79540,2016,ccaa,01,Andalucía,General,Variación anual,2.8
+79540,2017,ccaa,01,Andalucía,General,Variación anual,3.2
+79540,2018,ccaa,01,Andalucía,General,Variación anual,5
+79540,2019,ccaa,01,Andalucía,General,Variación anual,5.4
+79540,2020,ccaa,01,Andalucía,General,Variación anual,2.3
+79540,2021,ccaa,01,Andalucía,General,Variación anual,4.6
+79540,2022,ccaa,01,Andalucía,General,Variación anual,8.9
+79540,2023,ccaa,01,Andalucía,General,Variación anual,5
+79540,2024,ccaa,01,Andalucía,General,Variación anual,10.4
+79540,2025,ccaa,01,Andalucía,General,Variación anual,13.1
+79540,2007,ccaa,01,Andalucía,Vivienda nueva,Media anual,51.646
+79540,2008,ccaa,01,Andalucía,Vivienda nueva,Media anual,55.121
+79540,2009,ccaa,01,Andalucía,Vivienda nueva,Media anual,54.918
+79540,2010,ccaa,01,Andalucía,Vivienda nueva,Media anual,53.907
+79540,2011,ccaa,01,Andalucía,Vivienda nueva,Media anual,51.79
+79540,2012,ccaa,01,Andalucía,Vivienda nueva,Media anual,46.637
+79540,2013,ccaa,01,Andalucía,Vivienda nueva,Media anual,42.523
+79540,2014,ccaa,01,Andalucía,Vivienda nueva,Media anual,43.167
+79540,2015,ccaa,01,Andalucía,Vivienda nueva,Media anual,45.515
+79540,2016,ccaa,01,Andalucía,Vivienda nueva,Media anual,48.74
+79540,2017,ccaa,01,Andalucía,Vivienda nueva,Media anual,50.721
+79540,2018,ccaa,01,Andalucía,Vivienda nueva,Media anual,53.571
+79540,2019,ccaa,01,Andalucía,Vivienda nueva,Media anual,57.669
+79540,2020,ccaa,01,Andalucía,Vivienda nueva,Media anual,61.912
+79540,2021,ccaa,01,Andalucía,Vivienda nueva,Media anual,66.011
+79540,2022,ccaa,01,Andalucía,Vivienda nueva,Media anual,72.394
+79540,2023,ccaa,01,Andalucía,Vivienda nueva,Media anual,77.634
+79540,2024,ccaa,01,Andalucía,Vivienda nueva,Media anual,88.539
+79540,2025,ccaa,01,Andalucía,Vivienda nueva,Media anual,100
+79540,2007,ccaa,01,Andalucía,Vivienda nueva,Variación anual,14.5
+79540,2008,ccaa,01,Andalucía,Vivienda nueva,Variación anual,6.7
+79540,2009,ccaa,01,Andalucía,Vivienda nueva,Variación anual,-0.4
+79540,2010,ccaa,01,Andalucía,Vivienda nueva,Variación anual,-1.8
+79540,2011,ccaa,01,Andalucía,Vivienda nueva,Variación anual,-3.9
+79540,2012,ccaa,01,Andalucía,Vivienda nueva,Variación anual,-9.9
+79540,2013,ccaa,01,Andalucía,Vivienda nueva,Variación anual,-8.8
+79540,2014,ccaa,01,Andalucía,Vivienda nueva,Variación anual,1.5
+79540,2015,ccaa,01,Andalucía,Vivienda nueva,Variación anual,5.4
+79540,2016,ccaa,01,Andalucía,Vivienda nueva,Variación anual,7.1
+79540,2017,ccaa,01,Andalucía,Vivienda nueva,Variación anual,4.1
+79540,2018,ccaa,01,Andalucía,Vivienda nueva,Variación anual,5.6
+79540,2019,ccaa,01,Andalucía,Vivienda nueva,Variación anual,7.6
+79540,2020,ccaa,01,Andalucía,Vivienda nueva,Variación anual,7.4
+79540,2021,ccaa,01,Andalucía,Vivienda nueva,Variación anual,6.6
+79540,2022,ccaa,01,Andalucía,Vivienda nueva,Variación anual,9.7
+79540,2023,ccaa,01,Andalucía,Vivienda nueva,Variación anual,7.2
+79540,2024,ccaa,01,Andalucía,Vivienda nueva,Variación anual,14
+79540,2025,ccaa,01,Andalucía,Vivienda nueva,Variación anual,12.9
+79540,2007,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,85.472
+79540,2008,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,83.423
+79540,2009,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,78.185
+79540,2010,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,77.222
+79540,2011,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,70.957
+79540,2012,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,61.465
+79540,2013,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,56.1
+79540,2014,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,56.016
+79540,2015,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,57.511
+79540,2016,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,58.814
+79540,2017,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,60.635
+79540,2018,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,63.61
+79540,2019,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,66.871
+79540,2020,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,67.969
+79540,2021,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,70.917
+79540,2022,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,77.123
+79540,2023,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,80.538
+79540,2024,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,88.435
+79540,2025,ccaa,01,Andalucía,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,11.1
+79540,2008,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,-2.4
+79540,2009,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,-6.3
+79540,2010,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,-1.2
+79540,2011,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,-8.1
+79540,2012,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,-13.4
+79540,2013,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,-8.7
+79540,2014,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,-0.1
+79540,2015,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,2.7
+79540,2016,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,2.3
+79540,2017,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,3.1
+79540,2018,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,4.9
+79540,2019,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,5.1
+79540,2020,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,1.6
+79540,2021,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,4.3
+79540,2022,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,8.8
+79540,2023,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,4.4
+79540,2024,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,9.8
+79540,2025,ccaa,01,Andalucía,Vivienda segunda mano,Variación anual,13.1
+79540,2007,ccaa,02,Aragón,General,Media anual,102.65
+79540,2008,ccaa,02,Aragón,General,Media anual,99.633
+79540,2009,ccaa,02,Aragón,General,Media anual,90.873
+79540,2010,ccaa,02,Aragón,General,Media anual,85.935
+79540,2011,ccaa,02,Aragón,General,Media anual,78.885
+79540,2012,ccaa,02,Aragón,General,Media anual,67.523
+79540,2013,ccaa,02,Aragón,General,Media anual,58.945
+79540,2014,ccaa,02,Aragón,General,Media anual,57.589
+79540,2015,ccaa,02,Aragón,General,Media anual,58.078
+79540,2016,ccaa,02,Aragón,General,Media anual,59.179
+79540,2017,ccaa,02,Aragón,General,Media anual,60.859
+79540,2018,ccaa,02,Aragón,General,Media anual,63.792
+79540,2019,ccaa,02,Aragón,General,Media anual,67.669
+79540,2020,ccaa,02,Aragón,General,Media anual,69.396
+79540,2021,ccaa,02,Aragón,General,Media anual,72.028
+79540,2022,ccaa,02,Aragón,General,Media anual,76.64
+79540,2023,ccaa,02,Aragón,General,Media anual,79.633
+79540,2024,ccaa,02,Aragón,General,Media anual,87.72
+79540,2025,ccaa,02,Aragón,General,Media anual,100
+79540,2007,ccaa,02,Aragón,General,Variación anual,5.8
+79540,2008,ccaa,02,Aragón,General,Variación anual,-2.9
+79540,2009,ccaa,02,Aragón,General,Variación anual,-8.8
+79540,2010,ccaa,02,Aragón,General,Variación anual,-5.4
+79540,2011,ccaa,02,Aragón,General,Variación anual,-8.2
+79540,2012,ccaa,02,Aragón,General,Variación anual,-14.4
+79540,2013,ccaa,02,Aragón,General,Variación anual,-12.7
+79540,2014,ccaa,02,Aragón,General,Variación anual,-2.3
+79540,2015,ccaa,02,Aragón,General,Variación anual,0.9
+79540,2016,ccaa,02,Aragón,General,Variación anual,1.9
+79540,2017,ccaa,02,Aragón,General,Variación anual,2.8
+79540,2018,ccaa,02,Aragón,General,Variación anual,4.8
+79540,2019,ccaa,02,Aragón,General,Variación anual,6.1
+79540,2020,ccaa,02,Aragón,General,Variación anual,2.6
+79540,2021,ccaa,02,Aragón,General,Variación anual,3.8
+79540,2022,ccaa,02,Aragón,General,Variación anual,6.4
+79540,2023,ccaa,02,Aragón,General,Variación anual,3.9
+79540,2024,ccaa,02,Aragón,General,Variación anual,10.2
+79540,2025,ccaa,02,Aragón,General,Variación anual,14
+79540,2007,ccaa,02,Aragón,Vivienda nueva,Media anual,84.449
+79540,2008,ccaa,02,Aragón,Vivienda nueva,Media anual,86.747
+79540,2009,ccaa,02,Aragón,Vivienda nueva,Media anual,82.018
+79540,2010,ccaa,02,Aragón,Vivienda nueva,Media anual,76.382
+79540,2011,ccaa,02,Aragón,Vivienda nueva,Media anual,71.957
+79540,2012,ccaa,02,Aragón,Vivienda nueva,Media anual,62.652
+79540,2013,ccaa,02,Aragón,Vivienda nueva,Media anual,54.216
+79540,2014,ccaa,02,Aragón,Vivienda nueva,Media anual,53.272
+79540,2015,ccaa,02,Aragón,Vivienda nueva,Media anual,54.081
+79540,2016,ccaa,02,Aragón,Vivienda nueva,Media anual,56.301
+79540,2017,ccaa,02,Aragón,Vivienda nueva,Media anual,58.113
+79540,2018,ccaa,02,Aragón,Vivienda nueva,Media anual,59.697
+79540,2019,ccaa,02,Aragón,Vivienda nueva,Media anual,63.879
+79540,2020,ccaa,02,Aragón,Vivienda nueva,Media anual,66.447
+79540,2021,ccaa,02,Aragón,Vivienda nueva,Media anual,68.59
+79540,2022,ccaa,02,Aragón,Vivienda nueva,Media anual,73.802
+79540,2023,ccaa,02,Aragón,Vivienda nueva,Media anual,80.848
+79540,2024,ccaa,02,Aragón,Vivienda nueva,Media anual,91.036
+79540,2025,ccaa,02,Aragón,Vivienda nueva,Media anual,100
+79540,2007,ccaa,02,Aragón,Vivienda nueva,Variación anual,8.6
+79540,2008,ccaa,02,Aragón,Vivienda nueva,Variación anual,2.7
+79540,2009,ccaa,02,Aragón,Vivienda nueva,Variación anual,-5.5
+79540,2010,ccaa,02,Aragón,Vivienda nueva,Variación anual,-6.9
+79540,2011,ccaa,02,Aragón,Vivienda nueva,Variación anual,-5.8
+79540,2012,ccaa,02,Aragón,Vivienda nueva,Variación anual,-12.9
+79540,2013,ccaa,02,Aragón,Vivienda nueva,Variación anual,-13.5
+79540,2014,ccaa,02,Aragón,Vivienda nueva,Variación anual,-1.7
+79540,2015,ccaa,02,Aragón,Vivienda nueva,Variación anual,1.5
+79540,2016,ccaa,02,Aragón,Vivienda nueva,Variación anual,4.1
+79540,2017,ccaa,02,Aragón,Vivienda nueva,Variación anual,3.2
+79540,2018,ccaa,02,Aragón,Vivienda nueva,Variación anual,2.7
+79540,2019,ccaa,02,Aragón,Vivienda nueva,Variación anual,7
+79540,2020,ccaa,02,Aragón,Vivienda nueva,Variación anual,4
+79540,2021,ccaa,02,Aragón,Vivienda nueva,Variación anual,3.2
+79540,2022,ccaa,02,Aragón,Vivienda nueva,Variación anual,7.6
+79540,2023,ccaa,02,Aragón,Vivienda nueva,Variación anual,9.5
+79540,2024,ccaa,02,Aragón,Vivienda nueva,Variación anual,12.6
+79540,2025,ccaa,02,Aragón,Vivienda nueva,Variación anual,9.8
+79540,2007,ccaa,02,Aragón,Vivienda segunda mano,Media anual,117.497
+79540,2008,ccaa,02,Aragón,Vivienda segunda mano,Media anual,107.753
+79540,2009,ccaa,02,Aragón,Vivienda segunda mano,Media anual,94.574
+79540,2010,ccaa,02,Aragón,Vivienda segunda mano,Media anual,91.337
+79540,2011,ccaa,02,Aragón,Vivienda segunda mano,Media anual,81.615
+79540,2012,ccaa,02,Aragón,Vivienda segunda mano,Media anual,68.965
+79540,2013,ccaa,02,Aragón,Vivienda segunda mano,Media anual,60.418
+79540,2014,ccaa,02,Aragón,Vivienda segunda mano,Media anual,58.902
+79540,2015,ccaa,02,Aragón,Vivienda segunda mano,Media anual,59.299
+79540,2016,ccaa,02,Aragón,Vivienda segunda mano,Media anual,60.153
+79540,2017,ccaa,02,Aragón,Vivienda segunda mano,Media anual,61.842
+79540,2018,ccaa,02,Aragón,Vivienda segunda mano,Media anual,65.056
+79540,2019,ccaa,02,Aragón,Vivienda segunda mano,Media anual,68.849
+79540,2020,ccaa,02,Aragón,Vivienda segunda mano,Media anual,70.308
+79540,2021,ccaa,02,Aragón,Vivienda segunda mano,Media anual,73.095
+79540,2022,ccaa,02,Aragón,Vivienda segunda mano,Media anual,77.494
+79540,2023,ccaa,02,Aragón,Vivienda segunda mano,Media anual,79.394
+79540,2024,ccaa,02,Aragón,Vivienda segunda mano,Media anual,86.963
+79540,2025,ccaa,02,Aragón,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,3.3
+79540,2008,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,-8.3
+79540,2009,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,-12.2
+79540,2010,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,-3.4
+79540,2011,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,-10.6
+79540,2012,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,-15.5
+79540,2013,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,-12.4
+79540,2014,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,-2.5
+79540,2015,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,0.7
+79540,2016,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,1.4
+79540,2017,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,2.8
+79540,2018,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,5.2
+79540,2019,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,5.8
+79540,2020,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,2.1
+79540,2021,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,4
+79540,2022,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,6
+79540,2023,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,2.5
+79540,2024,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,9.5
+79540,2025,ccaa,02,Aragón,Vivienda segunda mano,Variación anual,15
+79540,2007,ccaa,03,"Asturias, Principado de",General,Media anual,89.88
+79540,2008,ccaa,03,"Asturias, Principado de",General,Media anual,90.939
+79540,2009,ccaa,03,"Asturias, Principado de",General,Media anual,90.096
+79540,2010,ccaa,03,"Asturias, Principado de",General,Media anual,88.784
+79540,2011,ccaa,03,"Asturias, Principado de",General,Media anual,83.683
+79540,2012,ccaa,03,"Asturias, Principado de",General,Media anual,71.514
+79540,2013,ccaa,03,"Asturias, Principado de",General,Media anual,62.914
+79540,2014,ccaa,03,"Asturias, Principado de",General,Media anual,61.508
+79540,2015,ccaa,03,"Asturias, Principado de",General,Media anual,62.438
+79540,2016,ccaa,03,"Asturias, Principado de",General,Media anual,63.323
+79540,2017,ccaa,03,"Asturias, Principado de",General,Media anual,64.021
+79540,2018,ccaa,03,"Asturias, Principado de",General,Media anual,66.261
+79540,2019,ccaa,03,"Asturias, Principado de",General,Media anual,69.032
+79540,2020,ccaa,03,"Asturias, Principado de",General,Media anual,71.224
+79540,2021,ccaa,03,"Asturias, Principado de",General,Media anual,74.18
+79540,2022,ccaa,03,"Asturias, Principado de",General,Media anual,78.785
+79540,2023,ccaa,03,"Asturias, Principado de",General,Media anual,81.731
+79540,2024,ccaa,03,"Asturias, Principado de",General,Media anual,88.097
+79540,2025,ccaa,03,"Asturias, Principado de",General,Media anual,100
+79540,2007,ccaa,03,"Asturias, Principado de",General,Variación anual,12
+79540,2008,ccaa,03,"Asturias, Principado de",General,Variación anual,1.2
+79540,2009,ccaa,03,"Asturias, Principado de",General,Variación anual,-0.9
+79540,2010,ccaa,03,"Asturias, Principado de",General,Variación anual,-1.5
+79540,2011,ccaa,03,"Asturias, Principado de",General,Variación anual,-5.7
+79540,2012,ccaa,03,"Asturias, Principado de",General,Variación anual,-14.5
+79540,2013,ccaa,03,"Asturias, Principado de",General,Variación anual,-12
+79540,2014,ccaa,03,"Asturias, Principado de",General,Variación anual,-2.2
+79540,2015,ccaa,03,"Asturias, Principado de",General,Variación anual,1.5
+79540,2016,ccaa,03,"Asturias, Principado de",General,Variación anual,1.4
+79540,2017,ccaa,03,"Asturias, Principado de",General,Variación anual,1.1
+79540,2018,ccaa,03,"Asturias, Principado de",General,Variación anual,3.5
+79540,2019,ccaa,03,"Asturias, Principado de",General,Variación anual,4.2
+79540,2020,ccaa,03,"Asturias, Principado de",General,Variación anual,3.2
+79540,2021,ccaa,03,"Asturias, Principado de",General,Variación anual,4.2
+79540,2022,ccaa,03,"Asturias, Principado de",General,Variación anual,6.2
+79540,2023,ccaa,03,"Asturias, Principado de",General,Variación anual,3.7
+79540,2024,ccaa,03,"Asturias, Principado de",General,Variación anual,7.8
+79540,2025,ccaa,03,"Asturias, Principado de",General,Variación anual,13.5
+79540,2007,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,72.348
+79540,2008,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,76.055
+79540,2009,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,76.668
+79540,2010,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,74.912
+79540,2011,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,71.595
+79540,2012,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,61.655
+79540,2013,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,54.061
+79540,2014,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,54.003
+79540,2015,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,55.74
+79540,2016,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,58.176
+79540,2017,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,58.881
+79540,2018,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,62.084
+79540,2019,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,65.777
+79540,2020,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,70.016
+79540,2021,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,71.905
+79540,2022,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,76.947
+79540,2023,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,84.201
+79540,2024,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,90.459
+79540,2025,ccaa,03,"Asturias, Principado de",Vivienda nueva,Media anual,100
+79540,2007,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,13.5
+79540,2008,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,5.1
+79540,2009,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,0.8
+79540,2010,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,-2.3
+79540,2011,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,-4.4
+79540,2012,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,-13.9
+79540,2013,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,-12.3
+79540,2014,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,-0.1
+79540,2015,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,3.2
+79540,2016,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,4.4
+79540,2017,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,1.2
+79540,2018,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,5.4
+79540,2019,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,5.9
+79540,2020,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,6.4
+79540,2021,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,2.7
+79540,2022,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,7
+79540,2023,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,9.4
+79540,2024,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,7.4
+79540,2025,ccaa,03,"Asturias, Principado de",Vivienda nueva,Variación anual,10.5
+79540,2007,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,101.471
+79540,2008,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,98.173
+79540,2009,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,95.258
+79540,2010,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,95.065
+79540,2011,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,87.366
+79540,2012,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,73.744
+79540,2013,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,64.794
+79540,2014,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,62.732
+79540,2015,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,63.492
+79540,2016,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,64.015
+79540,2017,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,64.768
+79540,2018,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,66.856
+79540,2019,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,69.487
+79540,2020,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,71.388
+79540,2021,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,74.534
+79540,2022,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,79.038
+79540,2023,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,81.321
+79540,2024,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,87.689
+79540,2025,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,10.4
+79540,2008,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,-3.3
+79540,2009,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,-3
+79540,2010,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,-0.2
+79540,2011,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,-8.1
+79540,2012,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,-15.6
+79540,2013,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,-12.1
+79540,2014,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,-3.2
+79540,2015,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,1.2
+79540,2016,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,0.8
+79540,2017,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,1.2
+79540,2018,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,3.2
+79540,2019,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,3.9
+79540,2020,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,2.7
+79540,2021,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,4.4
+79540,2022,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,6
+79540,2023,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,2.9
+79540,2024,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,7.8
+79540,2025,ccaa,03,"Asturias, Principado de",Vivienda segunda mano,Variación anual,14
+79540,2007,ccaa,04,"Balears, Illes",General,Media anual,71.227
+79540,2008,ccaa,04,"Balears, Illes",General,Media anual,70.483
+79540,2009,ccaa,04,"Balears, Illes",General,Media anual,64.718
+79540,2010,ccaa,04,"Balears, Illes",General,Media anual,63.412
+79540,2011,ccaa,04,"Balears, Illes",General,Media anual,59.952
+79540,2012,ccaa,04,"Balears, Illes",General,Media anual,51.655
+79540,2013,ccaa,04,"Balears, Illes",General,Media anual,47.96
+79540,2014,ccaa,04,"Balears, Illes",General,Media anual,48.169
+79540,2015,ccaa,04,"Balears, Illes",General,Media anual,51.25
+79540,2016,ccaa,04,"Balears, Illes",General,Media anual,54.416
+79540,2017,ccaa,04,"Balears, Illes",General,Media anual,58.747
+79540,2018,ccaa,04,"Balears, Illes",General,Media anual,63.133
+79540,2019,ccaa,04,"Balears, Illes",General,Media anual,66.932
+79540,2020,ccaa,04,"Balears, Illes",General,Media anual,69.649
+79540,2021,ccaa,04,"Balears, Illes",General,Media anual,73.699
+79540,2022,ccaa,04,"Balears, Illes",General,Media anual,80.48
+79540,2023,ccaa,04,"Balears, Illes",General,Media anual,83.765
+79540,2024,ccaa,04,"Balears, Illes",General,Media anual,89.3
+79540,2025,ccaa,04,"Balears, Illes",General,Media anual,100
+79540,2007,ccaa,04,"Balears, Illes",General,Variación anual,10.4
+79540,2008,ccaa,04,"Balears, Illes",General,Variación anual,-1
+79540,2009,ccaa,04,"Balears, Illes",General,Variación anual,-8.2
+79540,2010,ccaa,04,"Balears, Illes",General,Variación anual,-2
+79540,2011,ccaa,04,"Balears, Illes",General,Variación anual,-5.5
+79540,2012,ccaa,04,"Balears, Illes",General,Variación anual,-13.8
+79540,2013,ccaa,04,"Balears, Illes",General,Variación anual,-7.2
+79540,2014,ccaa,04,"Balears, Illes",General,Variación anual,0.4
+79540,2015,ccaa,04,"Balears, Illes",General,Variación anual,6.4
+79540,2016,ccaa,04,"Balears, Illes",General,Variación anual,6.2
+79540,2017,ccaa,04,"Balears, Illes",General,Variación anual,8
+79540,2018,ccaa,04,"Balears, Illes",General,Variación anual,7.5
+79540,2019,ccaa,04,"Balears, Illes",General,Variación anual,6
+79540,2020,ccaa,04,"Balears, Illes",General,Variación anual,4.1
+79540,2021,ccaa,04,"Balears, Illes",General,Variación anual,5.8
+79540,2022,ccaa,04,"Balears, Illes",General,Variación anual,9.2
+79540,2023,ccaa,04,"Balears, Illes",General,Variación anual,4.1
+79540,2024,ccaa,04,"Balears, Illes",General,Variación anual,6.6
+79540,2025,ccaa,04,"Balears, Illes",General,Variación anual,12
+79540,2007,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,50.177
+79540,2008,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,52.811
+79540,2009,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,51.292
+79540,2010,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,49.853
+79540,2011,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,48.344
+79540,2012,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,41.985
+79540,2013,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,39.281
+79540,2014,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,39.962
+79540,2015,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,43.089
+79540,2016,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,45.041
+79540,2017,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,48.281
+79540,2018,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,51.473
+79540,2019,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,55.511
+79540,2020,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,61.375
+79540,2021,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,65.877
+79540,2022,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,72.363
+79540,2023,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,79.09
+79540,2024,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,88.177
+79540,2025,ccaa,04,"Balears, Illes",Vivienda nueva,Media anual,100
+79540,2007,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,12.1
+79540,2008,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,5.2
+79540,2009,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,-2.9
+79540,2010,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,-2.8
+79540,2011,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,-3
+79540,2012,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,-13.2
+79540,2013,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,-6.4
+79540,2014,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,1.7
+79540,2015,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,7.8
+79540,2016,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,4.5
+79540,2017,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,7.2
+79540,2018,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,6.6
+79540,2019,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,7.8
+79540,2020,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,10.6
+79540,2021,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,7.3
+79540,2022,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,9.8
+79540,2023,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,9.3
+79540,2024,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,11.5
+79540,2025,ccaa,04,"Balears, Illes",Vivienda nueva,Variación anual,13.4
+79540,2007,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,79.755
+79540,2008,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,76.223
+79540,2009,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,67.486
+79540,2010,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,66.504
+79540,2011,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,61.787
+79540,2012,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,53.09
+79540,2013,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,49.074
+79540,2014,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,49.095
+79540,2015,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,52.199
+79540,2016,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,55.531
+79540,2017,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,60.01
+79540,2018,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,64.536
+79540,2019,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,68.328
+79540,2020,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,70.754
+79540,2021,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,74.857
+79540,2022,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,81.694
+79540,2023,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,84.452
+79540,2024,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,89.425
+79540,2025,ccaa,04,"Balears, Illes",Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,9.5
+79540,2008,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,-4.4
+79540,2009,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,-11.5
+79540,2010,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,-1.5
+79540,2011,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,-7.1
+79540,2012,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,-14.1
+79540,2013,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,-7.6
+79540,2014,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,0
+79540,2015,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,6.3
+79540,2016,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,6.4
+79540,2017,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,8.1
+79540,2018,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,7.5
+79540,2019,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,5.9
+79540,2020,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,3.5
+79540,2021,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,5.8
+79540,2022,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,9.1
+79540,2023,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,3.4
+79540,2024,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,5.9
+79540,2025,ccaa,04,"Balears, Illes",Vivienda segunda mano,Variación anual,11.8
+79540,2007,ccaa,05,Canarias,General,Media anual,78.67
+79540,2008,ccaa,05,Canarias,General,Media anual,80.095
+79540,2009,ccaa,05,Canarias,General,Media anual,77.035
+79540,2010,ccaa,05,Canarias,General,Media anual,75.125
+79540,2011,ccaa,05,Canarias,General,Media anual,70.829
+79540,2012,ccaa,05,Canarias,General,Media anual,61.41
+79540,2013,ccaa,05,Canarias,General,Media anual,56.127
+79540,2014,ccaa,05,Canarias,General,Media anual,55.415
+79540,2015,ccaa,05,Canarias,General,Media anual,57.3
+79540,2016,ccaa,05,Canarias,General,Media anual,59.216
+79540,2017,ccaa,05,Canarias,General,Media anual,61.82
+79540,2018,ccaa,05,Canarias,General,Media anual,64.907
+79540,2019,ccaa,05,Canarias,General,Media anual,67.377
+79540,2020,ccaa,05,Canarias,General,Media anual,68.164
+79540,2021,ccaa,05,Canarias,General,Media anual,72.079
+79540,2022,ccaa,05,Canarias,General,Media anual,78.639
+79540,2023,ccaa,05,Canarias,General,Media anual,82.804
+79540,2024,ccaa,05,Canarias,General,Media anual,89.442
+79540,2025,ccaa,05,Canarias,General,Media anual,100
+79540,2007,ccaa,05,Canarias,General,Variación anual,12.1
+79540,2008,ccaa,05,Canarias,General,Variación anual,1.8
+79540,2009,ccaa,05,Canarias,General,Variación anual,-3.8
+79540,2010,ccaa,05,Canarias,General,Variación anual,-2.5
+79540,2011,ccaa,05,Canarias,General,Variación anual,-5.7
+79540,2012,ccaa,05,Canarias,General,Variación anual,-13.3
+79540,2013,ccaa,05,Canarias,General,Variación anual,-8.6
+79540,2014,ccaa,05,Canarias,General,Variación anual,-1.3
+79540,2015,ccaa,05,Canarias,General,Variación anual,3.4
+79540,2016,ccaa,05,Canarias,General,Variación anual,3.3
+79540,2017,ccaa,05,Canarias,General,Variación anual,4.4
+79540,2018,ccaa,05,Canarias,General,Variación anual,5
+79540,2019,ccaa,05,Canarias,General,Variación anual,3.8
+79540,2020,ccaa,05,Canarias,General,Variación anual,1.2
+79540,2021,ccaa,05,Canarias,General,Variación anual,5.7
+79540,2022,ccaa,05,Canarias,General,Variación anual,9.1
+79540,2023,ccaa,05,Canarias,General,Variación anual,5.3
+79540,2024,ccaa,05,Canarias,General,Variación anual,8
+79540,2025,ccaa,05,Canarias,General,Variación anual,11.8
+79540,2007,ccaa,05,Canarias,Vivienda nueva,Media anual,61.369
+79540,2008,ccaa,05,Canarias,Vivienda nueva,Media anual,65.39
+79540,2009,ccaa,05,Canarias,Vivienda nueva,Media anual,64.814
+79540,2010,ccaa,05,Canarias,Vivienda nueva,Media anual,62.874
+79540,2011,ccaa,05,Canarias,Vivienda nueva,Media anual,59.964
+79540,2012,ccaa,05,Canarias,Vivienda nueva,Media anual,52.611
+79540,2013,ccaa,05,Canarias,Vivienda nueva,Media anual,47.167
+79540,2014,ccaa,05,Canarias,Vivienda nueva,Media anual,47.076
+79540,2015,ccaa,05,Canarias,Vivienda nueva,Media anual,49.59
+79540,2016,ccaa,05,Canarias,Vivienda nueva,Media anual,53.066
+79540,2017,ccaa,05,Canarias,Vivienda nueva,Media anual,55.279
+79540,2018,ccaa,05,Canarias,Vivienda nueva,Media anual,57.793
+79540,2019,ccaa,05,Canarias,Vivienda nueva,Media anual,60.842
+79540,2020,ccaa,05,Canarias,Vivienda nueva,Media anual,64.277
+79540,2021,ccaa,05,Canarias,Vivienda nueva,Media anual,67.345
+79540,2022,ccaa,05,Canarias,Vivienda nueva,Media anual,73.782
+79540,2023,ccaa,05,Canarias,Vivienda nueva,Media anual,81.374
+79540,2024,ccaa,05,Canarias,Vivienda nueva,Media anual,89.839
+79540,2025,ccaa,05,Canarias,Vivienda nueva,Media anual,100
+79540,2007,ccaa,05,Canarias,Vivienda nueva,Variación anual,13.8
+79540,2008,ccaa,05,Canarias,Vivienda nueva,Variación anual,6.6
+79540,2009,ccaa,05,Canarias,Vivienda nueva,Variación anual,-0.9
+79540,2010,ccaa,05,Canarias,Vivienda nueva,Variación anual,-3
+79540,2011,ccaa,05,Canarias,Vivienda nueva,Variación anual,-4.6
+79540,2012,ccaa,05,Canarias,Vivienda nueva,Variación anual,-12.3
+79540,2013,ccaa,05,Canarias,Vivienda nueva,Variación anual,-10.3
+79540,2014,ccaa,05,Canarias,Vivienda nueva,Variación anual,-0.2
+79540,2015,ccaa,05,Canarias,Vivienda nueva,Variación anual,5.3
+79540,2016,ccaa,05,Canarias,Vivienda nueva,Variación anual,7
+79540,2017,ccaa,05,Canarias,Vivienda nueva,Variación anual,4.2
+79540,2018,ccaa,05,Canarias,Vivienda nueva,Variación anual,4.5
+79540,2019,ccaa,05,Canarias,Vivienda nueva,Variación anual,5.3
+79540,2020,ccaa,05,Canarias,Vivienda nueva,Variación anual,5.6
+79540,2021,ccaa,05,Canarias,Vivienda nueva,Variación anual,4.8
+79540,2022,ccaa,05,Canarias,Vivienda nueva,Variación anual,9.6
+79540,2023,ccaa,05,Canarias,Vivienda nueva,Variación anual,10.3
+79540,2024,ccaa,05,Canarias,Vivienda nueva,Variación anual,10.4
+79540,2025,ccaa,05,Canarias,Vivienda nueva,Variación anual,11.3
+79540,2007,ccaa,05,Canarias,Vivienda segunda mano,Media anual,86.992
+79540,2008,ccaa,05,Canarias,Vivienda segunda mano,Media anual,84.656
+79540,2009,ccaa,05,Canarias,Vivienda segunda mano,Media anual,78.842
+79540,2010,ccaa,05,Canarias,Vivienda segunda mano,Media anual,77.317
+79540,2011,ccaa,05,Canarias,Vivienda segunda mano,Media anual,72.225
+79540,2012,ccaa,05,Canarias,Vivienda segunda mano,Media anual,62.265
+79540,2013,ccaa,05,Canarias,Vivienda segunda mano,Media anual,57.138
+79540,2014,ccaa,05,Canarias,Vivienda segunda mano,Media anual,56.287
+79540,2015,ccaa,05,Canarias,Vivienda segunda mano,Media anual,58.056
+79540,2016,ccaa,05,Canarias,Vivienda segunda mano,Media anual,59.734
+79540,2017,ccaa,05,Canarias,Vivienda segunda mano,Media anual,62.393
+79540,2018,ccaa,05,Canarias,Vivienda segunda mano,Media anual,65.533
+79540,2019,ccaa,05,Canarias,Vivienda segunda mano,Media anual,67.948
+79540,2020,ccaa,05,Canarias,Vivienda segunda mano,Media anual,68.507
+79540,2021,ccaa,05,Canarias,Vivienda segunda mano,Media anual,72.499
+79540,2022,ccaa,05,Canarias,Vivienda segunda mano,Media anual,79.068
+79540,2023,ccaa,05,Canarias,Vivienda segunda mano,Media anual,82.913
+79540,2024,ccaa,05,Canarias,Vivienda segunda mano,Media anual,89.385
+79540,2025,ccaa,05,Canarias,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,10.5
+79540,2008,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,-2.7
+79540,2009,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,-6.9
+79540,2010,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,-1.9
+79540,2011,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,-6.6
+79540,2012,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,-13.8
+79540,2013,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,-8.2
+79540,2014,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,-1.5
+79540,2015,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,3.1
+79540,2016,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,2.9
+79540,2017,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,4.5
+79540,2018,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,5
+79540,2019,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,3.7
+79540,2020,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,0.8
+79540,2021,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,5.8
+79540,2022,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,9.1
+79540,2023,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,4.9
+79540,2024,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,7.8
+79540,2025,ccaa,05,Canarias,Vivienda segunda mano,Variación anual,11.9
+79540,2007,ccaa,06,Cantabria,General,Media anual,87.022
+79540,2008,ccaa,06,Cantabria,General,Media anual,88.078
+79540,2009,ccaa,06,Cantabria,General,Media anual,82.087
+79540,2010,ccaa,06,Cantabria,General,Media anual,77.155
+79540,2011,ccaa,06,Cantabria,General,Media anual,70.012
+79540,2012,ccaa,06,Cantabria,General,Media anual,60.122
+79540,2013,ccaa,06,Cantabria,General,Media anual,54.661
+79540,2014,ccaa,06,Cantabria,General,Media anual,55.605
+79540,2015,ccaa,06,Cantabria,General,Media anual,57.201
+79540,2016,ccaa,06,Cantabria,General,Media anual,58.658
+79540,2017,ccaa,06,Cantabria,General,Media anual,61.023
+79540,2018,ccaa,06,Cantabria,General,Media anual,64.601
+79540,2019,ccaa,06,Cantabria,General,Media anual,66.595
+79540,2020,ccaa,06,Cantabria,General,Media anual,67.399
+79540,2021,ccaa,06,Cantabria,General,Media anual,71.102
+79540,2022,ccaa,06,Cantabria,General,Media anual,77.989
+79540,2023,ccaa,06,Cantabria,General,Media anual,82.002
+79540,2024,ccaa,06,Cantabria,General,Media anual,89.412
+79540,2025,ccaa,06,Cantabria,General,Media anual,100
+79540,2007,ccaa,06,Cantabria,General,Variación anual,9.9
+79540,2008,ccaa,06,Cantabria,General,Variación anual,1.2
+79540,2009,ccaa,06,Cantabria,General,Variación anual,-6.8
+79540,2010,ccaa,06,Cantabria,General,Variación anual,-6
+79540,2011,ccaa,06,Cantabria,General,Variación anual,-9.3
+79540,2012,ccaa,06,Cantabria,General,Variación anual,-14.1
+79540,2013,ccaa,06,Cantabria,General,Variación anual,-9.1
+79540,2014,ccaa,06,Cantabria,General,Variación anual,1.7
+79540,2015,ccaa,06,Cantabria,General,Variación anual,2.9
+79540,2016,ccaa,06,Cantabria,General,Variación anual,2.5
+79540,2017,ccaa,06,Cantabria,General,Variación anual,4
+79540,2018,ccaa,06,Cantabria,General,Variación anual,5.9
+79540,2019,ccaa,06,Cantabria,General,Variación anual,3.1
+79540,2020,ccaa,06,Cantabria,General,Variación anual,1.2
+79540,2021,ccaa,06,Cantabria,General,Variación anual,5.5
+79540,2022,ccaa,06,Cantabria,General,Variación anual,9.7
+79540,2023,ccaa,06,Cantabria,General,Variación anual,5.1
+79540,2024,ccaa,06,Cantabria,General,Variación anual,9
+79540,2025,ccaa,06,Cantabria,General,Variación anual,11.8
+79540,2007,ccaa,06,Cantabria,Vivienda nueva,Media anual,70.869
+79540,2008,ccaa,06,Cantabria,Vivienda nueva,Media anual,75.021
+79540,2009,ccaa,06,Cantabria,Vivienda nueva,Media anual,71.136
+79540,2010,ccaa,06,Cantabria,Vivienda nueva,Media anual,65.594
+79540,2011,ccaa,06,Cantabria,Vivienda nueva,Media anual,60.038
+79540,2012,ccaa,06,Cantabria,Vivienda nueva,Media anual,51.976
+79540,2013,ccaa,06,Cantabria,Vivienda nueva,Media anual,48.192
+79540,2014,ccaa,06,Cantabria,Vivienda nueva,Media anual,50.545
+79540,2015,ccaa,06,Cantabria,Vivienda nueva,Media anual,52.799
+79540,2016,ccaa,06,Cantabria,Vivienda nueva,Media anual,54.901
+79540,2017,ccaa,06,Cantabria,Vivienda nueva,Media anual,56.331
+79540,2018,ccaa,06,Cantabria,Vivienda nueva,Media anual,58.424
+79540,2019,ccaa,06,Cantabria,Vivienda nueva,Media anual,61.311
+79540,2020,ccaa,06,Cantabria,Vivienda nueva,Media anual,64.754
+79540,2021,ccaa,06,Cantabria,Vivienda nueva,Media anual,67.64
+79540,2022,ccaa,06,Cantabria,Vivienda nueva,Media anual,73.9
+79540,2023,ccaa,06,Cantabria,Vivienda nueva,Media anual,82.437
+79540,2024,ccaa,06,Cantabria,Vivienda nueva,Media anual,93.158
+79540,2025,ccaa,06,Cantabria,Vivienda nueva,Media anual,100
+79540,2007,ccaa,06,Cantabria,Vivienda nueva,Variación anual,11.4
+79540,2008,ccaa,06,Cantabria,Vivienda nueva,Variación anual,5.9
+79540,2009,ccaa,06,Cantabria,Vivienda nueva,Variación anual,-5.2
+79540,2010,ccaa,06,Cantabria,Vivienda nueva,Variación anual,-7.8
+79540,2011,ccaa,06,Cantabria,Vivienda nueva,Variación anual,-8.5
+79540,2012,ccaa,06,Cantabria,Vivienda nueva,Variación anual,-13.4
+79540,2013,ccaa,06,Cantabria,Vivienda nueva,Variación anual,-7.3
+79540,2014,ccaa,06,Cantabria,Vivienda nueva,Variación anual,4.9
+79540,2015,ccaa,06,Cantabria,Vivienda nueva,Variación anual,4.5
+79540,2016,ccaa,06,Cantabria,Vivienda nueva,Variación anual,4
+79540,2017,ccaa,06,Cantabria,Vivienda nueva,Variación anual,2.6
+79540,2018,ccaa,06,Cantabria,Vivienda nueva,Variación anual,3.7
+79540,2019,ccaa,06,Cantabria,Vivienda nueva,Variación anual,4.9
+79540,2020,ccaa,06,Cantabria,Vivienda nueva,Variación anual,5.6
+79540,2021,ccaa,06,Cantabria,Vivienda nueva,Variación anual,4.5
+79540,2022,ccaa,06,Cantabria,Vivienda nueva,Variación anual,9.3
+79540,2023,ccaa,06,Cantabria,Vivienda nueva,Variación anual,11.6
+79540,2024,ccaa,06,Cantabria,Vivienda nueva,Variación anual,13
+79540,2025,ccaa,06,Cantabria,Vivienda nueva,Variación anual,7.3
+79540,2007,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,96.945
+79540,2008,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,92.838
+79540,2009,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,84.764
+79540,2010,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,83.135
+79540,2011,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,74.23
+79540,2012,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,63.11
+79540,2013,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,56.307
+79540,2014,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,56.466
+79540,2015,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,57.886
+79540,2016,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,59.157
+79540,2017,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,61.766
+79540,2018,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,65.624
+79540,2019,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,67.462
+79540,2020,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,67.835
+79540,2021,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,71.685
+79540,2022,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,78.675
+79540,2023,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,81.975
+79540,2024,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,88.868
+79540,2025,ccaa,06,Cantabria,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,8.2
+79540,2008,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,-4.2
+79540,2009,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,-8.7
+79540,2010,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,-1.9
+79540,2011,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,-10.7
+79540,2012,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,-15
+79540,2013,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,-10.8
+79540,2014,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,0.3
+79540,2015,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,2.5
+79540,2016,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,2.2
+79540,2017,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,4.4
+79540,2018,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,6.2
+79540,2019,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,2.8
+79540,2020,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,0.6
+79540,2021,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,5.7
+79540,2022,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,9.8
+79540,2023,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,4.2
+79540,2024,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,8.4
+79540,2025,ccaa,06,Cantabria,Vivienda segunda mano,Variación anual,12.5
+79540,2007,ccaa,07,Castilla y León,General,Media anual,94.095
+79540,2008,ccaa,07,Castilla y León,General,Media anual,96.096
+79540,2009,ccaa,07,Castilla y León,General,Media anual,93.519
+79540,2010,ccaa,07,Castilla y León,General,Media anual,90.94
+79540,2011,ccaa,07,Castilla y León,General,Media anual,85.294
+79540,2012,ccaa,07,Castilla y León,General,Media anual,74.022
+79540,2013,ccaa,07,Castilla y León,General,Media anual,63.571
+79540,2014,ccaa,07,Castilla y León,General,Media anual,62.038
+79540,2015,ccaa,07,Castilla y León,General,Media anual,62.808
+79540,2016,ccaa,07,Castilla y León,General,Media anual,63.472
+79540,2017,ccaa,07,Castilla y León,General,Media anual,64.51
+79540,2018,ccaa,07,Castilla y León,General,Media anual,67.155
+79540,2019,ccaa,07,Castilla y León,General,Media anual,70.397
+79540,2020,ccaa,07,Castilla y León,General,Media anual,72.053
+79540,2021,ccaa,07,Castilla y León,General,Media anual,74.616
+79540,2022,ccaa,07,Castilla y León,General,Media anual,79.13
+79540,2023,ccaa,07,Castilla y León,General,Media anual,81.36
+79540,2024,ccaa,07,Castilla y León,General,Media anual,87.747
+79540,2025,ccaa,07,Castilla y León,General,Media anual,100
+79540,2007,ccaa,07,Castilla y León,General,Variación anual,11.2
+79540,2008,ccaa,07,Castilla y León,General,Variación anual,2.1
+79540,2009,ccaa,07,Castilla y León,General,Variación anual,-2.7
+79540,2010,ccaa,07,Castilla y León,General,Variación anual,-2.8
+79540,2011,ccaa,07,Castilla y León,General,Variación anual,-6.2
+79540,2012,ccaa,07,Castilla y León,General,Variación anual,-13.2
+79540,2013,ccaa,07,Castilla y León,General,Variación anual,-14.1
+79540,2014,ccaa,07,Castilla y León,General,Variación anual,-2.4
+79540,2015,ccaa,07,Castilla y León,General,Variación anual,1.2
+79540,2016,ccaa,07,Castilla y León,General,Variación anual,1.1
+79540,2017,ccaa,07,Castilla y León,General,Variación anual,1.6
+79540,2018,ccaa,07,Castilla y León,General,Variación anual,4.1
+79540,2019,ccaa,07,Castilla y León,General,Variación anual,4.8
+79540,2020,ccaa,07,Castilla y León,General,Variación anual,2.4
+79540,2021,ccaa,07,Castilla y León,General,Variación anual,3.6
+79540,2022,ccaa,07,Castilla y León,General,Variación anual,6.1
+79540,2023,ccaa,07,Castilla y León,General,Variación anual,2.8
+79540,2024,ccaa,07,Castilla y León,General,Variación anual,7.8
+79540,2025,ccaa,07,Castilla y León,General,Variación anual,14
+79540,2007,ccaa,07,Castilla y León,Vivienda nueva,Media anual,73.477
+79540,2008,ccaa,07,Castilla y León,Vivienda nueva,Media anual,77.762
+79540,2009,ccaa,07,Castilla y León,Vivienda nueva,Media anual,77.325
+79540,2010,ccaa,07,Castilla y León,Vivienda nueva,Media anual,74.849
+79540,2011,ccaa,07,Castilla y León,Vivienda nueva,Media anual,71.643
+79540,2012,ccaa,07,Castilla y León,Vivienda nueva,Media anual,63.343
+79540,2013,ccaa,07,Castilla y León,Vivienda nueva,Media anual,54.285
+79540,2014,ccaa,07,Castilla y León,Vivienda nueva,Media anual,52.393
+79540,2015,ccaa,07,Castilla y León,Vivienda nueva,Media anual,53.81
+79540,2016,ccaa,07,Castilla y León,Vivienda nueva,Media anual,55.379
+79540,2017,ccaa,07,Castilla y León,Vivienda nueva,Media anual,56.395
+79540,2018,ccaa,07,Castilla y León,Vivienda nueva,Media anual,60.493
+79540,2019,ccaa,07,Castilla y León,Vivienda nueva,Media anual,65.59
+79540,2020,ccaa,07,Castilla y León,Vivienda nueva,Media anual,69.239
+79540,2021,ccaa,07,Castilla y León,Vivienda nueva,Media anual,71.96
+79540,2022,ccaa,07,Castilla y León,Vivienda nueva,Media anual,76.711
+79540,2023,ccaa,07,Castilla y León,Vivienda nueva,Media anual,82.35
+79540,2024,ccaa,07,Castilla y León,Vivienda nueva,Media anual,88.259
+79540,2025,ccaa,07,Castilla y León,Vivienda nueva,Media anual,100
+79540,2007,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,12.9
+79540,2008,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,5.8
+79540,2009,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,-0.6
+79540,2010,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,-3.2
+79540,2011,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,-4.3
+79540,2012,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,-11.6
+79540,2013,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,-14.3
+79540,2014,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,-3.5
+79540,2015,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,2.7
+79540,2016,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,2.9
+79540,2017,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,1.8
+79540,2018,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,7.3
+79540,2019,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,8.4
+79540,2020,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,5.6
+79540,2021,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,3.9
+79540,2022,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,6.6
+79540,2023,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,7.4
+79540,2024,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,7.2
+79540,2025,ccaa,07,Castilla y León,Vivienda nueva,Variación anual,13.3
+79540,2007,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,109.853
+79540,2008,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,106.224
+79540,2009,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,99.509
+79540,2010,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,97.73
+79540,2011,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,88.796
+79540,2012,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,75.325
+79540,2013,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,64.674
+79540,2014,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,63.695
+79540,2015,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,64.281
+79540,2016,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,64.726
+79540,2017,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,65.794
+79540,2018,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,68.231
+79540,2019,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,71.212
+79540,2020,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,72.576
+79540,2021,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,75.128
+79540,2022,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,79.606
+79540,2023,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,81.157
+79540,2024,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,87.639
+79540,2025,ccaa,07,Castilla y León,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,8.7
+79540,2008,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,-3.3
+79540,2009,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,-6.3
+79540,2010,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,-1.8
+79540,2011,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,-9.1
+79540,2012,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,-15.2
+79540,2013,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,-14.1
+79540,2014,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,-1.5
+79540,2015,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,0.9
+79540,2016,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,0.7
+79540,2017,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,1.6
+79540,2018,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,3.7
+79540,2019,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,4.4
+79540,2020,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,1.9
+79540,2021,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,3.5
+79540,2022,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,6
+79540,2023,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,1.9
+79540,2024,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,8
+79540,2025,ccaa,07,Castilla y León,Vivienda segunda mano,Variación anual,14.1
+79540,2007,ccaa,08,Castilla - La Mancha,General,Media anual,102.408
+79540,2008,ccaa,08,Castilla - La Mancha,General,Media anual,104.496
+79540,2009,ccaa,08,Castilla - La Mancha,General,Media anual,101.378
+79540,2010,ccaa,08,Castilla - La Mancha,General,Media anual,100.235
+79540,2011,ccaa,08,Castilla - La Mancha,General,Media anual,93.798
+79540,2012,ccaa,08,Castilla - La Mancha,General,Media anual,82.943
+79540,2013,ccaa,08,Castilla - La Mancha,General,Media anual,70.392
+79540,2014,ccaa,08,Castilla - La Mancha,General,Media anual,68.518
+79540,2015,ccaa,08,Castilla - La Mancha,General,Media anual,70.027
+79540,2016,ccaa,08,Castilla - La Mancha,General,Media anual,70.614
+79540,2017,ccaa,08,Castilla - La Mancha,General,Media anual,71.135
+79540,2018,ccaa,08,Castilla - La Mancha,General,Media anual,72.811
+79540,2019,ccaa,08,Castilla - La Mancha,General,Media anual,75.379
+79540,2020,ccaa,08,Castilla - La Mancha,General,Media anual,76.35
+79540,2021,ccaa,08,Castilla - La Mancha,General,Media anual,78.199
+79540,2022,ccaa,08,Castilla - La Mancha,General,Media anual,82.831
+79540,2023,ccaa,08,Castilla - La Mancha,General,Media anual,84.221
+79540,2024,ccaa,08,Castilla - La Mancha,General,Media anual,89.657
+79540,2025,ccaa,08,Castilla - La Mancha,General,Media anual,100
+79540,2007,ccaa,08,Castilla - La Mancha,General,Variación anual,13.4
+79540,2008,ccaa,08,Castilla - La Mancha,General,Variación anual,2
+79540,2009,ccaa,08,Castilla - La Mancha,General,Variación anual,-3
+79540,2010,ccaa,08,Castilla - La Mancha,General,Variación anual,-1.1
+79540,2011,ccaa,08,Castilla - La Mancha,General,Variación anual,-6.4
+79540,2012,ccaa,08,Castilla - La Mancha,General,Variación anual,-11.6
+79540,2013,ccaa,08,Castilla - La Mancha,General,Variación anual,-15.1
+79540,2014,ccaa,08,Castilla - La Mancha,General,Variación anual,-2.7
+79540,2015,ccaa,08,Castilla - La Mancha,General,Variación anual,2.2
+79540,2016,ccaa,08,Castilla - La Mancha,General,Variación anual,0.8
+79540,2017,ccaa,08,Castilla - La Mancha,General,Variación anual,0.7
+79540,2018,ccaa,08,Castilla - La Mancha,General,Variación anual,2.4
+79540,2019,ccaa,08,Castilla - La Mancha,General,Variación anual,3.5
+79540,2020,ccaa,08,Castilla - La Mancha,General,Variación anual,1.3
+79540,2021,ccaa,08,Castilla - La Mancha,General,Variación anual,2.4
+79540,2022,ccaa,08,Castilla - La Mancha,General,Variación anual,5.9
+79540,2023,ccaa,08,Castilla - La Mancha,General,Variación anual,1.7
+79540,2024,ccaa,08,Castilla - La Mancha,General,Variación anual,6.5
+79540,2025,ccaa,08,Castilla - La Mancha,General,Variación anual,11.5
+79540,2007,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,80.638
+79540,2008,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,84.558
+79540,2009,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,83.345
+79540,2010,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,81.941
+79540,2011,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,77.626
+79540,2012,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,69.206
+79540,2013,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,57.706
+79540,2014,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,54.909
+79540,2015,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,57.418
+79540,2016,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,60.363
+79540,2017,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,61.315
+79540,2018,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,65.507
+79540,2019,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,72.271
+79540,2020,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,73.729
+79540,2021,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,74.65
+79540,2022,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,79.351
+79540,2023,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,83.038
+79540,2024,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,88.64
+79540,2025,ccaa,08,Castilla - La Mancha,Vivienda nueva,Media anual,100
+79540,2007,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,14.7
+79540,2008,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,4.9
+79540,2009,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,-1.4
+79540,2010,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,-1.7
+79540,2011,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,-5.3
+79540,2012,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,-10.8
+79540,2013,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,-16.6
+79540,2014,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,-4.8
+79540,2015,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,4.6
+79540,2016,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,5.1
+79540,2017,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,1.6
+79540,2018,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,6.8
+79540,2019,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,10.3
+79540,2020,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,2
+79540,2021,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,1.2
+79540,2022,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,6.3
+79540,2023,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,4.6
+79540,2024,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,6.7
+79540,2025,ccaa,08,Castilla - La Mancha,Vivienda nueva,Variación anual,12.8
+79540,2007,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,117.433
+79540,2008,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,113.627
+79540,2009,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,106.514
+79540,2010,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,107.039
+79540,2011,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,97.099
+79540,2012,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,84.173
+79540,2013,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,72.754
+79540,2014,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,71.735
+79540,2015,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,72.861
+79540,2016,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,72.676
+79540,2017,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,73.125
+79540,2018,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,74.28
+79540,2019,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,75.988
+79540,2020,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,76.857
+79540,2021,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,78.881
+79540,2022,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,83.498
+79540,2023,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,84.423
+79540,2024,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,89.844
+79540,2025,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,11.1
+79540,2008,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,-3.2
+79540,2009,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,-6.3
+79540,2010,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,0.5
+79540,2011,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,-9.3
+79540,2012,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,-13.3
+79540,2013,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,-13.6
+79540,2014,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,-1.4
+79540,2015,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,1.6
+79540,2016,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,-0.3
+79540,2017,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,0.6
+79540,2018,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,1.6
+79540,2019,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,2.3
+79540,2020,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,1.1
+79540,2021,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,2.6
+79540,2022,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,5.9
+79540,2023,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,1.1
+79540,2024,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,6.4
+79540,2025,ccaa,08,Castilla - La Mancha,Vivienda segunda mano,Variación anual,11.3
+79540,2007,ccaa,09,Cataluña,General,Media anual,92.164
+79540,2008,ccaa,09,Cataluña,General,Media anual,86.41
+79540,2009,ccaa,09,Cataluña,General,Media anual,76.564
+79540,2010,ccaa,09,Cataluña,General,Media anual,74.527
+79540,2011,ccaa,09,Cataluña,General,Media anual,67.404
+79540,2012,ccaa,09,Cataluña,General,Media anual,56.745
+79540,2013,ccaa,09,Cataluña,General,Media anual,50.258
+79540,2014,ccaa,09,Cataluña,General,Media anual,50.822
+79540,2015,ccaa,09,Cataluña,General,Media anual,53.274
+79540,2016,ccaa,09,Cataluña,General,Media anual,57.014
+79540,2017,ccaa,09,Cataluña,General,Media anual,62.469
+79540,2018,ccaa,09,Cataluña,General,Media anual,67.951
+79540,2019,ccaa,09,Cataluña,General,Media anual,71.465
+79540,2020,ccaa,09,Cataluña,General,Media anual,72.929
+79540,2021,ccaa,09,Cataluña,General,Media anual,75.449
+79540,2022,ccaa,09,Cataluña,General,Media anual,80.818
+79540,2023,ccaa,09,Cataluña,General,Media anual,83.646
+79540,2024,ccaa,09,Cataluña,General,Media anual,89.817
+79540,2025,ccaa,09,Cataluña,General,Media anual,100
+79540,2007,ccaa,09,Cataluña,General,Variación anual,7.3
+79540,2008,ccaa,09,Cataluña,General,Variación anual,-6.2
+79540,2009,ccaa,09,Cataluña,General,Variación anual,-11.4
+79540,2010,ccaa,09,Cataluña,General,Variación anual,-2.7
+79540,2011,ccaa,09,Cataluña,General,Variación anual,-9.6
+79540,2012,ccaa,09,Cataluña,General,Variación anual,-15.8
+79540,2013,ccaa,09,Cataluña,General,Variación anual,-11.4
+79540,2014,ccaa,09,Cataluña,General,Variación anual,1.1
+79540,2015,ccaa,09,Cataluña,General,Variación anual,4.8
+79540,2016,ccaa,09,Cataluña,General,Variación anual,7
+79540,2017,ccaa,09,Cataluña,General,Variación anual,9.6
+79540,2018,ccaa,09,Cataluña,General,Variación anual,8.8
+79540,2019,ccaa,09,Cataluña,General,Variación anual,5.2
+79540,2020,ccaa,09,Cataluña,General,Variación anual,2
+79540,2021,ccaa,09,Cataluña,General,Variación anual,3.5
+79540,2022,ccaa,09,Cataluña,General,Variación anual,7.1
+79540,2023,ccaa,09,Cataluña,General,Variación anual,3.5
+79540,2024,ccaa,09,Cataluña,General,Variación anual,7.4
+79540,2025,ccaa,09,Cataluña,General,Variación anual,11.3
+79540,2007,ccaa,09,Cataluña,Vivienda nueva,Media anual,67.798
+79540,2008,ccaa,09,Cataluña,Vivienda nueva,Media anual,68.407
+79540,2009,ccaa,09,Cataluña,Vivienda nueva,Media anual,61.572
+79540,2010,ccaa,09,Cataluña,Vivienda nueva,Media anual,59.289
+79540,2011,ccaa,09,Cataluña,Vivienda nueva,Media anual,55.034
+79540,2012,ccaa,09,Cataluña,Vivienda nueva,Media anual,46.321
+79540,2013,ccaa,09,Cataluña,Vivienda nueva,Media anual,41.616
+79540,2014,ccaa,09,Cataluña,Vivienda nueva,Media anual,43.556
+79540,2015,ccaa,09,Cataluña,Vivienda nueva,Media anual,46.306
+79540,2016,ccaa,09,Cataluña,Vivienda nueva,Media anual,49.972
+79540,2017,ccaa,09,Cataluña,Vivienda nueva,Media anual,54.228
+79540,2018,ccaa,09,Cataluña,Vivienda nueva,Media anual,58.886
+79540,2019,ccaa,09,Cataluña,Vivienda nueva,Media anual,62.998
+79540,2020,ccaa,09,Cataluña,Vivienda nueva,Media anual,68.399
+79540,2021,ccaa,09,Cataluña,Vivienda nueva,Media anual,71.054
+79540,2022,ccaa,09,Cataluña,Vivienda nueva,Media anual,76.448
+79540,2023,ccaa,09,Cataluña,Vivienda nueva,Media anual,82.749
+79540,2024,ccaa,09,Cataluña,Vivienda nueva,Media anual,90.699
+79540,2025,ccaa,09,Cataluña,Vivienda nueva,Media anual,100
+79540,2007,ccaa,09,Cataluña,Vivienda nueva,Variación anual,9.8
+79540,2008,ccaa,09,Cataluña,Vivienda nueva,Variación anual,0.9
+79540,2009,ccaa,09,Cataluña,Vivienda nueva,Variación anual,-10
+79540,2010,ccaa,09,Cataluña,Vivienda nueva,Variación anual,-3.7
+79540,2011,ccaa,09,Cataluña,Vivienda nueva,Variación anual,-7.2
+79540,2012,ccaa,09,Cataluña,Vivienda nueva,Variación anual,-15.8
+79540,2013,ccaa,09,Cataluña,Vivienda nueva,Variación anual,-10.2
+79540,2014,ccaa,09,Cataluña,Vivienda nueva,Variación anual,4.7
+79540,2015,ccaa,09,Cataluña,Vivienda nueva,Variación anual,6.3
+79540,2016,ccaa,09,Cataluña,Vivienda nueva,Variación anual,7.9
+79540,2017,ccaa,09,Cataluña,Vivienda nueva,Variación anual,8.5
+79540,2018,ccaa,09,Cataluña,Vivienda nueva,Variación anual,8.6
+79540,2019,ccaa,09,Cataluña,Vivienda nueva,Variación anual,7
+79540,2020,ccaa,09,Cataluña,Vivienda nueva,Variación anual,8.6
+79540,2021,ccaa,09,Cataluña,Vivienda nueva,Variación anual,3.9
+79540,2022,ccaa,09,Cataluña,Vivienda nueva,Variación anual,7.6
+79540,2023,ccaa,09,Cataluña,Vivienda nueva,Variación anual,8.2
+79540,2024,ccaa,09,Cataluña,Vivienda nueva,Variación anual,9.6
+79540,2025,ccaa,09,Cataluña,Vivienda nueva,Variación anual,10.3
+79540,2007,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,99.816
+79540,2008,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,90.156
+79540,2009,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,79.323
+79540,2010,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,77.718
+79540,2011,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,69.397
+79540,2012,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,58.496
+79540,2013,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,51.476
+79540,2014,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,51.68
+79540,2015,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,54.096
+79540,2016,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,57.842
+79540,2017,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,63.445
+79540,2018,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,69.025
+79540,2019,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,72.481
+79540,2020,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,73.458
+79540,2021,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,76
+79540,2022,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,81.358
+79540,2023,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,83.754
+79540,2024,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,89.721
+79540,2025,ccaa,09,Cataluña,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,6.1
+79540,2008,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,-9.7
+79540,2009,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,-12
+79540,2010,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,-2
+79540,2011,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,-10.7
+79540,2012,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,-15.7
+79540,2013,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,-12
+79540,2014,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,0.4
+79540,2015,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,4.7
+79540,2016,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,6.9
+79540,2017,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,9.7
+79540,2018,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,8.8
+79540,2019,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,5
+79540,2020,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,1.3
+79540,2021,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,3.5
+79540,2022,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,7
+79540,2023,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,2.9
+79540,2024,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,7.1
+79540,2025,ccaa,09,Cataluña,Vivienda segunda mano,Variación anual,11.5
+79540,2007,ccaa,10,Comunitat Valenciana,General,Media anual,84.989
+79540,2008,ccaa,10,Comunitat Valenciana,General,Media anual,86.747
+79540,2009,ccaa,10,Comunitat Valenciana,General,Media anual,82.023
+79540,2010,ccaa,10,Comunitat Valenciana,General,Media anual,79.467
+79540,2011,ccaa,10,Comunitat Valenciana,General,Media anual,73.573
+79540,2012,ccaa,10,Comunitat Valenciana,General,Media anual,63.59
+79540,2013,ccaa,10,Comunitat Valenciana,General,Media anual,57.853
+79540,2014,ccaa,10,Comunitat Valenciana,General,Media anual,58.342
+79540,2015,ccaa,10,Comunitat Valenciana,General,Media anual,59.741
+79540,2016,ccaa,10,Comunitat Valenciana,General,Media anual,61.301
+79540,2017,ccaa,10,Comunitat Valenciana,General,Media anual,62.957
+79540,2018,ccaa,10,Comunitat Valenciana,General,Media anual,65.521
+79540,2019,ccaa,10,Comunitat Valenciana,General,Media anual,68.287
+79540,2020,ccaa,10,Comunitat Valenciana,General,Media anual,69.785
+79540,2021,ccaa,10,Comunitat Valenciana,General,Media anual,72.803
+79540,2022,ccaa,10,Comunitat Valenciana,General,Media anual,78.042
+79540,2023,ccaa,10,Comunitat Valenciana,General,Media anual,81.2
+79540,2024,ccaa,10,Comunitat Valenciana,General,Media anual,88.555
+79540,2025,ccaa,10,Comunitat Valenciana,General,Media anual,100
+79540,2007,ccaa,10,Comunitat Valenciana,General,Variación anual,12.1
+79540,2008,ccaa,10,Comunitat Valenciana,General,Variación anual,2.1
+79540,2009,ccaa,10,Comunitat Valenciana,General,Variación anual,-5.4
+79540,2010,ccaa,10,Comunitat Valenciana,General,Variación anual,-3.1
+79540,2011,ccaa,10,Comunitat Valenciana,General,Variación anual,-7.4
+79540,2012,ccaa,10,Comunitat Valenciana,General,Variación anual,-13.6
+79540,2013,ccaa,10,Comunitat Valenciana,General,Variación anual,-9
+79540,2014,ccaa,10,Comunitat Valenciana,General,Variación anual,0.8
+79540,2015,ccaa,10,Comunitat Valenciana,General,Variación anual,2.4
+79540,2016,ccaa,10,Comunitat Valenciana,General,Variación anual,2.6
+79540,2017,ccaa,10,Comunitat Valenciana,General,Variación anual,2.7
+79540,2018,ccaa,10,Comunitat Valenciana,General,Variación anual,4.1
+79540,2019,ccaa,10,Comunitat Valenciana,General,Variación anual,4.2
+79540,2020,ccaa,10,Comunitat Valenciana,General,Variación anual,2.2
+79540,2021,ccaa,10,Comunitat Valenciana,General,Variación anual,4.3
+79540,2022,ccaa,10,Comunitat Valenciana,General,Variación anual,7.2
+79540,2023,ccaa,10,Comunitat Valenciana,General,Variación anual,4
+79540,2024,ccaa,10,Comunitat Valenciana,General,Variación anual,9.1
+79540,2025,ccaa,10,Comunitat Valenciana,General,Variación anual,12.9
+79540,2007,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,66.129
+79540,2008,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,70.511
+79540,2009,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,68.271
+79540,2010,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,65.459
+79540,2011,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,61.6
+79540,2012,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,54.261
+79540,2013,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,49.666
+79540,2014,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,49.676
+79540,2015,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,51.843
+79540,2016,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,55.023
+79540,2017,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,56.791
+79540,2018,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,60.087
+79540,2019,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,64.251
+79540,2020,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,67.693
+79540,2021,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,70.386
+79540,2022,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,76.084
+79540,2023,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,82.896
+79540,2024,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,91.522
+79540,2025,ccaa,10,Comunitat Valenciana,Vivienda nueva,Media anual,100
+79540,2007,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,13
+79540,2008,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,6.6
+79540,2009,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,-3.2
+79540,2010,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,-4.1
+79540,2011,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,-5.9
+79540,2012,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,-11.9
+79540,2013,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,-8.5
+79540,2014,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,0
+79540,2015,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,4.4
+79540,2016,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,6.1
+79540,2017,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,3.2
+79540,2018,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,5.8
+79540,2019,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,6.9
+79540,2020,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,5.4
+79540,2021,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,4
+79540,2022,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,8.1
+79540,2023,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,9
+79540,2024,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,10.4
+79540,2025,ccaa,10,Comunitat Valenciana,Vivienda nueva,Variación anual,9.3
+79540,2007,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,95.237
+79540,2008,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,92.748
+79540,2009,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,85.323
+79540,2010,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,83.916
+79540,2011,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,76.41
+79540,2012,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,65.108
+79540,2013,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,59.142
+79540,2014,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,59.947
+79540,2015,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,61.207
+79540,2016,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,62.491
+79540,2017,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,64.14
+79540,2018,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,66.58
+79540,2019,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,69.1
+79540,2020,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,70.242
+79540,2021,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,73.335
+79540,2022,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,78.474
+79540,2023,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,80.904
+79540,2024,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,88.045
+79540,2025,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,11.2
+79540,2008,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,-2.6
+79540,2009,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,-8
+79540,2010,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,-1.6
+79540,2011,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,-8.9
+79540,2012,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,-14.8
+79540,2013,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,-9.2
+79540,2014,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,1.4
+79540,2015,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,2.1
+79540,2016,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,2.1
+79540,2017,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,2.6
+79540,2018,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,3.8
+79540,2019,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,3.8
+79540,2020,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,1.7
+79540,2021,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,4.4
+79540,2022,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,7
+79540,2023,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,3.1
+79540,2024,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,8.8
+79540,2025,ccaa,10,Comunitat Valenciana,Vivienda segunda mano,Variación anual,13.6
+79540,2007,ccaa,11,Extremadura,General,Media anual,95.258
+79540,2008,ccaa,11,Extremadura,General,Media anual,98.262
+79540,2009,ccaa,11,Extremadura,General,Media anual,97.887
+79540,2010,ccaa,11,Extremadura,General,Media anual,99.305
+79540,2011,ccaa,11,Extremadura,General,Media anual,93.254
+79540,2012,ccaa,11,Extremadura,General,Media anual,85.625
+79540,2013,ccaa,11,Extremadura,General,Media anual,72.996
+79540,2014,ccaa,11,Extremadura,General,Media anual,69.979
+79540,2015,ccaa,11,Extremadura,General,Media anual,71.315
+79540,2016,ccaa,11,Extremadura,General,Media anual,72.335
+79540,2017,ccaa,11,Extremadura,General,Media anual,72.634
+79540,2018,ccaa,11,Extremadura,General,Media anual,73.98
+79540,2019,ccaa,11,Extremadura,General,Media anual,75.427
+79540,2020,ccaa,11,Extremadura,General,Media anual,75.814
+79540,2021,ccaa,11,Extremadura,General,Media anual,77.571
+79540,2022,ccaa,11,Extremadura,General,Media anual,81.736
+79540,2023,ccaa,11,Extremadura,General,Media anual,82.985
+79540,2024,ccaa,11,Extremadura,General,Media anual,89.042
+79540,2025,ccaa,11,Extremadura,General,Media anual,100
+79540,2007,ccaa,11,Extremadura,General,Variación anual,14.2
+79540,2008,ccaa,11,Extremadura,General,Variación anual,3.2
+79540,2009,ccaa,11,Extremadura,General,Variación anual,-0.4
+79540,2010,ccaa,11,Extremadura,General,Variación anual,1.4
+79540,2011,ccaa,11,Extremadura,General,Variación anual,-6.1
+79540,2012,ccaa,11,Extremadura,General,Variación anual,-8.2
+79540,2013,ccaa,11,Extremadura,General,Variación anual,-14.7
+79540,2014,ccaa,11,Extremadura,General,Variación anual,-4.1
+79540,2015,ccaa,11,Extremadura,General,Variación anual,1.9
+79540,2016,ccaa,11,Extremadura,General,Variación anual,1.4
+79540,2017,ccaa,11,Extremadura,General,Variación anual,0.4
+79540,2018,ccaa,11,Extremadura,General,Variación anual,1.9
+79540,2019,ccaa,11,Extremadura,General,Variación anual,2
+79540,2020,ccaa,11,Extremadura,General,Variación anual,0.5
+79540,2021,ccaa,11,Extremadura,General,Variación anual,2.3
+79540,2022,ccaa,11,Extremadura,General,Variación anual,5.4
+79540,2023,ccaa,11,Extremadura,General,Variación anual,1.5
+79540,2024,ccaa,11,Extremadura,General,Variación anual,7.3
+79540,2025,ccaa,11,Extremadura,General,Variación anual,12.3
+79540,2007,ccaa,11,Extremadura,Vivienda nueva,Media anual,71.459
+79540,2008,ccaa,11,Extremadura,Vivienda nueva,Media anual,76.474
+79540,2009,ccaa,11,Extremadura,Vivienda nueva,Media anual,77.577
+79540,2010,ccaa,11,Extremadura,Vivienda nueva,Media anual,79.419
+79540,2011,ccaa,11,Extremadura,Vivienda nueva,Media anual,76.414
+79540,2012,ccaa,11,Extremadura,Vivienda nueva,Media anual,70.779
+79540,2013,ccaa,11,Extremadura,Vivienda nueva,Media anual,58.779
+79540,2014,ccaa,11,Extremadura,Vivienda nueva,Media anual,55.152
+79540,2015,ccaa,11,Extremadura,Vivienda nueva,Media anual,57.77
+79540,2016,ccaa,11,Extremadura,Vivienda nueva,Media anual,62.085
+79540,2017,ccaa,11,Extremadura,Vivienda nueva,Media anual,63.369
+79540,2018,ccaa,11,Extremadura,Vivienda nueva,Media anual,68.511
+79540,2019,ccaa,11,Extremadura,Vivienda nueva,Media anual,75.441
+79540,2020,ccaa,11,Extremadura,Vivienda nueva,Media anual,75.56
+79540,2021,ccaa,11,Extremadura,Vivienda nueva,Media anual,77.243
+79540,2022,ccaa,11,Extremadura,Vivienda nueva,Media anual,83.061
+79540,2023,ccaa,11,Extremadura,Vivienda nueva,Media anual,85.129
+79540,2024,ccaa,11,Extremadura,Vivienda nueva,Media anual,89.144
+79540,2025,ccaa,11,Extremadura,Vivienda nueva,Media anual,100
+79540,2007,ccaa,11,Extremadura,Vivienda nueva,Variación anual,18.4
+79540,2008,ccaa,11,Extremadura,Vivienda nueva,Variación anual,7
+79540,2009,ccaa,11,Extremadura,Vivienda nueva,Variación anual,1.4
+79540,2010,ccaa,11,Extremadura,Vivienda nueva,Variación anual,2.4
+79540,2011,ccaa,11,Extremadura,Vivienda nueva,Variación anual,-3.8
+79540,2012,ccaa,11,Extremadura,Vivienda nueva,Variación anual,-7.4
+79540,2013,ccaa,11,Extremadura,Vivienda nueva,Variación anual,-17
+79540,2014,ccaa,11,Extremadura,Vivienda nueva,Variación anual,-6.2
+79540,2015,ccaa,11,Extremadura,Vivienda nueva,Variación anual,4.7
+79540,2016,ccaa,11,Extremadura,Vivienda nueva,Variación anual,7.5
+79540,2017,ccaa,11,Extremadura,Vivienda nueva,Variación anual,2.1
+79540,2018,ccaa,11,Extremadura,Vivienda nueva,Variación anual,8.1
+79540,2019,ccaa,11,Extremadura,Vivienda nueva,Variación anual,10.1
+79540,2020,ccaa,11,Extremadura,Vivienda nueva,Variación anual,0.2
+79540,2021,ccaa,11,Extremadura,Vivienda nueva,Variación anual,2.2
+79540,2022,ccaa,11,Extremadura,Vivienda nueva,Variación anual,7.5
+79540,2023,ccaa,11,Extremadura,Vivienda nueva,Variación anual,2.5
+79540,2024,ccaa,11,Extremadura,Vivienda nueva,Variación anual,4.7
+79540,2025,ccaa,11,Extremadura,Vivienda nueva,Variación anual,12.2
+79540,2007,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,106.537
+79540,2008,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,106.202
+79540,2009,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,104.029
+79540,2010,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,104.004
+79540,2011,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,94.213
+79540,2012,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,85.478
+79540,2013,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,74.022
+79540,2014,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,71.596
+79540,2015,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,72.589
+79540,2016,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,72.975
+79540,2017,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,73.131
+79540,2018,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,74.282
+79540,2019,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,75.384
+79540,2020,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,75.824
+79540,2021,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,77.59
+79540,2022,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,81.643
+79540,2023,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,82.844
+79540,2024,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,89.044
+79540,2025,ccaa,11,Extremadura,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,10.6
+79540,2008,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,-0.3
+79540,2009,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,-2
+79540,2010,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,0
+79540,2011,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,-9.4
+79540,2012,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,-9.3
+79540,2013,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,-13.4
+79540,2014,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,-3.3
+79540,2015,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,1.4
+79540,2016,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,0.5
+79540,2017,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,0.2
+79540,2018,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,1.6
+79540,2019,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,1.5
+79540,2020,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,0.6
+79540,2021,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,2.3
+79540,2022,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,5.2
+79540,2023,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,1.5
+79540,2024,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,7.5
+79540,2025,ccaa,11,Extremadura,Vivienda segunda mano,Variación anual,12.3
+79540,2007,ccaa,12,Galicia,General,Media anual,84.617
+79540,2008,ccaa,12,Galicia,General,Media anual,87.515
+79540,2009,ccaa,12,Galicia,General,Media anual,86.443
+79540,2010,ccaa,12,Galicia,General,Media anual,84.755
+79540,2011,ccaa,12,Galicia,General,Media anual,80.451
+79540,2012,ccaa,12,Galicia,General,Media anual,70.032
+79540,2013,ccaa,12,Galicia,General,Media anual,62.212
+79540,2014,ccaa,12,Galicia,General,Media anual,61.477
+79540,2015,ccaa,12,Galicia,General,Media anual,62.315
+79540,2016,ccaa,12,Galicia,General,Media anual,63.535
+79540,2017,ccaa,12,Galicia,General,Media anual,64.631
+79540,2018,ccaa,12,Galicia,General,Media anual,67.096
+79540,2019,ccaa,12,Galicia,General,Media anual,69.791
+79540,2020,ccaa,12,Galicia,General,Media anual,71.361
+79540,2021,ccaa,12,Galicia,General,Media anual,74.641
+79540,2022,ccaa,12,Galicia,General,Media anual,79.567
+79540,2023,ccaa,12,Galicia,General,Media anual,82.447
+79540,2024,ccaa,12,Galicia,General,Media anual,88.584
+79540,2025,ccaa,12,Galicia,General,Media anual,100
+79540,2007,ccaa,12,Galicia,General,Variación anual,11.4
+79540,2008,ccaa,12,Galicia,General,Variación anual,3.4
+79540,2009,ccaa,12,Galicia,General,Variación anual,-1.2
+79540,2010,ccaa,12,Galicia,General,Variación anual,-2
+79540,2011,ccaa,12,Galicia,General,Variación anual,-5.1
+79540,2012,ccaa,12,Galicia,General,Variación anual,-12.9
+79540,2013,ccaa,12,Galicia,General,Variación anual,-11.2
+79540,2014,ccaa,12,Galicia,General,Variación anual,-1.2
+79540,2015,ccaa,12,Galicia,General,Variación anual,1.4
+79540,2016,ccaa,12,Galicia,General,Variación anual,2
+79540,2017,ccaa,12,Galicia,General,Variación anual,1.7
+79540,2018,ccaa,12,Galicia,General,Variación anual,3.8
+79540,2019,ccaa,12,Galicia,General,Variación anual,4
+79540,2020,ccaa,12,Galicia,General,Variación anual,2.2
+79540,2021,ccaa,12,Galicia,General,Variación anual,4.6
+79540,2022,ccaa,12,Galicia,General,Variación anual,6.6
+79540,2023,ccaa,12,Galicia,General,Variación anual,3.6
+79540,2024,ccaa,12,Galicia,General,Variación anual,7.4
+79540,2025,ccaa,12,Galicia,General,Variación anual,12.9
+79540,2007,ccaa,12,Galicia,Vivienda nueva,Media anual,64.584
+79540,2008,ccaa,12,Galicia,Vivienda nueva,Media anual,69.041
+79540,2009,ccaa,12,Galicia,Vivienda nueva,Media anual,69.432
+79540,2010,ccaa,12,Galicia,Vivienda nueva,Media anual,67.792
+79540,2011,ccaa,12,Galicia,Vivienda nueva,Media anual,65.136
+79540,2012,ccaa,12,Galicia,Vivienda nueva,Media anual,57.148
+79540,2013,ccaa,12,Galicia,Vivienda nueva,Media anual,50.85
+79540,2014,ccaa,12,Galicia,Vivienda nueva,Media anual,50.698
+79540,2015,ccaa,12,Galicia,Vivienda nueva,Media anual,52.123
+79540,2016,ccaa,12,Galicia,Vivienda nueva,Media anual,54.884
+79540,2017,ccaa,12,Galicia,Vivienda nueva,Media anual,56.751
+79540,2018,ccaa,12,Galicia,Vivienda nueva,Media anual,60.939
+79540,2019,ccaa,12,Galicia,Vivienda nueva,Media anual,65.195
+79540,2020,ccaa,12,Galicia,Vivienda nueva,Media anual,68.786
+79540,2021,ccaa,12,Galicia,Vivienda nueva,Media anual,71.029
+79540,2022,ccaa,12,Galicia,Vivienda nueva,Media anual,76.434
+79540,2023,ccaa,12,Galicia,Vivienda nueva,Media anual,83.669
+79540,2024,ccaa,12,Galicia,Vivienda nueva,Media anual,90.593
+79540,2025,ccaa,12,Galicia,Vivienda nueva,Media anual,100
+79540,2007,ccaa,12,Galicia,Vivienda nueva,Variación anual,12.6
+79540,2008,ccaa,12,Galicia,Vivienda nueva,Variación anual,6.9
+79540,2009,ccaa,12,Galicia,Vivienda nueva,Variación anual,0.6
+79540,2010,ccaa,12,Galicia,Vivienda nueva,Variación anual,-2.4
+79540,2011,ccaa,12,Galicia,Vivienda nueva,Variación anual,-3.9
+79540,2012,ccaa,12,Galicia,Vivienda nueva,Variación anual,-12.3
+79540,2013,ccaa,12,Galicia,Vivienda nueva,Variación anual,-11
+79540,2014,ccaa,12,Galicia,Vivienda nueva,Variación anual,-0.3
+79540,2015,ccaa,12,Galicia,Vivienda nueva,Variación anual,2.8
+79540,2016,ccaa,12,Galicia,Vivienda nueva,Variación anual,5.3
+79540,2017,ccaa,12,Galicia,Vivienda nueva,Variación anual,3.4
+79540,2018,ccaa,12,Galicia,Vivienda nueva,Variación anual,7.4
+79540,2019,ccaa,12,Galicia,Vivienda nueva,Variación anual,7
+79540,2020,ccaa,12,Galicia,Vivienda nueva,Variación anual,5.5
+79540,2021,ccaa,12,Galicia,Vivienda nueva,Variación anual,3.3
+79540,2022,ccaa,12,Galicia,Vivienda nueva,Variación anual,7.6
+79540,2023,ccaa,12,Galicia,Vivienda nueva,Variación anual,9.5
+79540,2024,ccaa,12,Galicia,Vivienda nueva,Variación anual,8.3
+79540,2025,ccaa,12,Galicia,Vivienda nueva,Variación anual,10.4
+79540,2007,ccaa,12,Galicia,Vivienda segunda mano,Media anual,98.69
+79540,2008,ccaa,12,Galicia,Vivienda segunda mano,Media anual,96.768
+79540,2009,ccaa,12,Galicia,Vivienda segunda mano,Media anual,92.509
+79540,2010,ccaa,12,Galicia,Vivienda segunda mano,Media anual,91.53
+79540,2011,ccaa,12,Galicia,Vivienda segunda mano,Media anual,84.853
+79540,2012,ccaa,12,Galicia,Vivienda segunda mano,Media anual,72.736
+79540,2013,ccaa,12,Galicia,Vivienda segunda mano,Media anual,64.373
+79540,2014,ccaa,12,Galicia,Vivienda segunda mano,Media anual,63.801
+79540,2015,ccaa,12,Galicia,Vivienda segunda mano,Media anual,64.471
+79540,2016,ccaa,12,Galicia,Vivienda segunda mano,Media anual,65.098
+79540,2017,ccaa,12,Galicia,Vivienda segunda mano,Media anual,66.041
+79540,2018,ccaa,12,Galicia,Vivienda segunda mano,Media anual,68.17
+79540,2019,ccaa,12,Galicia,Vivienda segunda mano,Media anual,70.569
+79540,2020,ccaa,12,Galicia,Vivienda segunda mano,Media anual,71.851
+79540,2021,ccaa,12,Galicia,Vivienda segunda mano,Media anual,75.282
+79540,2022,ccaa,12,Galicia,Vivienda segunda mano,Media anual,80.106
+79540,2023,ccaa,12,Galicia,Vivienda segunda mano,Media anual,82.241
+79540,2024,ccaa,12,Galicia,Vivienda segunda mano,Media anual,88.294
+79540,2025,ccaa,12,Galicia,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,9.7
+79540,2008,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,-1.9
+79540,2009,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,-4.4
+79540,2010,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,-1.1
+79540,2011,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,-7.3
+79540,2012,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,-14.3
+79540,2013,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,-11.5
+79540,2014,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,-0.9
+79540,2015,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,1
+79540,2016,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,1
+79540,2017,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,1.4
+79540,2018,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,3.2
+79540,2019,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,3.5
+79540,2020,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,1.8
+79540,2021,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,4.8
+79540,2022,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,6.4
+79540,2023,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,2.7
+79540,2024,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,7.4
+79540,2025,ccaa,12,Galicia,Vivienda segunda mano,Variación anual,13.3
+79540,2007,ccaa,13,"Madrid, Comunidad de",General,Media anual,79.423
+79540,2008,ccaa,13,"Madrid, Comunidad de",General,Media anual,74.931
+79540,2009,ccaa,13,"Madrid, Comunidad de",General,Media anual,67.172
+79540,2010,ccaa,13,"Madrid, Comunidad de",General,Media anual,67.436
+79540,2011,ccaa,13,"Madrid, Comunidad de",General,Media anual,61.579
+79540,2012,ccaa,13,"Madrid, Comunidad de",General,Media anual,52.133
+79540,2013,ccaa,13,"Madrid, Comunidad de",General,Media anual,46.226
+79540,2014,ccaa,13,"Madrid, Comunidad de",General,Media anual,47.414
+79540,2015,ccaa,13,"Madrid, Comunidad de",General,Media anual,50.135
+79540,2016,ccaa,13,"Madrid, Comunidad de",General,Media anual,54.43
+79540,2017,ccaa,13,"Madrid, Comunidad de",General,Media anual,60.665
+79540,2018,ccaa,13,"Madrid, Comunidad de",General,Media anual,66.843
+79540,2019,ccaa,13,"Madrid, Comunidad de",General,Media anual,70.762
+79540,2020,ccaa,13,"Madrid, Comunidad de",General,Media anual,71.974
+79540,2021,ccaa,13,"Madrid, Comunidad de",General,Media anual,73.802
+79540,2022,ccaa,13,"Madrid, Comunidad de",General,Media anual,78.829
+79540,2023,ccaa,13,"Madrid, Comunidad de",General,Media anual,81.928
+79540,2024,ccaa,13,"Madrid, Comunidad de",General,Media anual,88.214
+79540,2025,ccaa,13,"Madrid, Comunidad de",General,Media anual,100
+79540,2007,ccaa,13,"Madrid, Comunidad de",General,Variación anual,6.9
+79540,2008,ccaa,13,"Madrid, Comunidad de",General,Variación anual,-5.7
+79540,2009,ccaa,13,"Madrid, Comunidad de",General,Variación anual,-10.4
+79540,2010,ccaa,13,"Madrid, Comunidad de",General,Variación anual,0.4
+79540,2011,ccaa,13,"Madrid, Comunidad de",General,Variación anual,-8.7
+79540,2012,ccaa,13,"Madrid, Comunidad de",General,Variación anual,-15.3
+79540,2013,ccaa,13,"Madrid, Comunidad de",General,Variación anual,-11.3
+79540,2014,ccaa,13,"Madrid, Comunidad de",General,Variación anual,2.6
+79540,2015,ccaa,13,"Madrid, Comunidad de",General,Variación anual,5.7
+79540,2016,ccaa,13,"Madrid, Comunidad de",General,Variación anual,8.6
+79540,2017,ccaa,13,"Madrid, Comunidad de",General,Variación anual,11.5
+79540,2018,ccaa,13,"Madrid, Comunidad de",General,Variación anual,10.2
+79540,2019,ccaa,13,"Madrid, Comunidad de",General,Variación anual,5.9
+79540,2020,ccaa,13,"Madrid, Comunidad de",General,Variación anual,1.7
+79540,2021,ccaa,13,"Madrid, Comunidad de",General,Variación anual,2.5
+79540,2022,ccaa,13,"Madrid, Comunidad de",General,Variación anual,6.8
+79540,2023,ccaa,13,"Madrid, Comunidad de",General,Variación anual,3.9
+79540,2024,ccaa,13,"Madrid, Comunidad de",General,Variación anual,7.7
+79540,2025,ccaa,13,"Madrid, Comunidad de",General,Variación anual,13.4
+79540,2007,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,63.116
+79540,2008,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,63.326
+79540,2009,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,56.069
+79540,2010,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,56.838
+79540,2011,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,53.737
+79540,2012,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,46.278
+79540,2013,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,41.262
+79540,2014,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,43.02
+79540,2015,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,45.965
+79540,2016,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,50.109
+79540,2017,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,54.739
+79540,2018,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,58.216
+79540,2019,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,62.618
+79540,2020,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,66.565
+79540,2021,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,70.086
+79540,2022,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,75.28
+79540,2023,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,81.443
+79540,2024,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,89.155
+79540,2025,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Media anual,100
+79540,2007,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,8.4
+79540,2008,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,0.3
+79540,2009,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,-11.5
+79540,2010,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,1.4
+79540,2011,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,-5.5
+79540,2012,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,-13.9
+79540,2013,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,-10.8
+79540,2014,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,4.3
+79540,2015,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,6.8
+79540,2016,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,9
+79540,2017,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,9.2
+79540,2018,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,6.4
+79540,2019,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,7.6
+79540,2020,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,6.3
+79540,2021,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,5.3
+79540,2022,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,7.4
+79540,2023,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,8.2
+79540,2024,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,9.5
+79540,2025,ccaa,13,"Madrid, Comunidad de",Vivienda nueva,Variación anual,12.2
+79540,2007,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,88.724
+79540,2008,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,79.836
+79540,2009,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,72.413
+79540,2010,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,72.239
+79540,2011,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,64.528
+79540,2012,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,54.203
+79540,2013,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,47.856
+79540,2014,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,48.68
+79540,2015,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,51.356
+79540,2016,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,55.716
+79540,2017,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,62.299
+79540,2018,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,69.096
+79540,2019,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,72.907
+79540,2020,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,73.405
+79540,2021,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,74.835
+79540,2022,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,79.798
+79540,2023,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,82.068
+79540,2024,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,87.995
+79540,2025,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,5.9
+79540,2008,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,-10
+79540,2009,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,-9.3
+79540,2010,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,-0.2
+79540,2011,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,-10.7
+79540,2012,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,-16
+79540,2013,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,-11.7
+79540,2014,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,1.7
+79540,2015,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,5.5
+79540,2016,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,8.5
+79540,2017,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,11.8
+79540,2018,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,10.9
+79540,2019,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,5.5
+79540,2020,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,0.7
+79540,2021,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,1.9
+79540,2022,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,6.6
+79540,2023,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,2.8
+79540,2024,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,7.2
+79540,2025,ccaa,13,"Madrid, Comunidad de",Vivienda segunda mano,Variación anual,13.6
+79540,2007,ccaa,14,"Murcia, Región de",General,Media anual,82.478
+79540,2008,ccaa,14,"Murcia, Región de",General,Media anual,85.368
+79540,2009,ccaa,14,"Murcia, Región de",General,Media anual,84.503
+79540,2010,ccaa,14,"Murcia, Región de",General,Media anual,83.628
+79540,2011,ccaa,14,"Murcia, Región de",General,Media anual,79.401
+79540,2012,ccaa,14,"Murcia, Región de",General,Media anual,70.536
+79540,2013,ccaa,14,"Murcia, Región de",General,Media anual,59.738
+79540,2014,ccaa,14,"Murcia, Región de",General,Media anual,59.851
+79540,2015,ccaa,14,"Murcia, Región de",General,Media anual,60.846
+79540,2016,ccaa,14,"Murcia, Región de",General,Media anual,61.695
+79540,2017,ccaa,14,"Murcia, Región de",General,Media anual,62.435
+79540,2018,ccaa,14,"Murcia, Región de",General,Media anual,64.582
+79540,2019,ccaa,14,"Murcia, Región de",General,Media anual,67.522
+79540,2020,ccaa,14,"Murcia, Región de",General,Media anual,69.594
+79540,2021,ccaa,14,"Murcia, Región de",General,Media anual,73.214
+79540,2022,ccaa,14,"Murcia, Región de",General,Media anual,78.804
+79540,2023,ccaa,14,"Murcia, Región de",General,Media anual,80.623
+79540,2024,ccaa,14,"Murcia, Región de",General,Media anual,87.476
+79540,2025,ccaa,14,"Murcia, Región de",General,Media anual,100
+79540,2007,ccaa,14,"Murcia, Región de",General,Variación anual,14.7
+79540,2008,ccaa,14,"Murcia, Región de",General,Variación anual,3.5
+79540,2009,ccaa,14,"Murcia, Región de",General,Variación anual,-1
+79540,2010,ccaa,14,"Murcia, Región de",General,Variación anual,-1
+79540,2011,ccaa,14,"Murcia, Región de",General,Variación anual,-5.1
+79540,2012,ccaa,14,"Murcia, Región de",General,Variación anual,-11.2
+79540,2013,ccaa,14,"Murcia, Región de",General,Variación anual,-15.3
+79540,2014,ccaa,14,"Murcia, Región de",General,Variación anual,0.2
+79540,2015,ccaa,14,"Murcia, Región de",General,Variación anual,1.7
+79540,2016,ccaa,14,"Murcia, Región de",General,Variación anual,1.4
+79540,2017,ccaa,14,"Murcia, Región de",General,Variación anual,1.2
+79540,2018,ccaa,14,"Murcia, Región de",General,Variación anual,3.4
+79540,2019,ccaa,14,"Murcia, Región de",General,Variación anual,4.6
+79540,2020,ccaa,14,"Murcia, Región de",General,Variación anual,3.1
+79540,2021,ccaa,14,"Murcia, Región de",General,Variación anual,5.2
+79540,2022,ccaa,14,"Murcia, Región de",General,Variación anual,7.6
+79540,2023,ccaa,14,"Murcia, Región de",General,Variación anual,2.3
+79540,2024,ccaa,14,"Murcia, Región de",General,Variación anual,8.5
+79540,2025,ccaa,14,"Murcia, Región de",General,Variación anual,14.3
+79540,2007,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,64.579
+79540,2008,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,68.83
+79540,2009,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,69.532
+79540,2010,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,68.612
+79540,2011,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,65.917
+79540,2012,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,59.391
+79540,2013,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,49.395
+79540,2014,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,48.585
+79540,2015,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,50.307
+79540,2016,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,53.398
+79540,2017,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,54.713
+79540,2018,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,57.923
+79540,2019,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,63.018
+79540,2020,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,67.364
+79540,2021,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,71.863
+79540,2022,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,77.458
+79540,2023,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,81.837
+79540,2024,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,89.335
+79540,2025,ccaa,14,"Murcia, Región de",Vivienda nueva,Media anual,100
+79540,2007,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,16.2
+79540,2008,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,6.6
+79540,2009,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,1
+79540,2010,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,-1.3
+79540,2011,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,-3.9
+79540,2012,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,-9.9
+79540,2013,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,-16.8
+79540,2014,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,-1.6
+79540,2015,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,3.5
+79540,2016,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,6.1
+79540,2017,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,2.5
+79540,2018,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,5.9
+79540,2019,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,8.8
+79540,2020,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,6.9
+79540,2021,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,6.7
+79540,2022,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,7.8
+79540,2023,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,5.7
+79540,2024,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,9.2
+79540,2025,ccaa,14,"Murcia, Región de",Vivienda nueva,Variación anual,11.9
+79540,2007,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,93.949
+79540,2008,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,93.564
+79540,2009,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,89.833
+79540,2010,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,89.605
+79540,2011,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,82.873
+79540,2012,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,71.717
+79540,2013,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,61.139
+79540,2014,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,61.803
+79540,2015,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,62.608
+79540,2016,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,62.964
+79540,2017,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,63.605
+79540,2018,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,65.552
+79540,2019,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,68.167
+79540,2020,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,69.907
+79540,2021,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,73.399
+79540,2022,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,78.986
+79540,2023,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,80.453
+79540,2024,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,87.217
+79540,2025,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,12.9
+79540,2008,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,-0.4
+79540,2009,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,-4
+79540,2010,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,-0.3
+79540,2011,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,-7.5
+79540,2012,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,-13.5
+79540,2013,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,-14.7
+79540,2014,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,1.1
+79540,2015,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,1.3
+79540,2016,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,0.6
+79540,2017,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,1
+79540,2018,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,3.1
+79540,2019,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,4
+79540,2020,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,2.6
+79540,2021,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,5
+79540,2022,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,7.6
+79540,2023,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,1.9
+79540,2024,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,8.4
+79540,2025,ccaa,14,"Murcia, Región de",Vivienda segunda mano,Variación anual,14.7
+79540,2007,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,112.476
+79540,2008,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,109.815
+79540,2009,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,98.838
+79540,2010,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,92.616
+79540,2011,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,85.508
+79540,2012,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,73.515
+79540,2013,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,65.166
+79540,2014,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,60.941
+79540,2015,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,61.312
+79540,2016,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,62.34
+79540,2017,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,63.725
+79540,2018,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,65.945
+79540,2019,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,68.433
+79540,2020,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,69.584
+79540,2021,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,71.544
+79540,2022,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,76.734
+79540,2023,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,81.279
+79540,2024,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,89.736
+79540,2025,ccaa,15,"Navarra, Comunidad Foral de",General,Media anual,100
+79540,2007,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,7.6
+79540,2008,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,-2.4
+79540,2009,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,-10
+79540,2010,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,-6.3
+79540,2011,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,-7.7
+79540,2012,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,-14
+79540,2013,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,-11.4
+79540,2014,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,-6.5
+79540,2015,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,0.6
+79540,2016,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,1.7
+79540,2017,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,2.2
+79540,2018,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,3.5
+79540,2019,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,3.8
+79540,2020,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,1.7
+79540,2021,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,2.8
+79540,2022,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,7.3
+79540,2023,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,5.9
+79540,2024,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,10.4
+79540,2025,ccaa,15,"Navarra, Comunidad Foral de",General,Variación anual,11.4
+79540,2007,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,90.769
+79540,2008,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,92.334
+79540,2009,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,85.214
+79540,2010,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,78.393
+79540,2011,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,73.626
+79540,2012,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,64.197
+79540,2013,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,56.613
+79540,2014,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,52.812
+79540,2015,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,53.74
+79540,2016,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,55.765
+79540,2017,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,57.156
+79540,2018,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,59.798
+79540,2019,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,63.418
+79540,2020,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,66.525
+79540,2021,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,66.7
+79540,2022,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,71.305
+79540,2023,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,79.07
+79540,2024,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,90.691
+79540,2025,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Media anual,100
+79540,2007,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,9.2
+79540,2008,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,1.7
+79540,2009,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,-7.7
+79540,2010,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,-8
+79540,2011,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,-6.1
+79540,2012,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,-12.8
+79540,2013,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,-11.8
+79540,2014,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,-6.7
+79540,2015,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,1.8
+79540,2016,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,3.8
+79540,2017,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,2.5
+79540,2018,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,4.6
+79540,2019,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,6.1
+79540,2020,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,4.9
+79540,2021,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,0.3
+79540,2022,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,6.9
+79540,2023,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,10.9
+79540,2024,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,14.7
+79540,2025,ccaa,15,"Navarra, Comunidad Foral de",Vivienda nueva,Variación anual,10.3
+79540,2007,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,134.265
+79540,2008,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,123.451
+79540,2009,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,106.683
+79540,2010,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,103.439
+79540,2011,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,93.178
+79540,2012,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,78.877
+79540,2013,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,69.504
+79540,2014,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,65.275
+79540,2015,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,65.004
+79540,2016,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,65.535
+79540,2017,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,67.106
+79540,2018,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,69.081
+79540,2019,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,71.114
+79540,2020,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,71.224
+79540,2021,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,74.091
+79540,2022,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,79.582
+79540,2023,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,82.525
+79540,2024,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,89.244
+79540,2025,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,5.3
+79540,2008,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,-8.1
+79540,2009,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,-13.6
+79540,2010,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,-3
+79540,2011,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,-9.9
+79540,2012,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,-15.3
+79540,2013,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,-11.9
+79540,2014,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,-6.1
+79540,2015,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,-0.4
+79540,2016,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,0.8
+79540,2017,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,2.4
+79540,2018,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,2.9
+79540,2019,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,2.9
+79540,2020,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,0.2
+79540,2021,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,4
+79540,2022,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,7.4
+79540,2023,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,3.7
+79540,2024,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,8.1
+79540,2025,ccaa,15,"Navarra, Comunidad Foral de",Vivienda segunda mano,Variación anual,12.1
+79540,2007,ccaa,16,País Vasco,General,Media anual,98.156
+79540,2008,ccaa,16,País Vasco,General,Media anual,94.658
+79540,2009,ccaa,16,País Vasco,General,Media anual,84.927
+79540,2010,ccaa,16,País Vasco,General,Media anual,83.544
+79540,2011,ccaa,16,País Vasco,General,Media anual,77.123
+79540,2012,ccaa,16,País Vasco,General,Media anual,65.46
+79540,2013,ccaa,16,País Vasco,General,Media anual,59.988
+79540,2014,ccaa,16,País Vasco,General,Media anual,59.689
+79540,2015,ccaa,16,País Vasco,General,Media anual,60.268
+79540,2016,ccaa,16,País Vasco,General,Media anual,61.819
+79540,2017,ccaa,16,País Vasco,General,Media anual,65.024
+79540,2018,ccaa,16,País Vasco,General,Media anual,68.554
+79540,2019,ccaa,16,País Vasco,General,Media anual,71.531
+79540,2020,ccaa,16,País Vasco,General,Media anual,73.143
+79540,2021,ccaa,16,País Vasco,General,Media anual,74.662
+79540,2022,ccaa,16,País Vasco,General,Media anual,79.412
+79540,2023,ccaa,16,País Vasco,General,Media anual,82.155
+79540,2024,ccaa,16,País Vasco,General,Media anual,89.135
+79540,2025,ccaa,16,País Vasco,General,Media anual,100
+79540,2007,ccaa,16,País Vasco,General,Variación anual,8.2
+79540,2008,ccaa,16,País Vasco,General,Variación anual,-3.6
+79540,2009,ccaa,16,País Vasco,General,Variación anual,-10.3
+79540,2010,ccaa,16,País Vasco,General,Variación anual,-1.6
+79540,2011,ccaa,16,País Vasco,General,Variación anual,-7.7
+79540,2012,ccaa,16,País Vasco,General,Variación anual,-15.1
+79540,2013,ccaa,16,País Vasco,General,Variación anual,-8.4
+79540,2014,ccaa,16,País Vasco,General,Variación anual,-0.5
+79540,2015,ccaa,16,País Vasco,General,Variación anual,1
+79540,2016,ccaa,16,País Vasco,General,Variación anual,2.6
+79540,2017,ccaa,16,País Vasco,General,Variación anual,5.2
+79540,2018,ccaa,16,País Vasco,General,Variación anual,5.4
+79540,2019,ccaa,16,País Vasco,General,Variación anual,4.3
+79540,2020,ccaa,16,País Vasco,General,Variación anual,2.3
+79540,2021,ccaa,16,País Vasco,General,Variación anual,2.1
+79540,2022,ccaa,16,País Vasco,General,Variación anual,6.4
+79540,2023,ccaa,16,País Vasco,General,Variación anual,3.5
+79540,2024,ccaa,16,País Vasco,General,Variación anual,8.5
+79540,2025,ccaa,16,País Vasco,General,Variación anual,12.2
+79540,2007,ccaa,16,País Vasco,Vivienda nueva,Media anual,68.079
+79540,2008,ccaa,16,País Vasco,Vivienda nueva,Media anual,69.233
+79540,2009,ccaa,16,País Vasco,Vivienda nueva,Media anual,65.009
+79540,2010,ccaa,16,País Vasco,Vivienda nueva,Media anual,62.361
+79540,2011,ccaa,16,País Vasco,Vivienda nueva,Media anual,59.182
+79540,2012,ccaa,16,País Vasco,Vivienda nueva,Media anual,49.953
+79540,2013,ccaa,16,País Vasco,Vivienda nueva,Media anual,48.071
+79540,2014,ccaa,16,País Vasco,Vivienda nueva,Media anual,48.797
+79540,2015,ccaa,16,País Vasco,Vivienda nueva,Media anual,49.706
+79540,2016,ccaa,16,País Vasco,Vivienda nueva,Media anual,51.747
+79540,2017,ccaa,16,País Vasco,Vivienda nueva,Media anual,55.377
+79540,2018,ccaa,16,País Vasco,Vivienda nueva,Media anual,59.27
+79540,2019,ccaa,16,País Vasco,Vivienda nueva,Media anual,63.499
+79540,2020,ccaa,16,País Vasco,Vivienda nueva,Media anual,67.893
+79540,2021,ccaa,16,País Vasco,Vivienda nueva,Media anual,69.965
+79540,2022,ccaa,16,País Vasco,Vivienda nueva,Media anual,74.656
+79540,2023,ccaa,16,País Vasco,Vivienda nueva,Media anual,79.235
+79540,2024,ccaa,16,País Vasco,Vivienda nueva,Media anual,89.999
+79540,2025,ccaa,16,País Vasco,Vivienda nueva,Media anual,100
+79540,2007,ccaa,16,País Vasco,Vivienda nueva,Variación anual,9.5
+79540,2008,ccaa,16,País Vasco,Vivienda nueva,Variación anual,1.7
+79540,2009,ccaa,16,País Vasco,Vivienda nueva,Variación anual,-6.1
+79540,2010,ccaa,16,País Vasco,Vivienda nueva,Variación anual,-4.1
+79540,2011,ccaa,16,País Vasco,Vivienda nueva,Variación anual,-5.1
+79540,2012,ccaa,16,País Vasco,Vivienda nueva,Variación anual,-15.6
+79540,2013,ccaa,16,País Vasco,Vivienda nueva,Variación anual,-3.8
+79540,2014,ccaa,16,País Vasco,Vivienda nueva,Variación anual,1.5
+79540,2015,ccaa,16,País Vasco,Vivienda nueva,Variación anual,1.9
+79540,2016,ccaa,16,País Vasco,Vivienda nueva,Variación anual,4.1
+79540,2017,ccaa,16,País Vasco,Vivienda nueva,Variación anual,7
+79540,2018,ccaa,16,País Vasco,Vivienda nueva,Variación anual,7
+79540,2019,ccaa,16,País Vasco,Vivienda nueva,Variación anual,7.1
+79540,2020,ccaa,16,País Vasco,Vivienda nueva,Variación anual,6.9
+79540,2021,ccaa,16,País Vasco,Vivienda nueva,Variación anual,3.1
+79540,2022,ccaa,16,País Vasco,Vivienda nueva,Variación anual,6.7
+79540,2023,ccaa,16,País Vasco,Vivienda nueva,Variación anual,6.1
+79540,2024,ccaa,16,País Vasco,Vivienda nueva,Variación anual,13.6
+79540,2025,ccaa,16,País Vasco,Vivienda nueva,Variación anual,11.1
+79540,2007,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,114.532
+79540,2008,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,106.946
+79540,2009,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,93.011
+79540,2010,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,93.553
+79540,2011,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,84.537
+79540,2012,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,72.137
+79540,2013,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,63.996
+79540,2014,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,62.545
+79540,2015,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,62.921
+79540,2016,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,64.256
+79540,2017,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,67.298
+79540,2018,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,70.724
+79540,2019,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,73.425
+79540,2020,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,74.307
+79540,2021,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,75.746
+79540,2022,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,80.485
+79540,2023,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,82.788
+79540,2024,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,88.908
+79540,2025,ccaa,16,País Vasco,Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,7.5
+79540,2008,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,-6.6
+79540,2009,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,-13
+79540,2010,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,0.6
+79540,2011,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,-9.6
+79540,2012,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,-14.7
+79540,2013,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,-11.3
+79540,2014,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,-2.3
+79540,2015,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,0.6
+79540,2016,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,2.1
+79540,2017,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,4.7
+79540,2018,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,5.1
+79540,2019,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,3.8
+79540,2020,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,1.2
+79540,2021,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,1.9
+79540,2022,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,6.3
+79540,2023,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,2.9
+79540,2024,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,7.4
+79540,2025,ccaa,16,País Vasco,Vivienda segunda mano,Variación anual,12.5
+79540,2007,ccaa,17,"Rioja, La",General,Media anual,101.867
+79540,2008,ccaa,17,"Rioja, La",General,Media anual,102.49
+79540,2009,ccaa,17,"Rioja, La",General,Media anual,96.902
+79540,2010,ccaa,17,"Rioja, La",General,Media anual,93.233
+79540,2011,ccaa,17,"Rioja, La",General,Media anual,82.94
+79540,2012,ccaa,17,"Rioja, La",General,Media anual,70.866
+79540,2013,ccaa,17,"Rioja, La",General,Media anual,61.177
+79540,2014,ccaa,17,"Rioja, La",General,Media anual,59.83
+79540,2015,ccaa,17,"Rioja, La",General,Media anual,60.141
+79540,2016,ccaa,17,"Rioja, La",General,Media anual,61.32
+79540,2017,ccaa,17,"Rioja, La",General,Media anual,62.569
+79540,2018,ccaa,17,"Rioja, La",General,Media anual,65.648
+79540,2019,ccaa,17,"Rioja, La",General,Media anual,69.17
+79540,2020,ccaa,17,"Rioja, La",General,Media anual,70.473
+79540,2021,ccaa,17,"Rioja, La",General,Media anual,72.97
+79540,2022,ccaa,17,"Rioja, La",General,Media anual,78.187
+79540,2023,ccaa,17,"Rioja, La",General,Media anual,80.385
+79540,2024,ccaa,17,"Rioja, La",General,Media anual,87.795
+79540,2025,ccaa,17,"Rioja, La",General,Media anual,100
+79540,2007,ccaa,17,"Rioja, La",General,Variación anual,10.8
+79540,2008,ccaa,17,"Rioja, La",General,Variación anual,0.6
+79540,2009,ccaa,17,"Rioja, La",General,Variación anual,-5.5
+79540,2010,ccaa,17,"Rioja, La",General,Variación anual,-3.8
+79540,2011,ccaa,17,"Rioja, La",General,Variación anual,-11
+79540,2012,ccaa,17,"Rioja, La",General,Variación anual,-14.6
+79540,2013,ccaa,17,"Rioja, La",General,Variación anual,-13.7
+79540,2014,ccaa,17,"Rioja, La",General,Variación anual,-2.2
+79540,2015,ccaa,17,"Rioja, La",General,Variación anual,0.5
+79540,2016,ccaa,17,"Rioja, La",General,Variación anual,2
+79540,2017,ccaa,17,"Rioja, La",General,Variación anual,2
+79540,2018,ccaa,17,"Rioja, La",General,Variación anual,4.9
+79540,2019,ccaa,17,"Rioja, La",General,Variación anual,5.4
+79540,2020,ccaa,17,"Rioja, La",General,Variación anual,1.9
+79540,2021,ccaa,17,"Rioja, La",General,Variación anual,3.5
+79540,2022,ccaa,17,"Rioja, La",General,Variación anual,7.1
+79540,2023,ccaa,17,"Rioja, La",General,Variación anual,2.8
+79540,2024,ccaa,17,"Rioja, La",General,Variación anual,9.2
+79540,2025,ccaa,17,"Rioja, La",General,Variación anual,13.9
+79540,2007,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,83.259
+79540,2008,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,86.545
+79540,2009,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,82.622
+79540,2010,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,78.157
+79540,2011,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,70.145
+79540,2012,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,60.621
+79540,2013,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,52.253
+79540,2014,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,50.35
+79540,2015,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,51.018
+79540,2016,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,54.102
+79540,2017,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,55.193
+79540,2018,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,59.266
+79540,2019,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,64.109
+79540,2020,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,67.825
+79540,2021,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,71.549
+79540,2022,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,76.628
+79540,2023,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,81.381
+79540,2024,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,89.715
+79540,2025,ccaa,17,"Rioja, La",Vivienda nueva,Media anual,100
+79540,2007,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,12.9
+79540,2008,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,3.9
+79540,2009,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,-4.5
+79540,2010,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,-5.4
+79540,2011,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,-10.3
+79540,2012,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,-13.6
+79540,2013,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,-13.8
+79540,2014,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,-3.6
+79540,2015,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,1.3
+79540,2016,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,6
+79540,2017,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,2
+79540,2018,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,7.4
+79540,2019,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,8.2
+79540,2020,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,5.8
+79540,2021,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,5.5
+79540,2022,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,7.1
+79540,2023,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,6.2
+79540,2024,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,10.2
+79540,2025,ccaa,17,"Rioja, La",Vivienda nueva,Variación anual,11.5
+79540,2007,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,108.76
+79540,2008,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,103.836
+79540,2009,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,96.843
+79540,2010,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,96.838
+79540,2011,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,84.91
+79540,2012,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,71.351
+79540,2013,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,61.573
+79540,2014,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,60.986
+79540,2015,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,61.219
+79540,2016,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,61.912
+79540,2017,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,63.203
+79540,2018,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,66.179
+79540,2019,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,69.563
+79540,2020,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,70.6
+79540,2021,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,72.953
+79540,2022,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,78.182
+79540,2023,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,80.056
+79540,2024,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,87.276
+79540,2025,ccaa,17,"Rioja, La",Vivienda segunda mano,Media anual,100
+79540,2007,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,7.6
+79540,2008,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,-4.5
+79540,2009,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,-6.7
+79540,2010,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,0
+79540,2011,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,-12.3
+79540,2012,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,-16
+79540,2013,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,-13.7
+79540,2014,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,-1
+79540,2015,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,0.4
+79540,2016,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,1.1
+79540,2017,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,2.1
+79540,2018,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,4.7
+79540,2019,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,5.1
+79540,2020,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,1.5
+79540,2021,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,3.3
+79540,2022,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,7.2
+79540,2023,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,2.4
+79540,2024,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,9
+79540,2025,ccaa,17,"Rioja, La",Vivienda segunda mano,Variación anual,14.6
+79540,2007,ccaa,18,Ceuta,General,Media anual,67.536
+79540,2008,ccaa,18,Ceuta,General,Media anual,68.255
+79540,2009,ccaa,18,Ceuta,General,Media anual,65.316
+79540,2010,ccaa,18,Ceuta,General,Media anual,62.832
+79540,2011,ccaa,18,Ceuta,General,Media anual,57.388
+79540,2012,ccaa,18,Ceuta,General,Media anual,50.32
+79540,2013,ccaa,18,Ceuta,General,Media anual,47.097
+79540,2014,ccaa,18,Ceuta,General,Media anual,47.245
+79540,2015,ccaa,18,Ceuta,General,Media anual,49.663
+79540,2016,ccaa,18,Ceuta,General,Media anual,52.223
+79540,2017,ccaa,18,Ceuta,General,Media anual,55.747
+79540,2018,ccaa,18,Ceuta,General,Media anual,60.473
+79540,2019,ccaa,18,Ceuta,General,Media anual,65.14
+79540,2020,ccaa,18,Ceuta,General,Media anual,68.015
+79540,2021,ccaa,18,Ceuta,General,Media anual,70.539
+79540,2022,ccaa,18,Ceuta,General,Media anual,76.599
+79540,2023,ccaa,18,Ceuta,General,Media anual,80.822
+79540,2024,ccaa,18,Ceuta,General,Media anual,88.185
+79540,2025,ccaa,18,Ceuta,General,Media anual,100
+79540,2007,ccaa,18,Ceuta,General,Variación anual,14.5
+79540,2008,ccaa,18,Ceuta,General,Variación anual,1.1
+79540,2009,ccaa,18,Ceuta,General,Variación anual,-4.3
+79540,2010,ccaa,18,Ceuta,General,Variación anual,-3.8
+79540,2011,ccaa,18,Ceuta,General,Variación anual,-8.7
+79540,2012,ccaa,18,Ceuta,General,Variación anual,-12.3
+79540,2013,ccaa,18,Ceuta,General,Variación anual,-6.4
+79540,2014,ccaa,18,Ceuta,General,Variación anual,0.3
+79540,2015,ccaa,18,Ceuta,General,Variación anual,5.1
+79540,2016,ccaa,18,Ceuta,General,Variación anual,5.2
+79540,2017,ccaa,18,Ceuta,General,Variación anual,6.7
+79540,2018,ccaa,18,Ceuta,General,Variación anual,8.5
+79540,2019,ccaa,18,Ceuta,General,Variación anual,7.7
+79540,2020,ccaa,18,Ceuta,General,Variación anual,4.4
+79540,2021,ccaa,18,Ceuta,General,Variación anual,3.7
+79540,2022,ccaa,18,Ceuta,General,Variación anual,8.6
+79540,2023,ccaa,18,Ceuta,General,Variación anual,5.5
+79540,2024,ccaa,18,Ceuta,General,Variación anual,9.1
+79540,2025,ccaa,18,Ceuta,General,Variación anual,13.4
+79540,2007,ccaa,19,Melilla,General,Media anual,66.415
+79540,2008,ccaa,19,Melilla,General,Media anual,68.496
+79540,2009,ccaa,19,Melilla,General,Media anual,69.949
+79540,2010,ccaa,19,Melilla,General,Media anual,70.29
+79540,2011,ccaa,19,Melilla,General,Media anual,63.734
+79540,2012,ccaa,19,Melilla,General,Media anual,56.185
+79540,2013,ccaa,19,Melilla,General,Media anual,49.098
+79540,2014,ccaa,19,Melilla,General,Media anual,49.318
+79540,2015,ccaa,19,Melilla,General,Media anual,51.054
+79540,2016,ccaa,19,Melilla,General,Media anual,53.78
+79540,2017,ccaa,19,Melilla,General,Media anual,56.605
+79540,2018,ccaa,19,Melilla,General,Media anual,61.015
+79540,2019,ccaa,19,Melilla,General,Media anual,64.218
+79540,2020,ccaa,19,Melilla,General,Media anual,67.107
+79540,2021,ccaa,19,Melilla,General,Media anual,71.361
+79540,2022,ccaa,19,Melilla,General,Media anual,77.334
+79540,2023,ccaa,19,Melilla,General,Media anual,81.467
+79540,2024,ccaa,19,Melilla,General,Media anual,87.995
+79540,2025,ccaa,19,Melilla,General,Media anual,100
+79540,2007,ccaa,19,Melilla,General,Variación anual,15.5
+79540,2008,ccaa,19,Melilla,General,Variación anual,3.1
+79540,2009,ccaa,19,Melilla,General,Variación anual,2.1
+79540,2010,ccaa,19,Melilla,General,Variación anual,0.5
+79540,2011,ccaa,19,Melilla,General,Variación anual,-9.3
+79540,2012,ccaa,19,Melilla,General,Variación anual,-11.8
+79540,2013,ccaa,19,Melilla,General,Variación anual,-12.6
+79540,2014,ccaa,19,Melilla,General,Variación anual,0.4
+79540,2015,ccaa,19,Melilla,General,Variación anual,3.5
+79540,2016,ccaa,19,Melilla,General,Variación anual,5.3
+79540,2017,ccaa,19,Melilla,General,Variación anual,5.3
+79540,2018,ccaa,19,Melilla,General,Variación anual,7.8
+79540,2019,ccaa,19,Melilla,General,Variación anual,5.2
+79540,2020,ccaa,19,Melilla,General,Variación anual,4.5
+79540,2021,ccaa,19,Melilla,General,Variación anual,6.3
+79540,2022,ccaa,19,Melilla,General,Variación anual,8.4
+79540,2023,ccaa,19,Melilla,General,Variación anual,5.3
+79540,2024,ccaa,19,Melilla,General,Variación anual,8
+79540,2025,ccaa,19,Melilla,General,Variación anual,13.6

@@ -1,0 +1,721 @@
+tabla,periodo,nivel,codigo,territorio,indicador,valor
+9949,2008,nacional,00,España,Renta media por hogar (con alquiler imputado),32807
+9949,2009,nacional,00,España,Renta media por hogar (con alquiler imputado),33953
+9949,2010,nacional,00,España,Renta media por hogar (con alquiler imputado),33965
+9949,2011,nacional,00,España,Renta media por hogar (con alquiler imputado),32429
+9949,2012,nacional,00,España,Renta media por hogar (con alquiler imputado),31686
+9949,2013,nacional,00,España,Renta media por hogar (con alquiler imputado),30501
+9949,2014,nacional,00,España,Renta media por hogar (con alquiler imputado),30257
+9949,2015,nacional,00,España,Renta media por hogar (con alquiler imputado),30031
+9949,2016,nacional,00,España,Renta media por hogar (con alquiler imputado),30822
+9949,2017,nacional,00,España,Renta media por hogar (con alquiler imputado),31956
+9949,2018,nacional,00,España,Renta media por hogar (con alquiler imputado),32929
+9949,2019,nacional,00,España,Renta media por hogar (con alquiler imputado),33794
+9949,2020,nacional,00,España,Renta media por hogar (con alquiler imputado),35485
+9949,2021,nacional,00,España,Renta media por hogar (con alquiler imputado),35497
+9949,2022,nacional,00,España,Renta media por hogar (con alquiler imputado),37363
+9949,2023,nacional,00,España,Renta media por hogar (con alquiler imputado),40009
+9949,2024,nacional,00,España,Renta media por hogar (con alquiler imputado),42269
+9949,2025,nacional,00,España,Renta media por hogar (con alquiler imputado),44722
+9949,2008,nacional,00,España,Renta neta media por hogar,28787
+9949,2009,nacional,00,España,Renta neta media por hogar,30045
+9949,2010,nacional,00,España,Renta neta media por hogar,29634
+9949,2011,nacional,00,España,Renta neta media por hogar,28206
+9949,2012,nacional,00,España,Renta neta media por hogar,27747
+9949,2013,nacional,00,España,Renta neta media por hogar,26775
+9949,2014,nacional,00,España,Renta neta media por hogar,26154
+9949,2015,nacional,00,España,Renta neta media por hogar,26092
+9949,2016,nacional,00,España,Renta neta media por hogar,26730
+9949,2017,nacional,00,España,Renta neta media por hogar,27558
+9949,2018,nacional,00,España,Renta neta media por hogar,28417
+9949,2019,nacional,00,España,Renta neta media por hogar,29132
+9949,2020,nacional,00,España,Renta neta media por hogar,30690
+9949,2021,nacional,00,España,Renta neta media por hogar,30552
+9949,2022,nacional,00,España,Renta neta media por hogar,32216
+9949,2023,nacional,00,España,Renta neta media por hogar,34821
+9949,2024,nacional,00,España,Renta neta media por hogar,36996
+9949,2025,nacional,00,España,Renta neta media por hogar,38994
+9949,2008,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),29319
+9949,2009,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),30012
+9949,2010,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),29807
+9949,2011,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),28135
+9949,2012,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),27799
+9949,2013,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),26122
+9949,2014,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),25321
+9949,2015,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),24826
+9949,2016,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),26098
+9949,2017,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),28158
+9949,2018,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),28524
+9949,2019,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),28331
+9949,2020,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),30613
+9949,2021,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),30526
+9949,2022,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),32687
+9949,2023,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),35056
+9949,2024,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),36319
+9949,2025,ccaa,01,Andalucía,Renta media por hogar (con alquiler imputado),38774
+9949,2008,ccaa,01,Andalucía,Renta neta media por hogar,25248
+9949,2009,ccaa,01,Andalucía,Renta neta media por hogar,26125
+9949,2010,ccaa,01,Andalucía,Renta neta media por hogar,25543
+9949,2011,ccaa,01,Andalucía,Renta neta media por hogar,23854
+9949,2012,ccaa,01,Andalucía,Renta neta media por hogar,23852
+9949,2013,ccaa,01,Andalucía,Renta neta media por hogar,22450
+9949,2014,ccaa,01,Andalucía,Renta neta media por hogar,21332
+9949,2015,ccaa,01,Andalucía,Renta neta media por hogar,20851
+9949,2016,ccaa,01,Andalucía,Renta neta media por hogar,21966
+9949,2017,ccaa,01,Andalucía,Renta neta media por hogar,23699
+9949,2018,ccaa,01,Andalucía,Renta neta media por hogar,24091
+9949,2019,ccaa,01,Andalucía,Renta neta media por hogar,23826
+9949,2020,ccaa,01,Andalucía,Renta neta media por hogar,25909
+9949,2021,ccaa,01,Andalucía,Renta neta media por hogar,25601
+9949,2022,ccaa,01,Andalucía,Renta neta media por hogar,27446
+9949,2023,ccaa,01,Andalucía,Renta neta media por hogar,29916
+9949,2024,ccaa,01,Andalucía,Renta neta media por hogar,31015
+9949,2025,ccaa,01,Andalucía,Renta neta media por hogar,33078
+9949,2008,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),33237
+9949,2009,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),35288
+9949,2010,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),34361
+9949,2011,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),33061
+9949,2012,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),33113
+9949,2013,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),32864
+9949,2014,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),33183
+9949,2015,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),33991
+9949,2016,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),32211
+9949,2017,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),33428
+9949,2018,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),33236
+9949,2019,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),34013
+9949,2020,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),36028
+9949,2021,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),36725
+9949,2022,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),38109
+9949,2023,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),39947
+9949,2024,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),42737
+9949,2025,ccaa,02,Aragón,Renta media por hogar (con alquiler imputado),45647
+9949,2008,ccaa,02,Aragón,Renta neta media por hogar,29506
+9949,2009,ccaa,02,Aragón,Renta neta media por hogar,31598
+9949,2010,ccaa,02,Aragón,Renta neta media por hogar,30166
+9949,2011,ccaa,02,Aragón,Renta neta media por hogar,29066
+9949,2012,ccaa,02,Aragón,Renta neta media por hogar,29339
+9949,2013,ccaa,02,Aragón,Renta neta media por hogar,29311
+9949,2014,ccaa,02,Aragón,Renta neta media por hogar,29120
+9949,2015,ccaa,02,Aragón,Renta neta media por hogar,30058
+9949,2016,ccaa,02,Aragón,Renta neta media por hogar,28019
+9949,2017,ccaa,02,Aragón,Renta neta media por hogar,29098
+9949,2018,ccaa,02,Aragón,Renta neta media por hogar,28886
+9949,2019,ccaa,02,Aragón,Renta neta media por hogar,29672
+9949,2020,ccaa,02,Aragón,Renta neta media por hogar,31529
+9949,2021,ccaa,02,Aragón,Renta neta media por hogar,32067
+9949,2022,ccaa,02,Aragón,Renta neta media por hogar,33181
+9949,2023,ccaa,02,Aragón,Renta neta media por hogar,35026
+9949,2024,ccaa,02,Aragón,Renta neta media por hogar,37563
+9949,2025,ccaa,02,Aragón,Renta neta media por hogar,39943
+9949,2008,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),33569
+9949,2009,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),35146
+9949,2010,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),34678
+9949,2011,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),32068
+9949,2012,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),31462
+9949,2013,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),29373
+9949,2014,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),29652
+9949,2015,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),29818
+9949,2016,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),31059
+9949,2017,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),31744
+9949,2018,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),31273
+9949,2019,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),32434
+9949,2020,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),32812
+9949,2021,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),33111
+9949,2022,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),35225
+9949,2023,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),38863
+9949,2024,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),41076
+9949,2025,ccaa,03,"Asturias, Principado de",Renta media por hogar (con alquiler imputado),42784
+9949,2008,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,29473
+9949,2009,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,30881
+9949,2010,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,30226
+9949,2011,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,27817
+9949,2012,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,27364
+9949,2013,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,25704
+9949,2014,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,25623
+9949,2015,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,25909
+9949,2016,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,27020
+9949,2017,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,27454
+9949,2018,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,27069
+9949,2019,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,27897
+9949,2020,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,28284
+9949,2021,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,28369
+9949,2022,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,30187
+9949,2023,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,33709
+9949,2024,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,35784
+9949,2025,ccaa,03,"Asturias, Principado de",Renta neta media por hogar,36869
+9949,2008,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),32021
+9949,2009,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),33791
+9949,2010,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),33160
+9949,2011,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),32200
+9949,2012,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),31427
+9949,2013,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),29516
+9949,2014,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),30270
+9949,2015,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),30743
+9949,2016,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),34751
+9949,2017,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),36144
+9949,2018,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),38258
+9949,2019,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),36511
+9949,2020,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),37417
+9949,2021,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),33883
+9949,2022,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),37224
+9949,2023,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),41774
+9949,2024,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),47347
+9949,2025,ccaa,04,"Balears, Illes",Renta media por hogar (con alquiler imputado),50487
+9949,2008,ccaa,04,"Balears, Illes",Renta neta media por hogar,28981
+9949,2009,ccaa,04,"Balears, Illes",Renta neta media por hogar,30672
+9949,2010,ccaa,04,"Balears, Illes",Renta neta media por hogar,29405
+9949,2011,ccaa,04,"Balears, Illes",Renta neta media por hogar,28590
+9949,2012,ccaa,04,"Balears, Illes",Renta neta media por hogar,28101
+9949,2013,ccaa,04,"Balears, Illes",Renta neta media por hogar,26307
+9949,2014,ccaa,04,"Balears, Illes",Renta neta media por hogar,26923
+9949,2015,ccaa,04,"Balears, Illes",Renta neta media por hogar,27284
+9949,2016,ccaa,04,"Balears, Illes",Renta neta media por hogar,30859
+9949,2017,ccaa,04,"Balears, Illes",Renta neta media por hogar,32163
+9949,2018,ccaa,04,"Balears, Illes",Renta neta media por hogar,34007
+9949,2019,ccaa,04,"Balears, Illes",Renta neta media por hogar,32179
+9949,2020,ccaa,04,"Balears, Illes",Renta neta media por hogar,33115
+9949,2021,ccaa,04,"Balears, Illes",Renta neta media por hogar,29368
+9949,2022,ccaa,04,"Balears, Illes",Renta neta media por hogar,32404
+9949,2023,ccaa,04,"Balears, Illes",Renta neta media por hogar,36904
+9949,2024,ccaa,04,"Balears, Illes",Renta neta media por hogar,42232
+9949,2025,ccaa,04,"Balears, Illes",Renta neta media por hogar,44457
+9949,2008,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),28450
+9949,2009,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),28197
+9949,2010,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),28960
+9949,2011,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),26778
+9949,2012,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),26099
+9949,2013,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),25714
+9949,2014,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),25643
+9949,2015,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),26050
+9949,2016,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),26606
+9949,2017,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),27104
+9949,2018,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),27604
+9949,2019,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),29254
+9949,2020,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),30412
+9949,2021,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),30903
+9949,2022,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),32131
+9949,2023,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),36109
+9949,2024,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),39927
+9949,2025,ccaa,05,Canarias,Renta media por hogar (con alquiler imputado),42789
+9949,2008,ccaa,05,Canarias,Renta neta media por hogar,24510
+9949,2009,ccaa,05,Canarias,Renta neta media por hogar,24300
+9949,2010,ccaa,05,Canarias,Renta neta media por hogar,24717
+9949,2011,ccaa,05,Canarias,Renta neta media por hogar,22828
+9949,2012,ccaa,05,Canarias,Renta neta media por hogar,22084
+9949,2013,ccaa,05,Canarias,Renta neta media por hogar,22037
+9949,2014,ccaa,05,Canarias,Renta neta media por hogar,21539
+9949,2015,ccaa,05,Canarias,Renta neta media por hogar,22261
+9949,2016,ccaa,05,Canarias,Renta neta media por hogar,22450
+9949,2017,ccaa,05,Canarias,Renta neta media por hogar,22790
+9949,2018,ccaa,05,Canarias,Renta neta media por hogar,23048
+9949,2019,ccaa,05,Canarias,Renta neta media por hogar,24565
+9949,2020,ccaa,05,Canarias,Renta neta media por hogar,25855
+9949,2021,ccaa,05,Canarias,Renta neta media por hogar,26392
+9949,2022,ccaa,05,Canarias,Renta neta media por hogar,27568
+9949,2023,ccaa,05,Canarias,Renta neta media por hogar,31296
+9949,2024,ccaa,05,Canarias,Renta neta media por hogar,34819
+9949,2025,ccaa,05,Canarias,Renta neta media por hogar,37023
+9949,2008,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),33514
+9949,2009,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),34981
+9949,2010,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),32742
+9949,2011,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),30819
+9949,2012,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),30038
+9949,2013,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),28210
+9949,2014,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),27904
+9949,2015,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),29264
+9949,2016,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),29964
+9949,2017,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),31617
+9949,2018,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),31499
+9949,2019,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),34027
+9949,2020,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),34920
+9949,2021,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),35141
+9949,2022,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),37617
+9949,2023,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),38466
+9949,2024,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),40417
+9949,2025,ccaa,06,Cantabria,Renta media por hogar (con alquiler imputado),43902
+9949,2008,ccaa,06,Cantabria,Renta neta media por hogar,29576
+9949,2009,ccaa,06,Cantabria,Renta neta media por hogar,31234
+9949,2010,ccaa,06,Cantabria,Renta neta media por hogar,28237
+9949,2011,ccaa,06,Cantabria,Renta neta media por hogar,26431
+9949,2012,ccaa,06,Cantabria,Renta neta media por hogar,25764
+9949,2013,ccaa,06,Cantabria,Renta neta media por hogar,24188
+9949,2014,ccaa,06,Cantabria,Renta neta media por hogar,23905
+9949,2015,ccaa,06,Cantabria,Renta neta media por hogar,25282
+9949,2016,ccaa,06,Cantabria,Renta neta media por hogar,25787
+9949,2017,ccaa,06,Cantabria,Renta neta media por hogar,27024
+9949,2018,ccaa,06,Cantabria,Renta neta media por hogar,26888
+9949,2019,ccaa,06,Cantabria,Renta neta media por hogar,29144
+9949,2020,ccaa,06,Cantabria,Renta neta media por hogar,30309
+9949,2021,ccaa,06,Cantabria,Renta neta media por hogar,30447
+9949,2022,ccaa,06,Cantabria,Renta neta media por hogar,32582
+9949,2023,ccaa,06,Cantabria,Renta neta media por hogar,33373
+9949,2024,ccaa,06,Cantabria,Renta neta media por hogar,35149
+9949,2025,ccaa,06,Cantabria,Renta neta media por hogar,38022
+9949,2008,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),30045
+9949,2009,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),31574
+9949,2010,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),31232
+9949,2011,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),30454
+9949,2012,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),29981
+9949,2013,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),29243
+9949,2014,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),28583
+9949,2015,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),28910
+9949,2016,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),29296
+9949,2017,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),30299
+9949,2018,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),31960
+9949,2019,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),31956
+9949,2020,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),33636
+9949,2021,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),33542
+9949,2022,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),35029
+9949,2023,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),36720
+9949,2024,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),38666
+9949,2025,ccaa,07,Castilla y León,Renta media por hogar (con alquiler imputado),40552
+9949,2008,ccaa,07,Castilla y León,Renta neta media por hogar,26525
+9949,2009,ccaa,07,Castilla y León,Renta neta media por hogar,27980
+9949,2010,ccaa,07,Castilla y León,Renta neta media por hogar,27248
+9949,2011,ccaa,07,Castilla y León,Renta neta media por hogar,26509
+9949,2012,ccaa,07,Castilla y León,Renta neta media por hogar,26377
+9949,2013,ccaa,07,Castilla y León,Renta neta media por hogar,25717
+9949,2014,ccaa,07,Castilla y León,Renta neta media por hogar,24587
+9949,2015,ccaa,07,Castilla y León,Renta neta media por hogar,24838
+9949,2016,ccaa,07,Castilla y León,Renta neta media por hogar,25255
+9949,2017,ccaa,07,Castilla y León,Renta neta media por hogar,26113
+9949,2018,ccaa,07,Castilla y León,Renta neta media por hogar,27665
+9949,2019,ccaa,07,Castilla y León,Renta neta media por hogar,27679
+9949,2020,ccaa,07,Castilla y León,Renta neta media por hogar,29125
+9949,2021,ccaa,07,Castilla y León,Renta neta media por hogar,28890
+9949,2022,ccaa,07,Castilla y León,Renta neta media por hogar,30212
+9949,2023,ccaa,07,Castilla y León,Renta neta media por hogar,31863
+9949,2024,ccaa,07,Castilla y León,Renta neta media por hogar,33615
+9949,2025,ccaa,07,Castilla y León,Renta neta media por hogar,35011
+9949,2008,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),28244
+9949,2009,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),29455
+9949,2010,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),30324
+9949,2011,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),28105
+9949,2012,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),26829
+9949,2013,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),25537
+9949,2014,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),25986
+9949,2015,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),25615
+9949,2016,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),26188
+9949,2017,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),27055
+9949,2018,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),28258
+9949,2019,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),28904
+9949,2020,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),30987
+9949,2021,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),30585
+9949,2022,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),32617
+9949,2023,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),34624
+9949,2024,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),35771
+9949,2025,ccaa,08,Castilla - La Mancha,Renta media por hogar (con alquiler imputado),38527
+9949,2008,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,24974
+9949,2009,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,26388
+9949,2010,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,26717
+9949,2011,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,24318
+9949,2012,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,23515
+9949,2013,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,22256
+9949,2014,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,22271
+9949,2015,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,21939
+9949,2016,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,22473
+9949,2017,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,23159
+9949,2018,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,24401
+9949,2019,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,24853
+9949,2020,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,26722
+9949,2021,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,26060
+9949,2022,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,27864
+9949,2023,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,29965
+9949,2024,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,31001
+9949,2025,ccaa,08,Castilla - La Mancha,Renta neta media por hogar,33499
+9949,2008,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),36536
+9949,2009,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),36933
+9949,2010,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),37591
+9949,2011,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),35207
+9949,2012,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),34708
+9949,2013,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),34084
+9949,2014,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),34500
+9949,2015,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),34472
+9949,2016,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),35396
+9949,2017,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),35782
+9949,2018,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),37312
+9949,2019,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),37865
+9949,2020,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),39813
+9949,2021,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),39946
+9949,2022,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),41206
+9949,2023,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),44113
+9949,2024,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),47073
+9949,2025,ccaa,09,Cataluña,Renta media por hogar (con alquiler imputado),49412
+9949,2008,ccaa,09,Cataluña,Renta neta media por hogar,32561
+9949,2009,ccaa,09,Cataluña,Renta neta media por hogar,33064
+9949,2010,ccaa,09,Cataluña,Renta neta media por hogar,33297
+9949,2011,ccaa,09,Cataluña,Renta neta media por hogar,31201
+9949,2012,ccaa,09,Cataluña,Renta neta media por hogar,30885
+9949,2013,ccaa,09,Cataluña,Renta neta media por hogar,30423
+9949,2014,ccaa,09,Cataluña,Renta neta media por hogar,30407
+9949,2015,ccaa,09,Cataluña,Renta neta media por hogar,30655
+9949,2016,ccaa,09,Cataluña,Renta neta media por hogar,31339
+9949,2017,ccaa,09,Cataluña,Renta neta media por hogar,31411
+9949,2018,ccaa,09,Cataluña,Renta neta media por hogar,32763
+9949,2019,ccaa,09,Cataluña,Renta neta media por hogar,33321
+9949,2020,ccaa,09,Cataluña,Renta neta media por hogar,35030
+9949,2021,ccaa,09,Cataluña,Renta neta media por hogar,34982
+9949,2022,ccaa,09,Cataluña,Renta neta media por hogar,36163
+9949,2023,ccaa,09,Cataluña,Renta neta media por hogar,38888
+9949,2024,ccaa,09,Cataluña,Renta neta media por hogar,41959
+9949,2025,ccaa,09,Cataluña,Renta neta media por hogar,43889
+9949,2008,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),30007
+9949,2009,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),31135
+9949,2010,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),31620
+9949,2011,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),30345
+9949,2012,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),29064
+9949,2013,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),26905
+9949,2014,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),26165
+9949,2015,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),25826
+9949,2016,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),26534
+9949,2017,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),28122
+9949,2018,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),29408
+9949,2019,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),30683
+9949,2020,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),32690
+9949,2021,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),32538
+9949,2022,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),34178
+9949,2023,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),36542
+9949,2024,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),38340
+9949,2025,ccaa,10,Comunitat Valenciana,Renta media por hogar (con alquiler imputado),40351
+9949,2008,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,25802
+9949,2009,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,27100
+9949,2010,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,27057
+9949,2011,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,26012
+9949,2012,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,25122
+9949,2013,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,23189
+9949,2014,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,22392
+9949,2015,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,22132
+9949,2016,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,22744
+9949,2017,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,24034
+9949,2018,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,25207
+9949,2019,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,26176
+9949,2020,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,27948
+9949,2021,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,27603
+9949,2022,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,29026
+9949,2023,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,31324
+9949,2024,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,33031
+9949,2025,ccaa,10,Comunitat Valenciana,Renta neta media por hogar,34682
+9949,2008,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),24852
+9949,2009,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),27130
+9949,2010,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),26844
+9949,2011,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),25932
+9949,2012,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),24154
+9949,2013,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),24497
+9949,2014,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),23056
+9949,2015,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),24846
+9949,2016,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),25425
+9949,2017,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),24375
+9949,2018,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),24933
+9949,2019,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),25666
+9949,2020,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),26461
+9949,2021,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),27506
+9949,2022,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),29030
+9949,2023,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),31600
+9949,2024,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),34012
+9949,2025,ccaa,11,Extremadura,Renta media por hogar (con alquiler imputado),35423
+9949,2008,ccaa,11,Extremadura,Renta neta media por hogar,21756
+9949,2009,ccaa,11,Extremadura,Renta neta media por hogar,24054
+9949,2010,ccaa,11,Extremadura,Renta neta media por hogar,23349
+9949,2011,ccaa,11,Extremadura,Renta neta media por hogar,22487
+9949,2012,ccaa,11,Extremadura,Renta neta media por hogar,20895
+9949,2013,ccaa,11,Extremadura,Renta neta media por hogar,21078
+9949,2014,ccaa,11,Extremadura,Renta neta media por hogar,19364
+9949,2015,ccaa,11,Extremadura,Renta neta media por hogar,21092
+9949,2016,ccaa,11,Extremadura,Renta neta media por hogar,21671
+9949,2017,ccaa,11,Extremadura,Renta neta media por hogar,20395
+9949,2018,ccaa,11,Extremadura,Renta neta media por hogar,21006
+9949,2019,ccaa,11,Extremadura,Renta neta media por hogar,21611
+9949,2020,ccaa,11,Extremadura,Renta neta media por hogar,22250
+9949,2021,ccaa,11,Extremadura,Renta neta media por hogar,22947
+9949,2022,ccaa,11,Extremadura,Renta neta media por hogar,24326
+9949,2023,ccaa,11,Extremadura,Renta neta media por hogar,27051
+9949,2024,ccaa,11,Extremadura,Renta neta media por hogar,29341
+9949,2025,ccaa,11,Extremadura,Renta neta media por hogar,30519
+9949,2008,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),29859
+9949,2009,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),30930
+9949,2010,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),32284
+9949,2011,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),31455
+9949,2012,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),30538
+9949,2013,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),29607
+9949,2014,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),30147
+9949,2015,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),29621
+9949,2016,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),30115
+9949,2017,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),30869
+9949,2018,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),32156
+9949,2019,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),32208
+9949,2020,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),32664
+9949,2021,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),32563
+9949,2022,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),34589
+9949,2023,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),36338
+9949,2024,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),40068
+9949,2025,ccaa,12,Galicia,Renta media por hogar (con alquiler imputado),42478
+9949,2008,ccaa,12,Galicia,Renta neta media por hogar,25859
+9949,2009,ccaa,12,Galicia,Renta neta media por hogar,27029
+9949,2010,ccaa,12,Galicia,Renta neta media por hogar,27986
+9949,2011,ccaa,12,Galicia,Renta neta media por hogar,27294
+9949,2012,ccaa,12,Galicia,Renta neta media por hogar,26648
+9949,2013,ccaa,12,Galicia,Renta neta media por hogar,25939
+9949,2014,ccaa,12,Galicia,Renta neta media por hogar,26001
+9949,2015,ccaa,12,Galicia,Renta neta media por hogar,25614
+9949,2016,ccaa,12,Galicia,Renta neta media por hogar,25980
+9949,2017,ccaa,12,Galicia,Renta neta media por hogar,26533
+9949,2018,ccaa,12,Galicia,Renta neta media por hogar,27658
+9949,2019,ccaa,12,Galicia,Renta neta media por hogar,27541
+9949,2020,ccaa,12,Galicia,Renta neta media por hogar,27862
+9949,2021,ccaa,12,Galicia,Renta neta media por hogar,27698
+9949,2022,ccaa,12,Galicia,Renta neta media por hogar,29616
+9949,2023,ccaa,12,Galicia,Renta neta media por hogar,31301
+9949,2024,ccaa,12,Galicia,Renta neta media por hogar,34892
+9949,2025,ccaa,12,Galicia,Renta neta media por hogar,36925
+9949,2008,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),38484
+9949,2009,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),40861
+9949,2010,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),40249
+9949,2011,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),39337
+9949,2012,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),38241
+9949,2013,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),36653
+9949,2014,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),36190
+9949,2015,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),35374
+9949,2016,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),35577
+9949,2017,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),37161
+9949,2018,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),38076
+9949,2019,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),40953
+9949,2020,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),42444
+9949,2021,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),43146
+9949,2022,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),45525
+9949,2023,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),48603
+9949,2024,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),50565
+9949,2025,ccaa,13,"Madrid, Comunidad de",Renta media por hogar (con alquiler imputado),53625
+9949,2008,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,33889
+9949,2009,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,36401
+9949,2010,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,35452
+9949,2011,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,34529
+9949,2012,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,33917
+9949,2013,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,32632
+9949,2014,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,31587
+9949,2015,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,31243
+9949,2016,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,31370
+9949,2017,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,32451
+9949,2018,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,33055
+9949,2019,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,35587
+9949,2020,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,37051
+9949,2021,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,37687
+9949,2022,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,39856
+9949,2023,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,42926
+9949,2024,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,44889
+9949,2025,ccaa,13,"Madrid, Comunidad de",Renta neta media por hogar,47375
+9949,2008,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),30714
+9949,2009,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),30196
+9949,2010,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),29238
+9949,2011,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),27703
+9949,2012,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),27435
+9949,2013,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),26457
+9949,2014,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),25129
+9949,2015,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),25409
+9949,2016,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),26364
+9949,2017,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),27905
+9949,2018,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),29147
+9949,2019,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),29039
+9949,2020,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),31753
+9949,2021,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),31658
+9949,2022,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),33747
+9949,2023,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),35547
+9949,2024,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),37803
+9949,2025,ccaa,14,"Murcia, Región de",Renta media por hogar (con alquiler imputado),39441
+9949,2008,ccaa,14,"Murcia, Región de",Renta neta media por hogar,26995
+9949,2009,ccaa,14,"Murcia, Región de",Renta neta media por hogar,26757
+9949,2010,ccaa,14,"Murcia, Región de",Renta neta media por hogar,25446
+9949,2011,ccaa,14,"Murcia, Región de",Renta neta media por hogar,23990
+9949,2012,ccaa,14,"Murcia, Región de",Renta neta media por hogar,23901
+9949,2013,ccaa,14,"Murcia, Región de",Renta neta media por hogar,23011
+9949,2014,ccaa,14,"Murcia, Región de",Renta neta media por hogar,21269
+9949,2015,ccaa,14,"Murcia, Región de",Renta neta media por hogar,21529
+9949,2016,ccaa,14,"Murcia, Región de",Renta neta media por hogar,22425
+9949,2017,ccaa,14,"Murcia, Región de",Renta neta media por hogar,23574
+9949,2018,ccaa,14,"Murcia, Región de",Renta neta media por hogar,24801
+9949,2019,ccaa,14,"Murcia, Región de",Renta neta media por hogar,24448
+9949,2020,ccaa,14,"Murcia, Región de",Renta neta media por hogar,26925
+9949,2021,ccaa,14,"Murcia, Región de",Renta neta media por hogar,27027
+9949,2022,ccaa,14,"Murcia, Región de",Renta neta media por hogar,28741
+9949,2023,ccaa,14,"Murcia, Región de",Renta neta media por hogar,30509
+9949,2024,ccaa,14,"Murcia, Región de",Renta neta media por hogar,32764
+9949,2025,ccaa,14,"Murcia, Región de",Renta neta media por hogar,34155
+9949,2008,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),39055
+9949,2009,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),41348
+9949,2010,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),41612
+9949,2011,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),41464
+9949,2012,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),39777
+9949,2013,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),38334
+9949,2014,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),37147
+9949,2015,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),37019
+9949,2016,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),37514
+9949,2017,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),37931
+9949,2018,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),38091
+9949,2019,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),39204
+9949,2020,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),42536
+9949,2021,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),43020
+9949,2022,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),44834
+9949,2023,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),46429
+9949,2024,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),48811
+9949,2025,ccaa,15,"Navarra, Comunidad Foral de",Renta media por hogar (con alquiler imputado),52165
+9949,2008,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,35370
+9949,2009,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,37644
+9949,2010,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,37433
+9949,2011,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,37221
+9949,2012,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,35783
+9949,2013,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,34320
+9949,2014,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,33047
+9949,2015,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,32979
+9949,2016,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,33167
+9949,2017,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,33431
+9949,2018,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,33556
+9949,2019,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,34612
+9949,2020,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,37728
+9949,2021,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,38086
+9949,2022,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,39661
+9949,2023,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,41187
+9949,2024,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,43524
+9949,2025,ccaa,15,"Navarra, Comunidad Foral de",Renta neta media por hogar,46136
+9949,2008,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),40865
+9949,2009,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),42250
+9949,2010,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),41268
+9949,2011,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),39655
+9949,2012,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),38817
+9949,2013,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),39050
+9949,2014,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),39296
+9949,2015,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),37727
+9949,2016,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),38960
+9949,2017,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),39578
+9949,2018,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),40455
+9949,2019,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),41986
+9949,2020,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),43014
+9949,2021,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),42581
+9949,2022,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),44538
+9949,2023,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),48626
+9949,2024,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),50658
+9949,2025,ccaa,16,País Vasco,Renta media por hogar (con alquiler imputado),53017
+9949,2008,ccaa,16,País Vasco,Renta neta media por hogar,36110
+9949,2009,ccaa,16,País Vasco,Renta neta media por hogar,37707
+9949,2010,ccaa,16,País Vasco,Renta neta media por hogar,36211
+9949,2011,ccaa,16,País Vasco,Renta neta media por hogar,34676
+9949,2012,ccaa,16,País Vasco,Renta neta media por hogar,33891
+9949,2013,ccaa,16,País Vasco,Renta neta media por hogar,34487
+9949,2014,ccaa,16,País Vasco,Renta neta media por hogar,34240
+9949,2015,ccaa,16,País Vasco,Renta neta media por hogar,33053
+9949,2016,ccaa,16,País Vasco,Renta neta media por hogar,34054
+9949,2017,ccaa,16,País Vasco,Renta neta media por hogar,34203
+9949,2018,ccaa,16,País Vasco,Renta neta media por hogar,35049
+9949,2019,ccaa,16,País Vasco,Renta neta media por hogar,36399
+9949,2020,ccaa,16,País Vasco,Renta neta media por hogar,37598
+9949,2021,ccaa,16,País Vasco,Renta neta media por hogar,36887
+9949,2022,ccaa,16,País Vasco,Renta neta media por hogar,38712
+9949,2023,ccaa,16,País Vasco,Renta neta media por hogar,42760
+9949,2024,ccaa,16,País Vasco,Renta neta media por hogar,44698
+9949,2025,ccaa,16,País Vasco,Renta neta media por hogar,46537
+9949,2008,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),31318
+9949,2009,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),32591
+9949,2010,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),31218
+9949,2011,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),30193
+9949,2012,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),30476
+9949,2013,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),29386
+9949,2014,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),30787
+9949,2015,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),30449
+9949,2016,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),31485
+9949,2017,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),32911
+9949,2018,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),32849
+9949,2019,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),34545
+9949,2020,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),36558
+9949,2021,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),35176
+9949,2022,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),36853
+9949,2023,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),38280
+9949,2024,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),39459
+9949,2025,ccaa,17,"Rioja, La",Renta media por hogar (con alquiler imputado),42513
+9949,2008,ccaa,17,"Rioja, La",Renta neta media por hogar,27835
+9949,2009,ccaa,17,"Rioja, La",Renta neta media por hogar,29029
+9949,2010,ccaa,17,"Rioja, La",Renta neta media por hogar,27104
+9949,2011,ccaa,17,"Rioja, La",Renta neta media por hogar,26238
+9949,2012,ccaa,17,"Rioja, La",Renta neta media por hogar,26766
+9949,2013,ccaa,17,"Rioja, La",Renta neta media por hogar,25643
+9949,2014,ccaa,17,"Rioja, La",Renta neta media por hogar,26666
+9949,2015,ccaa,17,"Rioja, La",Renta neta media por hogar,26604
+9949,2016,ccaa,17,"Rioja, La",Renta neta media por hogar,27599
+9949,2017,ccaa,17,"Rioja, La",Renta neta media por hogar,28775
+9949,2018,ccaa,17,"Rioja, La",Renta neta media por hogar,28549
+9949,2019,ccaa,17,"Rioja, La",Renta neta media por hogar,30162
+9949,2020,ccaa,17,"Rioja, La",Renta neta media por hogar,32096
+9949,2021,ccaa,17,"Rioja, La",Renta neta media por hogar,30598
+9949,2022,ccaa,17,"Rioja, La",Renta neta media por hogar,31874
+9949,2023,ccaa,17,"Rioja, La",Renta neta media por hogar,33245
+9949,2024,ccaa,17,"Rioja, La",Renta neta media por hogar,34295
+9949,2025,ccaa,17,"Rioja, La",Renta neta media por hogar,36828
+9949,2008,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),34131
+9949,2009,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),36893
+9949,2010,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),38254
+9949,2011,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),41195
+9949,2012,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),37429
+9949,2013,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),35967
+9949,2014,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),35140
+9949,2015,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),32817
+9949,2016,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),34922
+9949,2017,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),33619
+9949,2018,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),33787
+9949,2019,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),35713
+9949,2020,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),34065
+9949,2021,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),36855
+9949,2022,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),41951
+9949,2023,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),46236
+9949,2024,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),48506
+9949,2025,ccaa,18,Ceuta,Renta media por hogar (con alquiler imputado),48480
+9949,2008,ccaa,18,Ceuta,Renta neta media por hogar,29776
+9949,2009,ccaa,18,Ceuta,Renta neta media por hogar,31524
+9949,2010,ccaa,18,Ceuta,Renta neta media por hogar,33477
+9949,2011,ccaa,18,Ceuta,Renta neta media por hogar,36544
+9949,2012,ccaa,18,Ceuta,Renta neta media por hogar,32763
+9949,2013,ccaa,18,Ceuta,Renta neta media por hogar,31453
+9949,2014,ccaa,18,Ceuta,Renta neta media por hogar,30336
+9949,2015,ccaa,18,Ceuta,Renta neta media por hogar,28280
+9949,2016,ccaa,18,Ceuta,Renta neta media por hogar,30180
+9949,2017,ccaa,18,Ceuta,Renta neta media por hogar,29117
+9949,2018,ccaa,18,Ceuta,Renta neta media por hogar,28700
+9949,2019,ccaa,18,Ceuta,Renta neta media por hogar,30432
+9949,2020,ccaa,18,Ceuta,Renta neta media por hogar,28824
+9949,2021,ccaa,18,Ceuta,Renta neta media por hogar,31494
+9949,2022,ccaa,18,Ceuta,Renta neta media por hogar,36662
+9949,2023,ccaa,18,Ceuta,Renta neta media por hogar,40621
+9949,2024,ccaa,18,Ceuta,Renta neta media por hogar,42801
+9949,2025,ccaa,18,Ceuta,Renta neta media por hogar,42555
+9949,2008,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),38099
+9949,2009,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),38928
+9949,2010,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),41844
+9949,2011,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),40890
+9949,2012,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),42857
+9949,2013,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),40199
+9949,2014,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),40151
+9949,2015,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),35708
+9949,2016,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),40326
+9949,2017,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),38920
+9949,2018,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),46566
+9949,2019,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),42197
+9949,2020,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),42468
+9949,2021,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),40735
+9949,2022,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),43242
+9949,2023,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),45251
+9949,2024,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),45522
+9949,2025,ccaa,19,Melilla,Renta media por hogar (con alquiler imputado),46441
+9949,2008,ccaa,19,Melilla,Renta neta media por hogar,33986
+9949,2009,ccaa,19,Melilla,Renta neta media por hogar,34760
+9949,2010,ccaa,19,Melilla,Renta neta media por hogar,37349
+9949,2011,ccaa,19,Melilla,Renta neta media por hogar,36711
+9949,2012,ccaa,19,Melilla,Renta neta media por hogar,39173
+9949,2013,ccaa,19,Melilla,Renta neta media por hogar,36196
+9949,2014,ccaa,19,Melilla,Renta neta media por hogar,35741
+9949,2015,ccaa,19,Melilla,Renta neta media por hogar,31526
+9949,2016,ccaa,19,Melilla,Renta neta media por hogar,35808
+9949,2017,ccaa,19,Melilla,Renta neta media por hogar,34089
+9949,2018,ccaa,19,Melilla,Renta neta media por hogar,41714
+9949,2019,ccaa,19,Melilla,Renta neta media por hogar,37552
+9949,2020,ccaa,19,Melilla,Renta neta media por hogar,37138
+9949,2021,ccaa,19,Melilla,Renta neta media por hogar,36038
+9949,2022,ccaa,19,Melilla,Renta neta media por hogar,38388
+9949,2023,ccaa,19,Melilla,Renta neta media por hogar,39727
+9949,2024,ccaa,19,Melilla,Renta neta media por hogar,39855
+9949,2025,ccaa,19,Melilla,Renta neta media por hogar,40711

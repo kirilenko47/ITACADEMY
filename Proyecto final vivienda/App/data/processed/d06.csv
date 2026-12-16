@@ -1,0 +1,51 @@
+tabla,periodo,nivel,codigo,territorio,bandera,valor
+yth_demo_030,2002,agregado,EU27_2020,Unión Europea (27 países),,26.5
+yth_demo_030,2003,agregado,EU27_2020,Unión Europea (27 países),,26.3
+yth_demo_030,2004,agregado,EU27_2020,Unión Europea (27 países),,26.7
+yth_demo_030,2005,agregado,EU27_2020,Unión Europea (27 países),,26.7
+yth_demo_030,2006,agregado,EU27_2020,Unión Europea (27 países),,26.8
+yth_demo_030,2007,agregado,EU27_2020,Unión Europea (27 países),,26.7
+yth_demo_030,2008,agregado,EU27_2020,Unión Europea (27 países),,26.7
+yth_demo_030,2009,agregado,EU27_2020,Unión Europea (27 países),,26.5
+yth_demo_030,2010,agregado,EU27_2020,Unión Europea (27 países),,26.5
+yth_demo_030,2011,agregado,EU27_2020,Unión Europea (27 países),,26.5
+yth_demo_030,2012,agregado,EU27_2020,Unión Europea (27 países),,26.5
+yth_demo_030,2013,agregado,EU27_2020,Unión Europea (27 países),,26.4
+yth_demo_030,2014,agregado,EU27_2020,Unión Europea (27 países),,26.5
+yth_demo_030,2015,agregado,EU27_2020,Unión Europea (27 países),,26.4
+yth_demo_030,2016,agregado,EU27_2020,Unión Europea (27 países),,26.4
+yth_demo_030,2017,agregado,EU27_2020,Unión Europea (27 países),,26.3
+yth_demo_030,2018,agregado,EU27_2020,Unión Europea (27 países),,26.3
+yth_demo_030,2019,agregado,EU27_2020,Unión Europea (27 países),,26.1
+yth_demo_030,2020,agregado,EU27_2020,Unión Europea (27 países),,26.4
+yth_demo_030,2021,agregado,EU27_2020,Unión Europea (27 países),b,26.6
+yth_demo_030,2022,agregado,EU27_2020,Unión Europea (27 países),,26.4
+yth_demo_030,2023,agregado,EU27_2020,Unión Europea (27 países),,26.4
+yth_demo_030,2024,agregado,EU27_2020,Unión Europea (27 países),,26.2
+yth_demo_030,2025,agregado,EU27_2020,Unión Europea (27 países),,26.3
+yth_demo_030,2000,pais,ES,España,,29.4
+yth_demo_030,2001,pais,ES,España,,29.4
+yth_demo_030,2002,pais,ES,España,,29.3
+yth_demo_030,2003,pais,ES,España,,29.1
+yth_demo_030,2004,pais,ES,España,,29
+yth_demo_030,2005,pais,ES,España,b,28.6
+yth_demo_030,2006,pais,ES,España,,28.7
+yth_demo_030,2007,pais,ES,España,,28.4
+yth_demo_030,2008,pais,ES,España,,28.4
+yth_demo_030,2009,pais,ES,España,,28.3
+yth_demo_030,2010,pais,ES,España,,28.4
+yth_demo_030,2011,pais,ES,España,,28.5
+yth_demo_030,2012,pais,ES,España,,28.7
+yth_demo_030,2013,pais,ES,España,,28.9
+yth_demo_030,2014,pais,ES,España,,29.1
+yth_demo_030,2015,pais,ES,España,,29
+yth_demo_030,2016,pais,ES,España,,29.4
+yth_demo_030,2017,pais,ES,España,,29.3
+yth_demo_030,2018,pais,ES,España,,29.5
+yth_demo_030,2019,pais,ES,España,,29.5
+yth_demo_030,2020,pais,ES,España,,29.8
+yth_demo_030,2021,pais,ES,España,b,30.2
+yth_demo_030,2022,pais,ES,España,,30.5
+yth_demo_030,2023,pais,ES,España,,30.4
+yth_demo_030,2024,pais,ES,España,,30
+yth_demo_030,2025,pais,ES,España,,30.2

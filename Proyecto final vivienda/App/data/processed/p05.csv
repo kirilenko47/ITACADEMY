@@ -1,0 +1,231 @@
+tabla,periodo,nivel,codigo,territorio,metodo,valor
+p05,2015T1,nacional,00,España,Aritmético,84.6
+p05,2015T2,nacional,00,España,Aritmético,85.5
+p05,2015T3,nacional,00,España,Aritmético,86.6
+p05,2015T4,nacional,00,España,Aritmético,86.7
+p05,2016T1,nacional,00,España,Aritmético,85.9
+p05,2016T2,nacional,00,España,Aritmético,88.8
+p05,2016T3,nacional,00,España,Aritmético,87.6
+p05,2016T4,nacional,00,España,Aritmético,89.3
+p05,2017T1,nacional,00,España,Aritmético,91.2
+p05,2017T2,nacional,00,España,Aritmético,91.3
+p05,2017T3,nacional,00,España,Aritmético,92.8
+p05,2017T4,nacional,00,España,Aritmético,95
+p05,2018T1,nacional,00,España,Aritmético,97.7
+p05,2018T2,nacional,00,España,Aritmético,99.6
+p05,2018T3,nacional,00,España,Aritmético,99.8
+p05,2018T4,nacional,00,España,Aritmético,99.9
+p05,2019T1,nacional,00,España,Aritmético,104.4
+p05,2019T2,nacional,00,España,Aritmético,105.8
+p05,2019T3,nacional,00,España,Aritmético,105.5
+p05,2019T4,nacional,00,España,Aritmético,105.5
+p05,2020T1,nacional,00,España,Aritmético,109.5
+p05,2020T2,nacional,00,España,Aritmético,108.2
+p05,2020T3,nacional,00,España,Aritmético,107
+p05,2020T4,nacional,00,España,Aritmético,108
+p05,2021T1,nacional,00,España,Aritmético,110.1
+p05,2021T2,nacional,00,España,Aritmético,112.1
+p05,2021T3,nacional,00,España,Aritmético,115.6
+p05,2021T4,nacional,00,España,Aritmético,115.2
+p05,2022T1,nacional,00,España,Aritmético,119.7
+p05,2022T2,nacional,00,España,Aritmético,121.9
+p05,2022T3,nacional,00,España,Aritmético,124.1
+p05,2022T4,nacional,00,España,Aritmético,124
+p05,2023T1,nacional,00,España,Aritmético,121.8
+p05,2023T2,nacional,00,España,Aritmético,128.3
+p05,2023T3,nacional,00,España,Aritmético,130.2
+p05,2023T4,nacional,00,España,Aritmético,128.5
+p05,2024T1,nacional,00,España,Aritmético,133.9
+p05,2024T2,nacional,00,España,Aritmético,139
+p05,2024T3,nacional,00,España,Aritmético,144.9
+p05,2024T4,nacional,00,España,Aritmético,144.8
+p05,2025T1,nacional,00,España,Aritmético,155.2
+p05,2025T2,nacional,00,España,Aritmético,160.9
+p05,2025T3,nacional,00,España,Aritmético,169.3
+p05,2025T4,nacional,00,España,Aritmético,172.2
+p05,2026T1,nacional,00,España,Aritmético,182.9
+p05,2026T2,nacional,00,España,Aritmético,187.6
+p05,2015T1,nacional,00,España,Aritmético suavizado,84
+p05,2015T2,nacional,00,España,Aritmético suavizado,85
+p05,2015T3,nacional,00,España,Aritmético suavizado,86
+p05,2015T4,nacional,00,España,Aritmético suavizado,86.8
+p05,2016T1,nacional,00,España,Aritmético suavizado,87.3
+p05,2016T2,nacional,00,España,Aritmético suavizado,87.8
+p05,2016T3,nacional,00,España,Aritmético suavizado,88.7
+p05,2016T4,nacional,00,España,Aritmético suavizado,89.8
+p05,2017T1,nacional,00,España,Aritmético suavizado,90.6
+p05,2017T2,nacional,00,España,Aritmético suavizado,92.1
+p05,2017T3,nacional,00,España,Aritmético suavizado,93.7
+p05,2017T4,nacional,00,España,Aritmético suavizado,95.4
+p05,2018T1,nacional,00,España,Aritmético suavizado,97.1
+p05,2018T2,nacional,00,España,Aritmético suavizado,98.5
+p05,2018T3,nacional,00,España,Aritmético suavizado,100.4
+p05,2018T4,nacional,00,España,Aritmético suavizado,102
+p05,2019T1,nacional,00,España,Aritmético suavizado,103.2
+p05,2019T2,nacional,00,España,Aritmético suavizado,104.4
+p05,2019T3,nacional,00,España,Aritmético suavizado,106.3
+p05,2019T4,nacional,00,España,Aritmético suavizado,107.1
+p05,2020T1,nacional,00,España,Aritmético suavizado,107.3
+p05,2020T2,nacional,00,España,Aritmético suavizado,107.8
+p05,2020T3,nacional,00,España,Aritmético suavizado,108.7
+p05,2020T4,nacional,00,España,Aritmético suavizado,109.2
+p05,2021T1,nacional,00,España,Aritmético suavizado,110.7
+p05,2021T2,nacional,00,España,Aritmético suavizado,112.4
+p05,2021T3,nacional,00,España,Aritmético suavizado,114.7
+p05,2021T4,nacional,00,España,Aritmético suavizado,117.1
+p05,2022T1,nacional,00,España,Aritmético suavizado,119.5
+p05,2022T2,nacional,00,España,Aritmético suavizado,121.2
+p05,2022T3,nacional,00,España,Aritmético suavizado,122.5
+p05,2022T4,nacional,00,España,Aritmético suavizado,124.2
+p05,2023T1,nacional,00,España,Aritmético suavizado,125.9
+p05,2023T2,nacional,00,España,Aritmético suavizado,126.8
+p05,2023T3,nacional,00,España,Aritmético suavizado,128.7
+p05,2023T4,nacional,00,España,Aritmético suavizado,132.2
+p05,2024T1,nacional,00,España,Aritmético suavizado,135.5
+p05,2024T2,nacional,00,España,Aritmético suavizado,138.4
+p05,2024T3,nacional,00,España,Aritmético suavizado,143.8
+p05,2024T4,nacional,00,España,Aritmético suavizado,149.2
+p05,2025T1,nacional,00,España,Aritmético suavizado,155.2
+p05,2025T2,nacional,00,España,Aritmético suavizado,160.7
+p05,2025T3,nacional,00,España,Aritmético suavizado,168.4
+p05,2025T4,nacional,00,España,Aritmético suavizado,174.9
+p05,2026T1,nacional,00,España,Aritmético suavizado,181.2
+p05,2026T2,nacional,00,España,Aritmético suavizado,187.9
+p05,2015T1,nacional,00,España,Geométrico,82.8
+p05,2015T2,nacional,00,España,Geométrico,83.7
+p05,2015T3,nacional,00,España,Geométrico,84.7
+p05,2015T4,nacional,00,España,Geométrico,84.7
+p05,2016T1,nacional,00,España,Geométrico,84
+p05,2016T2,nacional,00,España,Geométrico,86.7
+p05,2016T3,nacional,00,España,Geométrico,85.6
+p05,2016T4,nacional,00,España,Geométrico,87.2
+p05,2017T1,nacional,00,España,Geométrico,88.9
+p05,2017T2,nacional,00,España,Geométrico,89
+p05,2017T3,nacional,00,España,Geométrico,90.5
+p05,2017T4,nacional,00,España,Geométrico,92.5
+p05,2018T1,nacional,00,España,Geométrico,95.1
+p05,2018T2,nacional,00,España,Geométrico,96.9
+p05,2018T3,nacional,00,España,Geométrico,97.1
+p05,2018T4,nacional,00,España,Geométrico,97.2
+p05,2019T1,nacional,00,España,Geométrico,101.5
+p05,2019T2,nacional,00,España,Geométrico,102.9
+p05,2019T3,nacional,00,España,Geométrico,102.6
+p05,2019T4,nacional,00,España,Geométrico,102.5
+p05,2020T1,nacional,00,España,Geométrico,106.4
+p05,2020T2,nacional,00,España,Geométrico,105
+p05,2020T3,nacional,00,España,Geométrico,103.8
+p05,2020T4,nacional,00,España,Geométrico,104.8
+p05,2021T1,nacional,00,España,Geométrico,106.8
+p05,2021T2,nacional,00,España,Geométrico,108.7
+p05,2021T3,nacional,00,España,Geométrico,112.1
+p05,2021T4,nacional,00,España,Geométrico,111.6
+p05,2022T1,nacional,00,España,Geométrico,116
+p05,2022T2,nacional,00,España,Geométrico,118.1
+p05,2022T3,nacional,00,España,Geométrico,120.2
+p05,2022T4,nacional,00,España,Geométrico,120.1
+p05,2023T1,nacional,00,España,Geométrico,117.9
+p05,2023T2,nacional,00,España,Geométrico,124.2
+p05,2023T3,nacional,00,España,Geométrico,126
+p05,2023T4,nacional,00,España,Geométrico,124.3
+p05,2024T1,nacional,00,España,Geométrico,129.5
+p05,2024T2,nacional,00,España,Geométrico,134.3
+p05,2024T3,nacional,00,España,Geométrico,140
+p05,2024T4,nacional,00,España,Geométrico,139.9
+p05,2025T1,nacional,00,España,Geométrico,149.9
+p05,2025T2,nacional,00,España,Geométrico,155.5
+p05,2025T3,nacional,00,España,Geométrico,163.5
+p05,2025T4,nacional,00,España,Geométrico,166.3
+p05,2026T1,nacional,00,España,Geométrico,176.6
+p05,2026T2,nacional,00,España,Geométrico,181.1
+p05,2015T1,nacional,00,España,Geométrico suavizado,82.2
+p05,2015T2,nacional,00,España,Geométrico suavizado,83.1
+p05,2015T3,nacional,00,España,Geométrico suavizado,84.1
+p05,2015T4,nacional,00,España,Geométrico suavizado,84.9
+p05,2016T1,nacional,00,España,Geométrico suavizado,85.2
+p05,2016T2,nacional,00,España,Geométrico suavizado,85.7
+p05,2016T3,nacional,00,España,Geométrico suavizado,86.6
+p05,2016T4,nacional,00,España,Geométrico suavizado,87.6
+p05,2017T1,nacional,00,España,Geométrico suavizado,88.4
+p05,2017T2,nacional,00,España,Geométrico suavizado,89.8
+p05,2017T3,nacional,00,España,Geométrico suavizado,91.4
+p05,2017T4,nacional,00,España,Geométrico suavizado,93
+p05,2018T1,nacional,00,España,Geométrico suavizado,94.6
+p05,2018T2,nacional,00,España,Geométrico suavizado,95.9
+p05,2018T3,nacional,00,España,Geométrico suavizado,97.7
+p05,2018T4,nacional,00,España,Geométrico suavizado,99.3
+p05,2019T1,nacional,00,España,Geométrico suavizado,100.4
+p05,2019T2,nacional,00,España,Geométrico suavizado,101.5
+p05,2019T3,nacional,00,España,Geométrico suavizado,103.3
+p05,2019T4,nacional,00,España,Geométrico suavizado,104
+p05,2020T1,nacional,00,España,Geométrico suavizado,104.2
+p05,2020T2,nacional,00,España,Geométrico suavizado,104.7
+p05,2020T3,nacional,00,España,Geométrico suavizado,105.5
+p05,2020T4,nacional,00,España,Geométrico suavizado,106
+p05,2021T1,nacional,00,España,Geométrico suavizado,107.4
+p05,2021T2,nacional,00,España,Geométrico suavizado,109
+p05,2021T3,nacional,00,España,Geométrico suavizado,111.2
+p05,2021T4,nacional,00,España,Geométrico suavizado,113.5
+p05,2022T1,nacional,00,España,Geométrico suavizado,115.8
+p05,2022T2,nacional,00,España,Geométrico suavizado,117.4
+p05,2022T3,nacional,00,España,Geométrico suavizado,118.6
+p05,2022T4,nacional,00,España,Geométrico suavizado,120.3
+p05,2023T1,nacional,00,España,Geométrico suavizado,121.8
+p05,2023T2,nacional,00,España,Geométrico suavizado,122.7
+p05,2023T3,nacional,00,España,Geométrico suavizado,124.6
+p05,2023T4,nacional,00,España,Geométrico suavizado,127.9
+p05,2024T1,nacional,00,España,Geométrico suavizado,131
+p05,2024T2,nacional,00,España,Geométrico suavizado,133.8
+p05,2024T3,nacional,00,España,Geométrico suavizado,139
+p05,2024T4,nacional,00,España,Geométrico suavizado,144.1
+p05,2025T1,nacional,00,España,Geométrico suavizado,150
+p05,2025T2,nacional,00,España,Geométrico suavizado,155.3
+p05,2025T3,nacional,00,España,Geométrico suavizado,162.6
+p05,2025T4,nacional,00,España,Geométrico suavizado,168.8
+p05,2026T1,nacional,00,España,Geométrico suavizado,174.9
+p05,2026T2,nacional,00,España,Geométrico suavizado,181.4
+p05,2015T1,nacional,00,España,Media de los cuatro métodos,83.4
+p05,2015T2,nacional,00,España,Media de los cuatro métodos,84.3
+p05,2015T3,nacional,00,España,Media de los cuatro métodos,85.4
+p05,2015T4,nacional,00,España,Media de los cuatro métodos,85.8
+p05,2016T1,nacional,00,España,Media de los cuatro métodos,85.6
+p05,2016T2,nacional,00,España,Media de los cuatro métodos,87.3
+p05,2016T3,nacional,00,España,Media de los cuatro métodos,87.1
+p05,2016T4,nacional,00,España,Media de los cuatro métodos,88.5
+p05,2017T1,nacional,00,España,Media de los cuatro métodos,89.8
+p05,2017T2,nacional,00,España,Media de los cuatro métodos,90.5
+p05,2017T3,nacional,00,España,Media de los cuatro métodos,92.1
+p05,2017T4,nacional,00,España,Media de los cuatro métodos,94
+p05,2018T1,nacional,00,España,Media de los cuatro métodos,96.1
+p05,2018T2,nacional,00,España,Media de los cuatro métodos,97.7
+p05,2018T3,nacional,00,España,Media de los cuatro métodos,98.7
+p05,2018T4,nacional,00,España,Media de los cuatro métodos,99.6
+p05,2019T1,nacional,00,España,Media de los cuatro métodos,102.4
+p05,2019T2,nacional,00,España,Media de los cuatro métodos,103.6
+p05,2019T3,nacional,00,España,Media de los cuatro métodos,104.4
+p05,2019T4,nacional,00,España,Media de los cuatro métodos,104.8
+p05,2020T1,nacional,00,España,Media de los cuatro métodos,106.9
+p05,2020T2,nacional,00,España,Media de los cuatro métodos,106.4
+p05,2020T3,nacional,00,España,Media de los cuatro métodos,106.3
+p05,2020T4,nacional,00,España,Media de los cuatro métodos,107
+p05,2021T1,nacional,00,España,Media de los cuatro métodos,108.7
+p05,2021T2,nacional,00,España,Media de los cuatro métodos,110.5
+p05,2021T3,nacional,00,España,Media de los cuatro métodos,113.4
+p05,2021T4,nacional,00,España,Media de los cuatro métodos,114.3
+p05,2022T1,nacional,00,España,Media de los cuatro métodos,117.7
+p05,2022T2,nacional,00,España,Media de los cuatro métodos,119.6
+p05,2022T3,nacional,00,España,Media de los cuatro métodos,121.4
+p05,2022T4,nacional,00,España,Media de los cuatro métodos,122.1
+p05,2023T1,nacional,00,España,Media de los cuatro métodos,121.8
+p05,2023T2,nacional,00,España,Media de los cuatro métodos,125.5
+p05,2023T3,nacional,00,España,Media de los cuatro métodos,127.4
+p05,2023T4,nacional,00,España,Media de los cuatro métodos,128.2
+p05,2024T1,nacional,00,España,Media de los cuatro métodos,132.5
+p05,2024T2,nacional,00,España,Media de los cuatro métodos,136.4
+p05,2024T3,nacional,00,España,Media de los cuatro métodos,141.9
+p05,2024T4,nacional,00,España,Media de los cuatro métodos,144.5
+p05,2025T1,nacional,00,España,Media de los cuatro métodos,152.6
+p05,2025T2,nacional,00,España,Media de los cuatro métodos,158.1
+p05,2025T3,nacional,00,España,Media de los cuatro métodos,166
+p05,2025T4,nacional,00,España,Media de los cuatro métodos,170.6
+p05,2026T1,nacional,00,España,Media de los cuatro métodos,178.9
+p05,2026T2,nacional,00,España,Media de los cuatro métodos,184.5
