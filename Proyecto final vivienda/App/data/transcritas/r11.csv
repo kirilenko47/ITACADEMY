@@ -1,0 +1,4 @@
+periodo,tipo_vivienda,valor,fuente,pagina,cita
+2021,1.1 Total viviendas principales (1.11+1.12),47066972,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), fila: ""Hogares familiares 18.539.223 47.066.972"""
+2021,1.11 Viviendas principales convencionales,47059773,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), fila: ""En viviendas familiares convencionales 18.536.616 47.059.773"""
+2021,1.12 Alojamientos,7199,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), fila: ""En alojamientos 2.607 7.199"""

@@ -1,0 +1,7 @@
+periodo,tamano_hogar,valor,fuente,pagina,cita
+2021,1 persona,5001166,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), bloque ""Según número de miembros"", fila: ""Una persona sola 5.001.166 5.001.166"""
+2021,2 personas,10407498,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), bloque ""Según número de miembros"", fila: ""Dos personas 5.203.749 10.407.498"""
+2021,3 personas,11513946,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), bloque ""Según número de miembros"", fila: ""Tres personas 3.837.982 11.513.946"""
+2021,4 personas,12492864,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), bloque ""Según número de miembros"", fila: ""Cuatro personas 3.123.216 12.492.864"""
+2021,5 o más personas,7651498,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), bloque ""Según número de miembros"", fila: ""Cinco o más personas 1.373.110 7.651.498"""
+2021,Establecimiento colectivo,333826,nota_censo_2021,2,"Tabla de ""Hogares familiares y establecimientos colectivos"" (columnas Número y Personas residentes), fila: ""Establecimientos colectivos 14.066 333.826"""
