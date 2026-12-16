@@ -1,0 +1,1825 @@
+tabla,periodo,nivel,codigo,territorio,edad,umbral_pobreza,bandera,valor
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,11.6
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,11.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,11.9
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,12.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,12.2
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,12.4
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,11.7
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,11.5
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,e,11.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,,12.3
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,,10.6
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,,10.8
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,,10.5
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,,10.3
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,,9.3
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por debajo del 60 % de la renta mediana,,9.7
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,7.2
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,6.9
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,6.6
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,6.5
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,6.5
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,6.4
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,6.6
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,6.3
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,e,6.1
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,,6
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,,6.2
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,,6
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,,6
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,,5.8
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Por encima del 60 % de la renta mediana,,5.5
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,7.9
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,7.5
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,7.4
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,7.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,7.3
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,7.3
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,7.3
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,7.1
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,e,6.9
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,,7
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,,7
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,,6.9
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,,6.8
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,,6.7
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,,6.4
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),65 años o más,Total,,6.2
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,44
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,45.5
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,44.7
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,45.7
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,44.6
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,46.1
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,45.8
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,42.4
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,e,42.8
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,,44
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,,45.8
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,,44.3
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,,44.3
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,,46.7
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,,46.6
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por debajo del 60 % de la renta mediana,,47.5
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,25.6
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,23.6
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,24.5
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,23.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,22.8
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,23.2
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,23.3
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,23.7
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,e,23.2
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,,23.8
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,,24.5
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,,24.2
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,,23.7
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,,24.1
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,,25.2
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Por encima del 60 % de la renta mediana,,25
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,29.8
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,28.6
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,29.2
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,28.4
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,28
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,28.7
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,28.7
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,27.9
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,e,27.5
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,,28.1
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,,29
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,,28.5
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,,28.1
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,,29
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,,29.7
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 12 a 17 años,Total,,29.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,46.3
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,46
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,45.1
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,46.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,45.4
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,45.2
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,45.2
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,40.5
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,e,41.2
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,,43.5
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,,45.7
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,,43.1
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,,44.4
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,,47.2
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,,46.3
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por debajo del 60 % de la renta mediana,,48.7
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,26.4
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,24.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,24.6
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,24.6
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,23
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,22.6
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,23.1
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,23.5
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,e,22.9
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,,22.4
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,,23.5
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,,23.7
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,,23.4
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,,23.4
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,,24.6
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Por encima del 60 % de la renta mediana,,24.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,31
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,29
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,29.5
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,29.7
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,28.3
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,28
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,28.5
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,27.5
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,e,27.1
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,,27
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,,28.5
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,,27.9
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,,28
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,,28.7
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,,29.3
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 19 años,Total,,30.1
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,45.7
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,44.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,43.8
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,44.6
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,44.8
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,44.8
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,44.3
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,39.8
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,e,40.3
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,,42.9
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,,43.9
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,,41.6
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,,42.8
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,,45.6
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,,44.4
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por debajo del 60 % de la renta mediana,,46.4
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,27.2
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,25.4
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,26
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,25.8
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,24.5
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,24.5
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,24.5
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,24.7
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,e,23.8
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,,23.4
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,,24.1
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,,24
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,,23.3
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,,23.7
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,,24.6
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Por encima del 60 % de la renta mediana,,24.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,31.3
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,29.6
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,30.2
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,30.1
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,29.3
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,29.3
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,29.3
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,28.2
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,e,27.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,,27.7
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,,28.6
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,,27.9
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,,27.5
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,,28.4
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,,28.7
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 24 años,Total,,29.4
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,44
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,42.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,41.8
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,42.7
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,42.4
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,41.8
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,42.1
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,38.7
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,e,38.3
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,,40.9
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,,41.9
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,,40.2
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,,41.1
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,,43.4
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,,42.4
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por debajo del 60 % de la renta mediana,,44.2
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,25.2
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,24.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,24.2
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,24.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,23.4
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,23.6
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,23
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,23.4
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,e,22.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,,22.2
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,,23
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,,23
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,,22.2
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,,22
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,,22.8
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Por encima del 60 % de la renta mediana,,22.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,28.9
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,27.8
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,27.9
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,28.1
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,27.5
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,27.6
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,27.3
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,26.7
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,e,25.9
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,,25.9
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,,26.9
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,,26.4
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,,25.8
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,,26
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,,26.5
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 15 a 29 años,Total,,26.9
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,46.3
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,46.8
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,44.8
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,47.1
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,45.6
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,45.3
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,45.5
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,41
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,e,40.7
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,,43.9
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,,45.3
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,,42.8
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,,44.3
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,,45.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,,47
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por debajo del 60 % de la renta mediana,,48.6
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,26.4
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,24.3
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,25.1
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,24.7
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,23.5
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,22.2
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,23.1
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,23.3
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,e,22.8
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,,22.3
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,,23.2
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,,23.3
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,,23.2
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,,23.1
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,,24.6
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Por encima del 60 % de la renta mediana,,24.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,31
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,29.3
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,29.7
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,29.9
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,28.6
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,27.7
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,28.5
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,27.5
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,e,26.8
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,,27
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,,28.1
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,,27.6
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,,27.8
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,,28.1
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,,29.5
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 19 años,Total,,30
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,45.6
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,44.4
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,43.5
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,44.8
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,44.8
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,44.8
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,44.3
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,39.9
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,e,40
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,,43
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,,43.5
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,,41.3
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,,42.6
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,,44.7
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,,44.4
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por debajo del 60 % de la renta mediana,,46
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,27.3
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,25.6
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,26.4
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,26
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,24.9
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,24.5
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,24.6
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,24.8
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,e,23.9
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,,23.5
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,,24
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,,23.9
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,,23.2
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,,23.6
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,,24.5
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Por encima del 60 % de la renta mediana,,24.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,31.3
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,29.8
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,30.3
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,30.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,29.6
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,29.3
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,29.4
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,28.2
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,e,27.5
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,,27.8
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,,28.5
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,,27.8
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,,27.4
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,,28.1
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,,28.7
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 24 años,Total,,29.3
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,43.8
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,42.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,41.5
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,42.7
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,42.2
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,41.6
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,41.9
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,38.8
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,e,38
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,,40.9
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,,41.5
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,,39.9
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,,40.7
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,,42.6
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,,42.3
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por debajo del 60 % de la renta mediana,,43.7
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,25.2
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,24.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,24.3
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,24.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,23.5
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,23.6
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,23
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,23.4
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,e,22.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,,22.1
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,,22.9
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,,22.8
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,,22
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,,21.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,,22.7
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Por encima del 60 % de la renta mediana,,22.7
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,28.8
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,27.9
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,27.8
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,28.1
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,27.6
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,27.4
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,27.2
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,26.6
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,e,25.7
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,,25.9
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,,26.7
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,,26.2
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,,25.5
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,,25.6
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,,26.3
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 16 a 29 años,Total,,26.6
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,34.1
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,32.8
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,32.4
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,32.7
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,33
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,32.3
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,32.2
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,30.3
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,e,30.1
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,,30.5
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,,31.1
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,,30.4
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,,30.4
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,,31.9
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,,30.9
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por debajo del 60 % de la renta mediana,,32
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,17.7
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,16.9
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,16.9
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,17
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,16.5
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,16.6
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,16.2
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,16.4
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,e,15.9
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,,15.9
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,,16.1
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,,16
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,,15.5
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,,15.4
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,,15.7
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Por encima del 60 % de la renta mediana,,15.6
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,20.2
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,19.5
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,19.4
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,19.6
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,19.4
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,19.3
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,19
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,18.7
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,e,18.2
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,,18.2
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,,18.5
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,,18.3
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,,17.8
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,,17.9
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,,18
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 18 a 64 años,Total,,18.1
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,45.1
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,42.5
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,42.5
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,43
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,44.2
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,44.4
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,43.3
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,39
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,e,39.4
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,,42.3
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,,42.1
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,,40
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,,41
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,,43.7
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,,42.2
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por debajo del 60 % de la renta mediana,,43.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,27.9
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,26.6
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,27.3
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,27
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,26
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,26.4
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,25.9
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,25.9
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,e,24.8
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,,24.5
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,,24.7
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,,24.4
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,,23.3
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,,24
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,,24.5
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Por encima del 60 % de la renta mediana,,24.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,31.5
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,30.1
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,30.7
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,30.6
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,30.4
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,30.6
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,30.1
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,28.8
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,e,28.1
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,,28.5
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,,28.8
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,,27.9
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,,27
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,,28
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,,28.1
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 20 a 24 años,Total,,28.7
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,42.6
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,40.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,40
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,40.8
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,40.8
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,39.9
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,40.3
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,37.7
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,e,36.7
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,,39.5
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,,39.8
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,,38.6
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,,38.9
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,,40.9
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,,39.9
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por debajo del 60 % de la renta mediana,,41.3
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,24.7
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,24.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,24
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,24.1
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,23.6
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,24.1
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,23
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,23.4
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,e,22.5
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,,22.1
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,,22.7
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,,22.6
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,,21.6
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,,21.3
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,,21.9
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Por encima del 60 % de la renta mediana,,21.9
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,27.9
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,27.3
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,27.1
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,27.4
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,27.2
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,27.4
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,26.7
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,26.3
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,e,25.3
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,,25.4
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,,26.1
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,,25.7
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,,24.6
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,,24.6
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,,25.1
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 20 a 29 años,Total,,25.3
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,39.3
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,37.3
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,36.9
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,37.9
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,36.6
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,34.7
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,36.9
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,36.4
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,e,33.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,,36.1
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,,36.7
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,,36.7
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,,35.9
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,,36.9
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,,36.6
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por debajo del 60 % de la renta mediana,,37.7
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,21.9
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,22
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,21.1
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,21.6
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,21.4
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,22
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,20.6
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,21.3
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,e,20.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,,20.1
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,,21.1
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,,21
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,,20.1
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,,18.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,,19.6
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Por encima del 60 % de la renta mediana,,19.1
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,24.6
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,24.7
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,23.7
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,24.4
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,24.2
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,24.4
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,23.6
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,24
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,e,22.8
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,,22.7
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,,23.6
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,,23.5
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,,22.3
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,,21.3
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,,22.1
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 25 a 29 años,Total,,21.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,40.9
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,41.3
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,40.9
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,40.5
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,43.7
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,43.2
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,42.9
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,40.3
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,e,40.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,,41.2
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,,41.6
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,,41.6
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,,40.4
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,,41.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,,42.4
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por debajo del 60 % de la renta mediana,,43.3
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,20.5
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,19.1
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,19.2
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,18.9
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,18.8
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,19.1
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,19.1
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,20.1
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,e,19.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,,20.3
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,,20.3
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,,20.2
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,,20.2
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,,19.9
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,,20.4
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Por encima del 60 % de la renta mediana,,19.2
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,24.8
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,23.8
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,23.7
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,23.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,23.9
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,24.2
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,24.2
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,24
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,e,23.6
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,,24
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,,24.2
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,,24.3
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,,23.9
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,,24
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,,24.5
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),De 6 a 11 años,Total,,23.7
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,41.5
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,42.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,41.9
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,42.2
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,42.2
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,42.9
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,43.2
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,40.1
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,e,40.2
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,,41
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,,43.1
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,,42.5
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,,41.6
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,,43.5
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,,43.5
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por debajo del 60 % de la renta mediana,,44.5
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,21.6
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,20.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,20.7
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,20.1
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,19.6
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,20
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,20
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,20.6
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,e,20.1
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,,20.6
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,,21.4
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,,21.2
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,,20.9
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,,20.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,,21.3
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Por encima del 60 % de la renta mediana,,20.6
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,25.8
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,24.8
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,25.2
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,24.7
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,24.4
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,24.9
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,24.9
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,24.5
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,e,24.1
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,,24.4
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,,25.6
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,,25.4
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,,24.9
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,,25.2
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,,25.6
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Menos de 18 años,Total,,25.3
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,39.2
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,39.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,39.7
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,39.8
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,38
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,38.8
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,39.9
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,37
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,e,36.7
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,,36.9
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,,41.4
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,,41.3
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,,39.3
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,,40.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,,40.5
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por debajo del 60 % de la renta mediana,,41.6
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,18.8
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,18
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,18.6
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,18.2
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,17.3
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,17.8
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,17.6
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,18.2
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,e,17.8
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,,17.8
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,,19.3
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,,18.9
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,,18.5
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,,17.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,,17.7
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Por encima del 60 % de la renta mediana,,17.2
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,22.8
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,22.2
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,22.6
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,22.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,21.4
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,21.9
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,21.8
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,21.6
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,e,21.2
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,,21
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,,23.4
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,,23.1
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,,22.2
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,,21.9
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,,21.8
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Menos de 6 años,Total,,21.7
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,32.2
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,31.6
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,31.5
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,32
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,32.2
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,31.8
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,31.5
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,29.3
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,e,28.9
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,,29.2
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,,29.4
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,,29
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,,28.5
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,,29.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,,28.9
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Total,Por debajo del 60 % de la renta mediana,,29.8
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,16.6
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,15.7
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,15.7
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,15.6
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,15.1
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,15.2
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,15
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,15.1
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,e,14.7
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,,14.7
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,,15
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,,14.9
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,,14.5
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,,14.4
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,,14.6
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Total,Por encima del 60 % de la renta mediana,,14.3
+ilc_lvho05a,2010,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,19.1
+ilc_lvho05a,2011,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,18.4
+ilc_lvho05a,2012,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,18.4
+ilc_lvho05a,2013,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,18.3
+ilc_lvho05a,2014,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,18.1
+ilc_lvho05a,2015,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,18.1
+ilc_lvho05a,2016,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,17.9
+ilc_lvho05a,2017,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,17.5
+ilc_lvho05a,2018,agregado,EU27_2020,Unión Europea (27 países),Total,Total,e,17.1
+ilc_lvho05a,2019,agregado,EU27_2020,Unión Europea (27 países),Total,Total,,17.1
+ilc_lvho05a,2020,agregado,EU27_2020,Unión Europea (27 países),Total,Total,,17.4
+ilc_lvho05a,2021,agregado,EU27_2020,Unión Europea (27 países),Total,Total,,17.3
+ilc_lvho05a,2022,agregado,EU27_2020,Unión Europea (27 países),Total,Total,,16.8
+ilc_lvho05a,2023,agregado,EU27_2020,Unión Europea (27 países),Total,Total,,16.8
+ilc_lvho05a,2024,agregado,EU27_2020,Unión Europea (27 países),Total,Total,,16.9
+ilc_lvho05a,2025,agregado,EU27_2020,Unión Europea (27 países),Total,Total,,16.8
+ilc_lvho05a,2004,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,3
+ilc_lvho05a,2005,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,b,3.2
+ilc_lvho05a,2006,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,1.9
+ilc_lvho05a,2007,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,1.4
+ilc_lvho05a,2008,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,2.5
+ilc_lvho05a,2009,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,2.2
+ilc_lvho05a,2010,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,2.4
+ilc_lvho05a,2011,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,b,3.2
+ilc_lvho05a,2012,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,3.4
+ilc_lvho05a,2013,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,5
+ilc_lvho05a,2014,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,3.8
+ilc_lvho05a,2015,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,5.1
+ilc_lvho05a,2016,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,4.8
+ilc_lvho05a,2017,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,3.4
+ilc_lvho05a,2018,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,3
+ilc_lvho05a,2019,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,4.2
+ilc_lvho05a,2020,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,5.4
+ilc_lvho05a,2021,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,5.4
+ilc_lvho05a,2022,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,3.9
+ilc_lvho05a,2023,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,5.1
+ilc_lvho05a,2024,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2025,pais,ES,España,65 años o más,Por debajo del 60 % de la renta mediana,,5
+ilc_lvho05a,2004,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,7
+ilc_lvho05a,2005,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,b,3.3
+ilc_lvho05a,2006,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,2.3
+ilc_lvho05a,2007,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.5
+ilc_lvho05a,2008,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.6
+ilc_lvho05a,2009,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.9
+ilc_lvho05a,2010,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,2
+ilc_lvho05a,2011,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,b,2.1
+ilc_lvho05a,2012,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.6
+ilc_lvho05a,2013,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.3
+ilc_lvho05a,2014,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.1
+ilc_lvho05a,2015,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.5
+ilc_lvho05a,2016,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.4
+ilc_lvho05a,2017,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.6
+ilc_lvho05a,2018,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.4
+ilc_lvho05a,2019,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.4
+ilc_lvho05a,2020,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.7
+ilc_lvho05a,2021,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,1.7
+ilc_lvho05a,2022,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,2
+ilc_lvho05a,2023,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,2.1
+ilc_lvho05a,2024,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,2.4
+ilc_lvho05a,2025,pais,ES,España,65 años o más,Por encima del 60 % de la renta mediana,,2.4
+ilc_lvho05a,2004,pais,ES,España,65 años o más,Total,,5.8
+ilc_lvho05a,2005,pais,ES,España,65 años o más,Total,b,3.2
+ilc_lvho05a,2006,pais,ES,España,65 años o más,Total,,2.2
+ilc_lvho05a,2007,pais,ES,España,65 años o más,Total,,1.5
+ilc_lvho05a,2008,pais,ES,España,65 años o más,Total,,1.8
+ilc_lvho05a,2009,pais,ES,España,65 años o más,Total,,2
+ilc_lvho05a,2010,pais,ES,España,65 años o más,Total,,2.1
+ilc_lvho05a,2011,pais,ES,España,65 años o más,Total,b,2.4
+ilc_lvho05a,2012,pais,ES,España,65 años o más,Total,,1.9
+ilc_lvho05a,2013,pais,ES,España,65 años o más,Total,,1.8
+ilc_lvho05a,2014,pais,ES,España,65 años o más,Total,,1.4
+ilc_lvho05a,2015,pais,ES,España,65 años o más,Total,,2
+ilc_lvho05a,2016,pais,ES,España,65 años o más,Total,,1.8
+ilc_lvho05a,2017,pais,ES,España,65 años o más,Total,,1.9
+ilc_lvho05a,2018,pais,ES,España,65 años o más,Total,,1.7
+ilc_lvho05a,2019,pais,ES,España,65 años o más,Total,,1.8
+ilc_lvho05a,2020,pais,ES,España,65 años o más,Total,,2.4
+ilc_lvho05a,2021,pais,ES,España,65 años o más,Total,,2.3
+ilc_lvho05a,2022,pais,ES,España,65 años o más,Total,,2.3
+ilc_lvho05a,2023,pais,ES,España,65 años o más,Total,,2.7
+ilc_lvho05a,2024,pais,ES,España,65 años o más,Total,,3
+ilc_lvho05a,2025,pais,ES,España,65 años o más,Total,,2.9
+ilc_lvho05a,2004,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,31.1
+ilc_lvho05a,2005,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,25.3
+ilc_lvho05a,2006,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,22.5
+ilc_lvho05a,2007,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,21.5
+ilc_lvho05a,2008,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,19.1
+ilc_lvho05a,2009,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,14.7
+ilc_lvho05a,2010,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,15
+ilc_lvho05a,2011,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,b,18.2
+ilc_lvho05a,2012,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,20.6
+ilc_lvho05a,2013,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,17.8
+ilc_lvho05a,2014,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,18.7
+ilc_lvho05a,2015,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,20.7
+ilc_lvho05a,2016,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,22.4
+ilc_lvho05a,2017,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,16.9
+ilc_lvho05a,2018,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,12
+ilc_lvho05a,2019,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,23.8
+ilc_lvho05a,2020,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,23.9
+ilc_lvho05a,2021,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,17
+ilc_lvho05a,2022,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,17.7
+ilc_lvho05a,2023,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,23.4
+ilc_lvho05a,2024,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,24.9
+ilc_lvho05a,2025,pais,ES,España,De 12 a 17 años,Por debajo del 60 % de la renta mediana,,25.6
+ilc_lvho05a,2004,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,19.7
+ilc_lvho05a,2005,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,12.4
+ilc_lvho05a,2006,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,10.4
+ilc_lvho05a,2007,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,9
+ilc_lvho05a,2008,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,6.7
+ilc_lvho05a,2009,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,6.8
+ilc_lvho05a,2010,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,5.9
+ilc_lvho05a,2011,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,b,9.4
+ilc_lvho05a,2012,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,7.5
+ilc_lvho05a,2013,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,6.8
+ilc_lvho05a,2014,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,5.8
+ilc_lvho05a,2015,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,6.5
+ilc_lvho05a,2016,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,5.7
+ilc_lvho05a,2017,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,3.7
+ilc_lvho05a,2018,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,4.8
+ilc_lvho05a,2019,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,5.4
+ilc_lvho05a,2020,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,9.1
+ilc_lvho05a,2021,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2022,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,7.6
+ilc_lvho05a,2023,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,9
+ilc_lvho05a,2024,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,13.5
+ilc_lvho05a,2025,pais,ES,España,De 12 a 17 años,Por encima del 60 % de la renta mediana,,14
+ilc_lvho05a,2004,pais,ES,España,De 12 a 17 años,Total,,22.8
+ilc_lvho05a,2005,pais,ES,España,De 12 a 17 años,Total,,16.1
+ilc_lvho05a,2006,pais,ES,España,De 12 a 17 años,Total,,14
+ilc_lvho05a,2007,pais,ES,España,De 12 a 17 años,Total,,12.7
+ilc_lvho05a,2008,pais,ES,España,De 12 a 17 años,Total,,10.3
+ilc_lvho05a,2009,pais,ES,España,De 12 a 17 años,Total,,9.3
+ilc_lvho05a,2010,pais,ES,España,De 12 a 17 años,Total,,8.8
+ilc_lvho05a,2011,pais,ES,España,De 12 a 17 años,Total,b,12.1
+ilc_lvho05a,2012,pais,ES,España,De 12 a 17 años,Total,,11.8
+ilc_lvho05a,2013,pais,ES,España,De 12 a 17 años,Total,,10.4
+ilc_lvho05a,2014,pais,ES,España,De 12 a 17 años,Total,,10.3
+ilc_lvho05a,2015,pais,ES,España,De 12 a 17 años,Total,,11.6
+ilc_lvho05a,2016,pais,ES,España,De 12 a 17 años,Total,,11.4
+ilc_lvho05a,2017,pais,ES,España,De 12 a 17 años,Total,,7.6
+ilc_lvho05a,2018,pais,ES,España,De 12 a 17 años,Total,,6.9
+ilc_lvho05a,2019,pais,ES,España,De 12 a 17 años,Total,,10.8
+ilc_lvho05a,2020,pais,ES,España,De 12 a 17 años,Total,,12.9
+ilc_lvho05a,2021,pais,ES,España,De 12 a 17 años,Total,,9.9
+ilc_lvho05a,2022,pais,ES,España,De 12 a 17 años,Total,,10.6
+ilc_lvho05a,2023,pais,ES,España,De 12 a 17 años,Total,,13.6
+ilc_lvho05a,2024,pais,ES,España,De 12 a 17 años,Total,,16.8
+ilc_lvho05a,2025,pais,ES,España,De 12 a 17 años,Total,,17.3
+ilc_lvho05a,2004,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,32.9
+ilc_lvho05a,2005,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,28.9
+ilc_lvho05a,2006,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,24.5
+ilc_lvho05a,2007,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,21.7
+ilc_lvho05a,2008,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,19.8
+ilc_lvho05a,2009,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,17.8
+ilc_lvho05a,2010,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,14.7
+ilc_lvho05a,2011,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,19.4
+ilc_lvho05a,2012,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,19.7
+ilc_lvho05a,2013,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,18.1
+ilc_lvho05a,2014,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,18.2
+ilc_lvho05a,2015,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,18.7
+ilc_lvho05a,2016,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,20
+ilc_lvho05a,2017,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,18.4
+ilc_lvho05a,2018,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,15.4
+ilc_lvho05a,2019,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,23.2
+ilc_lvho05a,2020,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,25.4
+ilc_lvho05a,2021,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,13.4
+ilc_lvho05a,2022,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,16.6
+ilc_lvho05a,2023,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,23
+ilc_lvho05a,2024,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,21.5
+ilc_lvho05a,2025,pais,ES,España,De 15 a 19 años,Por debajo del 60 % de la renta mediana,,26.2
+ilc_lvho05a,2004,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,21.6
+ilc_lvho05a,2005,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,13.3
+ilc_lvho05a,2006,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,12.5
+ilc_lvho05a,2007,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,10.8
+ilc_lvho05a,2008,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,7.7
+ilc_lvho05a,2009,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2010,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,5.2
+ilc_lvho05a,2011,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,8.7
+ilc_lvho05a,2012,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,8
+ilc_lvho05a,2013,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,9.2
+ilc_lvho05a,2014,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2015,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,7
+ilc_lvho05a,2016,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,5.7
+ilc_lvho05a,2017,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,4
+ilc_lvho05a,2018,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,5.1
+ilc_lvho05a,2019,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,5.2
+ilc_lvho05a,2020,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,9
+ilc_lvho05a,2021,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,7.9
+ilc_lvho05a,2022,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,9.8
+ilc_lvho05a,2023,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,9.7
+ilc_lvho05a,2024,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,15.1
+ilc_lvho05a,2025,pais,ES,España,De 15 a 19 años,Por encima del 60 % de la renta mediana,,15.8
+ilc_lvho05a,2004,pais,ES,España,De 15 a 19 años,Total,,24.4
+ilc_lvho05a,2005,pais,ES,España,De 15 a 19 años,Total,,17.3
+ilc_lvho05a,2006,pais,ES,España,De 15 a 19 años,Total,,15.7
+ilc_lvho05a,2007,pais,ES,España,De 15 a 19 años,Total,,13.7
+ilc_lvho05a,2008,pais,ES,España,De 15 a 19 años,Total,,10.8
+ilc_lvho05a,2009,pais,ES,España,De 15 a 19 años,Total,,10.1
+ilc_lvho05a,2010,pais,ES,España,De 15 a 19 años,Total,,8.1
+ilc_lvho05a,2011,pais,ES,España,De 15 a 19 años,Total,,11.9
+ilc_lvho05a,2012,pais,ES,España,De 15 a 19 años,Total,,12.1
+ilc_lvho05a,2013,pais,ES,España,De 15 a 19 años,Total,,12.3
+ilc_lvho05a,2014,pais,ES,España,De 15 a 19 años,Total,,10.2
+ilc_lvho05a,2015,pais,ES,España,De 15 a 19 años,Total,,11.4
+ilc_lvho05a,2016,pais,ES,España,De 15 a 19 años,Total,,10.9
+ilc_lvho05a,2017,pais,ES,España,De 15 a 19 años,Total,,8.6
+ilc_lvho05a,2018,pais,ES,España,De 15 a 19 años,Total,,8.6
+ilc_lvho05a,2019,pais,ES,España,De 15 a 19 años,Total,,10.4
+ilc_lvho05a,2020,pais,ES,España,De 15 a 19 años,Total,,13.4
+ilc_lvho05a,2021,pais,ES,España,De 15 a 19 años,Total,,9.4
+ilc_lvho05a,2022,pais,ES,España,De 15 a 19 años,Total,,11.7
+ilc_lvho05a,2023,pais,ES,España,De 15 a 19 años,Total,,13.5
+ilc_lvho05a,2024,pais,ES,España,De 15 a 19 años,Total,,16.9
+ilc_lvho05a,2025,pais,ES,España,De 15 a 19 años,Total,,18.7
+ilc_lvho05a,2004,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,31.8
+ilc_lvho05a,2005,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,24.6
+ilc_lvho05a,2006,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,20.3
+ilc_lvho05a,2007,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,21
+ilc_lvho05a,2008,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,17.9
+ilc_lvho05a,2009,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,15.5
+ilc_lvho05a,2010,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,14.1
+ilc_lvho05a,2011,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,18.6
+ilc_lvho05a,2012,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,19.4
+ilc_lvho05a,2013,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,17
+ilc_lvho05a,2014,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,16.2
+ilc_lvho05a,2015,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,17.3
+ilc_lvho05a,2016,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,19
+ilc_lvho05a,2017,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,16.9
+ilc_lvho05a,2018,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,16.4
+ilc_lvho05a,2019,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,20.8
+ilc_lvho05a,2020,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,25.3
+ilc_lvho05a,2021,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,18.8
+ilc_lvho05a,2022,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,17
+ilc_lvho05a,2023,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,21.9
+ilc_lvho05a,2024,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,22.7
+ilc_lvho05a,2025,pais,ES,España,De 15 a 24 años,Por debajo del 60 % de la renta mediana,,25.9
+ilc_lvho05a,2004,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,24
+ilc_lvho05a,2005,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,13.4
+ilc_lvho05a,2006,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,9.6
+ilc_lvho05a,2007,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,9.3
+ilc_lvho05a,2008,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,7.5
+ilc_lvho05a,2009,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,7.1
+ilc_lvho05a,2010,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,7
+ilc_lvho05a,2011,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,10.1
+ilc_lvho05a,2012,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,7.8
+ilc_lvho05a,2013,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,8.4
+ilc_lvho05a,2014,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,7
+ilc_lvho05a,2015,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,7.5
+ilc_lvho05a,2016,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,6.4
+ilc_lvho05a,2017,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,4.7
+ilc_lvho05a,2018,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2019,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,7.2
+ilc_lvho05a,2020,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,9.3
+ilc_lvho05a,2021,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,7.9
+ilc_lvho05a,2022,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,9.5
+ilc_lvho05a,2023,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,11
+ilc_lvho05a,2024,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,14.9
+ilc_lvho05a,2025,pais,ES,España,De 15 a 24 años,Por encima del 60 % de la renta mediana,,15.2
+ilc_lvho05a,2004,pais,ES,España,De 15 a 24 años,Total,,25.6
+ilc_lvho05a,2005,pais,ES,España,De 15 a 24 años,Total,,15.7
+ilc_lvho05a,2006,pais,ES,España,De 15 a 24 años,Total,,11.8
+ilc_lvho05a,2007,pais,ES,España,De 15 a 24 años,Total,,11.7
+ilc_lvho05a,2008,pais,ES,España,De 15 a 24 años,Total,,9.8
+ilc_lvho05a,2009,pais,ES,España,De 15 a 24 años,Total,,9
+ilc_lvho05a,2010,pais,ES,España,De 15 a 24 años,Total,,8.8
+ilc_lvho05a,2011,pais,ES,España,De 15 a 24 años,Total,,12.3
+ilc_lvho05a,2012,pais,ES,España,De 15 a 24 años,Total,,11.3
+ilc_lvho05a,2013,pais,ES,España,De 15 a 24 años,Total,,11
+ilc_lvho05a,2014,pais,ES,España,De 15 a 24 años,Total,,9.9
+ilc_lvho05a,2015,pais,ES,España,De 15 a 24 años,Total,,10.8
+ilc_lvho05a,2016,pais,ES,España,De 15 a 24 años,Total,,10.6
+ilc_lvho05a,2017,pais,ES,España,De 15 a 24 años,Total,,8.3
+ilc_lvho05a,2018,pais,ES,España,De 15 a 24 años,Total,,8.9
+ilc_lvho05a,2019,pais,ES,España,De 15 a 24 años,Total,,11
+ilc_lvho05a,2020,pais,ES,España,De 15 a 24 años,Total,,13.4
+ilc_lvho05a,2021,pais,ES,España,De 15 a 24 años,Total,,10.7
+ilc_lvho05a,2022,pais,ES,España,De 15 a 24 años,Total,,11.4
+ilc_lvho05a,2023,pais,ES,España,De 15 a 24 años,Total,,13.7
+ilc_lvho05a,2024,pais,ES,España,De 15 a 24 años,Total,,16.7
+ilc_lvho05a,2025,pais,ES,España,De 15 a 24 años,Total,,17.7
+ilc_lvho05a,2004,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,28.4
+ilc_lvho05a,2005,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,22.4
+ilc_lvho05a,2006,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,19.4
+ilc_lvho05a,2007,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,17.9
+ilc_lvho05a,2008,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,17.4
+ilc_lvho05a,2009,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,15
+ilc_lvho05a,2010,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,13.4
+ilc_lvho05a,2011,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,16.4
+ilc_lvho05a,2012,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,16.8
+ilc_lvho05a,2013,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,15.8
+ilc_lvho05a,2014,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,13.9
+ilc_lvho05a,2015,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,15.3
+ilc_lvho05a,2016,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,17.2
+ilc_lvho05a,2017,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,15.4
+ilc_lvho05a,2018,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,17.4
+ilc_lvho05a,2019,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,19.9
+ilc_lvho05a,2020,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,23.5
+ilc_lvho05a,2021,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,19.3
+ilc_lvho05a,2022,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,17.9
+ilc_lvho05a,2023,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,21.2
+ilc_lvho05a,2024,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,21.3
+ilc_lvho05a,2025,pais,ES,España,De 15 a 29 años,Por debajo del 60 % de la renta mediana,,25.4
+ilc_lvho05a,2004,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,21.4
+ilc_lvho05a,2005,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,11.8
+ilc_lvho05a,2006,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,7.9
+ilc_lvho05a,2007,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,7.9
+ilc_lvho05a,2008,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,6.3
+ilc_lvho05a,2009,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2010,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2011,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,9.2
+ilc_lvho05a,2012,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2013,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,7.2
+ilc_lvho05a,2014,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,6.7
+ilc_lvho05a,2015,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2016,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2017,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2018,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,4.8
+ilc_lvho05a,2019,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,6.8
+ilc_lvho05a,2020,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,9.2
+ilc_lvho05a,2021,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,8.5
+ilc_lvho05a,2022,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,9.3
+ilc_lvho05a,2023,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,11
+ilc_lvho05a,2024,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,13.8
+ilc_lvho05a,2025,pais,ES,España,De 15 a 29 años,Por encima del 60 % de la renta mediana,,13.7
+ilc_lvho05a,2004,pais,ES,España,De 15 a 29 años,Total,,22.5
+ilc_lvho05a,2005,pais,ES,España,De 15 a 29 años,Total,,13.7
+ilc_lvho05a,2006,pais,ES,España,De 15 a 29 años,Total,,9.9
+ilc_lvho05a,2007,pais,ES,España,De 15 a 29 años,Total,,9.7
+ilc_lvho05a,2008,pais,ES,España,De 15 a 29 años,Total,,8.4
+ilc_lvho05a,2009,pais,ES,España,De 15 a 29 años,Total,,7.8
+ilc_lvho05a,2010,pais,ES,España,De 15 a 29 años,Total,,7.7
+ilc_lvho05a,2011,pais,ES,España,De 15 a 29 años,Total,,10.8
+ilc_lvho05a,2012,pais,ES,España,De 15 a 29 años,Total,,9.8
+ilc_lvho05a,2013,pais,ES,España,De 15 a 29 años,Total,,9.3
+ilc_lvho05a,2014,pais,ES,España,De 15 a 29 años,Total,,8.7
+ilc_lvho05a,2015,pais,ES,España,De 15 a 29 años,Total,,9.4
+ilc_lvho05a,2016,pais,ES,España,De 15 a 29 años,Total,,9.5
+ilc_lvho05a,2017,pais,ES,España,De 15 a 29 años,Total,,8.5
+ilc_lvho05a,2018,pais,ES,España,De 15 a 29 años,Total,,8.4
+ilc_lvho05a,2019,pais,ES,España,De 15 a 29 años,Total,,10.3
+ilc_lvho05a,2020,pais,ES,España,De 15 a 29 años,Total,,12.5
+ilc_lvho05a,2021,pais,ES,España,De 15 a 29 años,Total,,11.2
+ilc_lvho05a,2022,pais,ES,España,De 15 a 29 años,Total,,11.3
+ilc_lvho05a,2023,pais,ES,España,De 15 a 29 años,Total,,13.3
+ilc_lvho05a,2024,pais,ES,España,De 15 a 29 años,Total,,15.4
+ilc_lvho05a,2025,pais,ES,España,De 15 a 29 años,Total,,16.2
+ilc_lvho05a,2004,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,33
+ilc_lvho05a,2005,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,30.6
+ilc_lvho05a,2006,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,23.8
+ilc_lvho05a,2007,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,22.1
+ilc_lvho05a,2008,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,19.2
+ilc_lvho05a,2009,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,18.2
+ilc_lvho05a,2010,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,14.9
+ilc_lvho05a,2011,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,19.1
+ilc_lvho05a,2012,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,18.7
+ilc_lvho05a,2013,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,20.4
+ilc_lvho05a,2014,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,17.4
+ilc_lvho05a,2015,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,18.2
+ilc_lvho05a,2016,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,19.2
+ilc_lvho05a,2017,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,19.6
+ilc_lvho05a,2018,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,15.3
+ilc_lvho05a,2019,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,23.5
+ilc_lvho05a,2020,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,23.9
+ilc_lvho05a,2021,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,14.1
+ilc_lvho05a,2022,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,16.1
+ilc_lvho05a,2023,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,20.4
+ilc_lvho05a,2024,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,21
+ilc_lvho05a,2025,pais,ES,España,De 16 a 19 años,Por debajo del 60 % de la renta mediana,,25.7
+ilc_lvho05a,2004,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,21.8
+ilc_lvho05a,2005,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,13.7
+ilc_lvho05a,2006,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,13.1
+ilc_lvho05a,2007,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,10.8
+ilc_lvho05a,2008,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,7.2
+ilc_lvho05a,2009,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2010,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,5
+ilc_lvho05a,2011,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,8.6
+ilc_lvho05a,2012,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,8.2
+ilc_lvho05a,2013,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,8.3
+ilc_lvho05a,2014,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,6
+ilc_lvho05a,2015,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,6.8
+ilc_lvho05a,2016,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,6.5
+ilc_lvho05a,2017,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,3.1
+ilc_lvho05a,2018,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,4.3
+ilc_lvho05a,2019,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,5
+ilc_lvho05a,2020,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,9.7
+ilc_lvho05a,2021,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,7.6
+ilc_lvho05a,2022,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,10
+ilc_lvho05a,2023,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,10.3
+ilc_lvho05a,2024,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,15.3
+ilc_lvho05a,2025,pais,ES,España,De 16 a 19 años,Por encima del 60 % de la renta mediana,,15.9
+ilc_lvho05a,2004,pais,ES,España,De 16 a 19 años,Total,,24.5
+ilc_lvho05a,2005,pais,ES,España,De 16 a 19 años,Total,,17.8
+ilc_lvho05a,2006,pais,ES,España,De 16 a 19 años,Total,,15.8
+ilc_lvho05a,2007,pais,ES,España,De 16 a 19 años,Total,,13.9
+ilc_lvho05a,2008,pais,ES,España,De 16 a 19 años,Total,,10.4
+ilc_lvho05a,2009,pais,ES,España,De 16 a 19 años,Total,,10.4
+ilc_lvho05a,2010,pais,ES,España,De 16 a 19 años,Total,,8
+ilc_lvho05a,2011,pais,ES,España,De 16 a 19 años,Total,,11.6
+ilc_lvho05a,2012,pais,ES,España,De 16 a 19 años,Total,,11.8
+ilc_lvho05a,2013,pais,ES,España,De 16 a 19 años,Total,,12.5
+ilc_lvho05a,2014,pais,ES,España,De 16 a 19 años,Total,,9.9
+ilc_lvho05a,2015,pais,ES,España,De 16 a 19 años,Total,,11.1
+ilc_lvho05a,2016,pais,ES,España,De 16 a 19 años,Total,,11
+ilc_lvho05a,2017,pais,ES,España,De 16 a 19 años,Total,,8.2
+ilc_lvho05a,2018,pais,ES,España,De 16 a 19 años,Total,,8
+ilc_lvho05a,2019,pais,ES,España,De 16 a 19 años,Total,,10.4
+ilc_lvho05a,2020,pais,ES,España,De 16 a 19 años,Total,,13.5
+ilc_lvho05a,2021,pais,ES,España,De 16 a 19 años,Total,,9.4
+ilc_lvho05a,2022,pais,ES,España,De 16 a 19 años,Total,,11.6
+ilc_lvho05a,2023,pais,ES,España,De 16 a 19 años,Total,,13.1
+ilc_lvho05a,2024,pais,ES,España,De 16 a 19 años,Total,,16.8
+ilc_lvho05a,2025,pais,ES,España,De 16 a 19 años,Total,,18.6
+ilc_lvho05a,2004,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,31.7
+ilc_lvho05a,2005,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,24.8
+ilc_lvho05a,2006,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,19.3
+ilc_lvho05a,2007,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,21.1
+ilc_lvho05a,2008,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,17.3
+ilc_lvho05a,2009,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,15.4
+ilc_lvho05a,2010,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,14.2
+ilc_lvho05a,2011,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,18.4
+ilc_lvho05a,2012,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,18.8
+ilc_lvho05a,2013,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,18
+ilc_lvho05a,2014,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,15.7
+ilc_lvho05a,2015,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,16.9
+ilc_lvho05a,2016,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,18.4
+ilc_lvho05a,2017,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,17.2
+ilc_lvho05a,2018,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,16.5
+ilc_lvho05a,2019,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,20.7
+ilc_lvho05a,2020,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,24.6
+ilc_lvho05a,2021,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,19.7
+ilc_lvho05a,2022,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,16.9
+ilc_lvho05a,2023,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,20.4
+ilc_lvho05a,2024,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,22.6
+ilc_lvho05a,2025,pais,ES,España,De 16 a 24 años,Por debajo del 60 % de la renta mediana,,25.6
+ilc_lvho05a,2004,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,24.3
+ilc_lvho05a,2005,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,13.5
+ilc_lvho05a,2006,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,9.5
+ilc_lvho05a,2007,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,9.2
+ilc_lvho05a,2008,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2009,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2010,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,7.1
+ilc_lvho05a,2011,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,10.2
+ilc_lvho05a,2012,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,7.8
+ilc_lvho05a,2013,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,8
+ilc_lvho05a,2014,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,7.1
+ilc_lvho05a,2015,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,7.5
+ilc_lvho05a,2016,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2017,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,4.4
+ilc_lvho05a,2018,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,5.3
+ilc_lvho05a,2019,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,7.4
+ilc_lvho05a,2020,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,9.6
+ilc_lvho05a,2021,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,7.7
+ilc_lvho05a,2022,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,9.6
+ilc_lvho05a,2023,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,11.4
+ilc_lvho05a,2024,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,14.9
+ilc_lvho05a,2025,pais,ES,España,De 16 a 24 años,Por encima del 60 % de la renta mediana,,15.2
+ilc_lvho05a,2004,pais,ES,España,De 16 a 24 años,Total,,25.7
+ilc_lvho05a,2005,pais,ES,España,De 16 a 24 años,Total,,15.7
+ilc_lvho05a,2006,pais,ES,España,De 16 a 24 años,Total,,11.4
+ilc_lvho05a,2007,pais,ES,España,De 16 a 24 años,Total,,11.6
+ilc_lvho05a,2008,pais,ES,España,De 16 a 24 años,Total,,9.5
+ilc_lvho05a,2009,pais,ES,España,De 16 a 24 años,Total,,9
+ilc_lvho05a,2010,pais,ES,España,De 16 a 24 años,Total,,8.8
+ilc_lvho05a,2011,pais,ES,España,De 16 a 24 años,Total,,12.2
+ilc_lvho05a,2012,pais,ES,España,De 16 a 24 años,Total,,11.1
+ilc_lvho05a,2013,pais,ES,España,De 16 a 24 años,Total,,11
+ilc_lvho05a,2014,pais,ES,España,De 16 a 24 años,Total,,9.7
+ilc_lvho05a,2015,pais,ES,España,De 16 a 24 años,Total,,10.6
+ilc_lvho05a,2016,pais,ES,España,De 16 a 24 años,Total,,10.6
+ilc_lvho05a,2017,pais,ES,España,De 16 a 24 años,Total,,8.1
+ilc_lvho05a,2018,pais,ES,España,De 16 a 24 años,Total,,8.7
+ilc_lvho05a,2019,pais,ES,España,De 16 a 24 años,Total,,11.1
+ilc_lvho05a,2020,pais,ES,España,De 16 a 24 años,Total,,13.5
+ilc_lvho05a,2021,pais,ES,España,De 16 a 24 años,Total,,10.8
+ilc_lvho05a,2022,pais,ES,España,De 16 a 24 años,Total,,11.3
+ilc_lvho05a,2023,pais,ES,España,De 16 a 24 años,Total,,13.6
+ilc_lvho05a,2024,pais,ES,España,De 16 a 24 años,Total,,16.7
+ilc_lvho05a,2025,pais,ES,España,De 16 a 24 años,Total,,17.6
+ilc_lvho05a,2004,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,28
+ilc_lvho05a,2005,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,22.3
+ilc_lvho05a,2006,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,18.6
+ilc_lvho05a,2007,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,17.7
+ilc_lvho05a,2008,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,17
+ilc_lvho05a,2009,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,14.8
+ilc_lvho05a,2010,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,13.4
+ilc_lvho05a,2011,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,16
+ilc_lvho05a,2012,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,16.2
+ilc_lvho05a,2013,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,16.4
+ilc_lvho05a,2014,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,13.4
+ilc_lvho05a,2015,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,14.9
+ilc_lvho05a,2016,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,16.7
+ilc_lvho05a,2017,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,15.5
+ilc_lvho05a,2018,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,17.5
+ilc_lvho05a,2019,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,19.7
+ilc_lvho05a,2020,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,22.8
+ilc_lvho05a,2021,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,19.9
+ilc_lvho05a,2022,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,17.8
+ilc_lvho05a,2023,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,20
+ilc_lvho05a,2024,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,21.1
+ilc_lvho05a,2025,pais,ES,España,De 16 a 29 años,Por debajo del 60 % de la renta mediana,,25.1
+ilc_lvho05a,2004,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,21.4
+ilc_lvho05a,2005,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,11.8
+ilc_lvho05a,2006,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,7.8
+ilc_lvho05a,2007,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,7.8
+ilc_lvho05a,2008,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2009,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2010,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2011,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,9.2
+ilc_lvho05a,2012,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2013,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2014,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,6.7
+ilc_lvho05a,2015,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2016,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,6.4
+ilc_lvho05a,2017,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,5.5
+ilc_lvho05a,2018,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,4.6
+ilc_lvho05a,2019,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,6.8
+ilc_lvho05a,2020,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,9.4
+ilc_lvho05a,2021,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,8.4
+ilc_lvho05a,2022,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,9.3
+ilc_lvho05a,2023,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,11.3
+ilc_lvho05a,2024,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,13.8
+ilc_lvho05a,2025,pais,ES,España,De 16 a 29 años,Por encima del 60 % de la renta mediana,,13.6
+ilc_lvho05a,2004,pais,ES,España,De 16 a 29 años,Total,,22.4
+ilc_lvho05a,2005,pais,ES,España,De 16 a 29 años,Total,,13.6
+ilc_lvho05a,2006,pais,ES,España,De 16 a 29 años,Total,,9.6
+ilc_lvho05a,2007,pais,ES,España,De 16 a 29 años,Total,,9.5
+ilc_lvho05a,2008,pais,ES,España,De 16 a 29 años,Total,,8.1
+ilc_lvho05a,2009,pais,ES,España,De 16 a 29 años,Total,,7.7
+ilc_lvho05a,2010,pais,ES,España,De 16 a 29 años,Total,,7.6
+ilc_lvho05a,2011,pais,ES,España,De 16 a 29 años,Total,,10.7
+ilc_lvho05a,2012,pais,ES,España,De 16 a 29 años,Total,,9.6
+ilc_lvho05a,2013,pais,ES,España,De 16 a 29 años,Total,,9.2
+ilc_lvho05a,2014,pais,ES,España,De 16 a 29 años,Total,,8.6
+ilc_lvho05a,2015,pais,ES,España,De 16 a 29 años,Total,,9.2
+ilc_lvho05a,2016,pais,ES,España,De 16 a 29 años,Total,,9.4
+ilc_lvho05a,2017,pais,ES,España,De 16 a 29 años,Total,,8.3
+ilc_lvho05a,2018,pais,ES,España,De 16 a 29 años,Total,,8.2
+ilc_lvho05a,2019,pais,ES,España,De 16 a 29 años,Total,,10.3
+ilc_lvho05a,2020,pais,ES,España,De 16 a 29 años,Total,,12.4
+ilc_lvho05a,2021,pais,ES,España,De 16 a 29 años,Total,,11.3
+ilc_lvho05a,2022,pais,ES,España,De 16 a 29 años,Total,,11.2
+ilc_lvho05a,2023,pais,ES,España,De 16 a 29 años,Total,,13.1
+ilc_lvho05a,2024,pais,ES,España,De 16 a 29 años,Total,,15.3
+ilc_lvho05a,2025,pais,ES,España,De 16 a 29 años,Total,,16
+ilc_lvho05a,2004,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,18.3
+ilc_lvho05a,2005,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,b,13.7
+ilc_lvho05a,2006,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,11.8
+ilc_lvho05a,2007,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,12.4
+ilc_lvho05a,2008,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,11.5
+ilc_lvho05a,2009,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,10.3
+ilc_lvho05a,2010,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,9.5
+ilc_lvho05a,2011,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,b,11.3
+ilc_lvho05a,2012,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,11.1
+ilc_lvho05a,2013,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,10.9
+ilc_lvho05a,2014,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,9.9
+ilc_lvho05a,2015,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,10.4
+ilc_lvho05a,2016,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,11.9
+ilc_lvho05a,2017,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,10.5
+ilc_lvho05a,2018,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,12
+ilc_lvho05a,2019,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,14
+ilc_lvho05a,2020,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,16.4
+ilc_lvho05a,2021,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,13.9
+ilc_lvho05a,2022,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,12.9
+ilc_lvho05a,2023,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,14.6
+ilc_lvho05a,2024,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,16.3
+ilc_lvho05a,2025,pais,ES,España,De 18 a 64 años,Por debajo del 60 % de la renta mediana,,18.2
+ilc_lvho05a,2004,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,14.1
+ilc_lvho05a,2005,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,b,7.6
+ilc_lvho05a,2006,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,5.3
+ilc_lvho05a,2007,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.7
+ilc_lvho05a,2008,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.5
+ilc_lvho05a,2009,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.2
+ilc_lvho05a,2010,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.1
+ilc_lvho05a,2011,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,b,5.8
+ilc_lvho05a,2012,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.3
+ilc_lvho05a,2013,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.1
+ilc_lvho05a,2014,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.3
+ilc_lvho05a,2015,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.3
+ilc_lvho05a,2016,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,3.8
+ilc_lvho05a,2017,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,3.7
+ilc_lvho05a,2018,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,3.2
+ilc_lvho05a,2019,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4
+ilc_lvho05a,2020,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2021,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,4.8
+ilc_lvho05a,2022,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,5.7
+ilc_lvho05a,2023,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,6.8
+ilc_lvho05a,2024,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,8.3
+ilc_lvho05a,2025,pais,ES,España,De 18 a 64 años,Por encima del 60 % de la renta mediana,,8.5
+ilc_lvho05a,2004,pais,ES,España,De 18 a 64 años,Total,,14.8
+ilc_lvho05a,2005,pais,ES,España,De 18 a 64 años,Total,b,8.6
+ilc_lvho05a,2006,pais,ES,España,De 18 a 64 años,Total,,6.4
+ilc_lvho05a,2007,pais,ES,España,De 18 a 64 años,Total,,5.9
+ilc_lvho05a,2008,pais,ES,España,De 18 a 64 años,Total,,5.6
+ilc_lvho05a,2009,pais,ES,España,De 18 a 64 años,Total,,5.2
+ilc_lvho05a,2010,pais,ES,España,De 18 a 64 años,Total,,5.1
+ilc_lvho05a,2011,pais,ES,España,De 18 a 64 años,Total,b,6.8
+ilc_lvho05a,2012,pais,ES,España,De 18 a 64 años,Total,,5.7
+ilc_lvho05a,2013,pais,ES,España,De 18 a 64 años,Total,,5.5
+ilc_lvho05a,2014,pais,ES,España,De 18 a 64 años,Total,,5.6
+ilc_lvho05a,2015,pais,ES,España,De 18 a 64 años,Total,,5.7
+ilc_lvho05a,2016,pais,ES,España,De 18 a 64 años,Total,,5.6
+ilc_lvho05a,2017,pais,ES,España,De 18 a 64 años,Total,,5.2
+ilc_lvho05a,2018,pais,ES,España,De 18 a 64 años,Total,,5.1
+ilc_lvho05a,2019,pais,ES,España,De 18 a 64 años,Total,,6
+ilc_lvho05a,2020,pais,ES,España,De 18 a 64 años,Total,,7.7
+ilc_lvho05a,2021,pais,ES,España,De 18 a 64 años,Total,,6.7
+ilc_lvho05a,2022,pais,ES,España,De 18 a 64 años,Total,,7.1
+ilc_lvho05a,2023,pais,ES,España,De 18 a 64 años,Total,,8.2
+ilc_lvho05a,2024,pais,ES,España,De 18 a 64 años,Total,,9.8
+ilc_lvho05a,2025,pais,ES,España,De 18 a 64 años,Total,,10.2
+ilc_lvho05a,2004,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,30.5
+ilc_lvho05a,2005,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,19.2
+ilc_lvho05a,2006,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,14.6
+ilc_lvho05a,2007,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,20
+ilc_lvho05a,2008,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,15.6
+ilc_lvho05a,2009,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,12.1
+ilc_lvho05a,2010,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,13.5
+ilc_lvho05a,2011,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,17.7
+ilc_lvho05a,2012,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,19
+ilc_lvho05a,2013,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,15.7
+ilc_lvho05a,2014,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,14.2
+ilc_lvho05a,2015,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,15.6
+ilc_lvho05a,2016,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,17.7
+ilc_lvho05a,2017,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,15.1
+ilc_lvho05a,2018,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,17.7
+ilc_lvho05a,2019,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,18.2
+ilc_lvho05a,2020,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,25.2
+ilc_lvho05a,2021,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,24.9
+ilc_lvho05a,2022,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,17.6
+ilc_lvho05a,2023,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,20.4
+ilc_lvho05a,2024,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,24.3
+ilc_lvho05a,2025,pais,ES,España,De 20 a 24 años,Por debajo del 60 % de la renta mediana,,25.6
+ilc_lvho05a,2004,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,25.7
+ilc_lvho05a,2005,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,13.5
+ilc_lvho05a,2006,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,7.5
+ilc_lvho05a,2007,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,8.3
+ilc_lvho05a,2008,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,7.4
+ilc_lvho05a,2009,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2010,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,8.4
+ilc_lvho05a,2011,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,11.2
+ilc_lvho05a,2012,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,7.6
+ilc_lvho05a,2013,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,7.8
+ilc_lvho05a,2014,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,7.8
+ilc_lvho05a,2015,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,8
+ilc_lvho05a,2016,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,7.1
+ilc_lvho05a,2017,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,5.4
+ilc_lvho05a,2018,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,6.1
+ilc_lvho05a,2019,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,9.2
+ilc_lvho05a,2020,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,9.5
+ilc_lvho05a,2021,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,7.8
+ilc_lvho05a,2022,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,9.3
+ilc_lvho05a,2023,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,12.2
+ilc_lvho05a,2024,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,14.7
+ilc_lvho05a,2025,pais,ES,España,De 20 a 24 años,Por encima del 60 % de la renta mediana,,14.6
+ilc_lvho05a,2004,pais,ES,España,De 20 a 24 años,Total,,26.5
+ilc_lvho05a,2005,pais,ES,España,De 20 a 24 años,Total,,14.4
+ilc_lvho05a,2006,pais,ES,España,De 20 a 24 años,Total,,8.6
+ilc_lvho05a,2007,pais,ES,España,De 20 a 24 años,Total,,10.1
+ilc_lvho05a,2008,pais,ES,España,De 20 a 24 años,Total,,8.9
+ilc_lvho05a,2009,pais,ES,España,De 20 a 24 años,Total,,8.1
+ilc_lvho05a,2010,pais,ES,España,De 20 a 24 años,Total,,9.4
+ilc_lvho05a,2011,pais,ES,España,De 20 a 24 años,Total,,12.6
+ilc_lvho05a,2012,pais,ES,España,De 20 a 24 años,Total,,10.7
+ilc_lvho05a,2013,pais,ES,España,De 20 a 24 años,Total,,9.9
+ilc_lvho05a,2014,pais,ES,España,De 20 a 24 años,Total,,9.6
+ilc_lvho05a,2015,pais,ES,España,De 20 a 24 años,Total,,10.3
+ilc_lvho05a,2016,pais,ES,España,De 20 a 24 años,Total,,10.3
+ilc_lvho05a,2017,pais,ES,España,De 20 a 24 años,Total,,8
+ilc_lvho05a,2018,pais,ES,España,De 20 a 24 años,Total,,9.3
+ilc_lvho05a,2019,pais,ES,España,De 20 a 24 años,Total,,11.7
+ilc_lvho05a,2020,pais,ES,España,De 20 a 24 años,Total,,13.5
+ilc_lvho05a,2021,pais,ES,España,De 20 a 24 años,Total,,12
+ilc_lvho05a,2022,pais,ES,España,De 20 a 24 años,Total,,11.1
+ilc_lvho05a,2023,pais,ES,España,De 20 a 24 años,Total,,14
+ilc_lvho05a,2024,pais,ES,España,De 20 a 24 años,Total,,16.6
+ilc_lvho05a,2025,pais,ES,España,De 20 a 24 años,Total,,16.8
+ilc_lvho05a,2004,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,25.5
+ilc_lvho05a,2005,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,18.3
+ilc_lvho05a,2006,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,16
+ilc_lvho05a,2007,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,15.4
+ilc_lvho05a,2008,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,16
+ilc_lvho05a,2009,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,12.8
+ilc_lvho05a,2010,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,12.6
+ilc_lvho05a,2011,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,14.6
+ilc_lvho05a,2012,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,14.9
+ilc_lvho05a,2013,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,14.3
+ilc_lvho05a,2014,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,11.6
+ilc_lvho05a,2015,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,13.1
+ilc_lvho05a,2016,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,15.4
+ilc_lvho05a,2017,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,13.7
+ilc_lvho05a,2018,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,18.7
+ilc_lvho05a,2019,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,18
+ilc_lvho05a,2020,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,22.3
+ilc_lvho05a,2021,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,22.8
+ilc_lvho05a,2022,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,18.8
+ilc_lvho05a,2023,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,19.8
+ilc_lvho05a,2024,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,21.1
+ilc_lvho05a,2025,pais,ES,España,De 20 a 29 años,Por debajo del 60 % de la renta mediana,,24.8
+ilc_lvho05a,2004,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,21.3
+ilc_lvho05a,2005,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,11.4
+ilc_lvho05a,2006,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,6.4
+ilc_lvho05a,2007,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,7
+ilc_lvho05a,2008,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,5.9
+ilc_lvho05a,2009,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,5.8
+ilc_lvho05a,2010,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,6.4
+ilc_lvho05a,2011,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,9.4
+ilc_lvho05a,2012,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,7.1
+ilc_lvho05a,2013,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,6.5
+ilc_lvho05a,2014,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,7
+ilc_lvho05a,2015,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2016,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,6.3
+ilc_lvho05a,2017,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,6.4
+ilc_lvho05a,2018,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,4.7
+ilc_lvho05a,2019,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,7.5
+ilc_lvho05a,2020,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,9.3
+ilc_lvho05a,2021,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,8.8
+ilc_lvho05a,2022,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,9.1
+ilc_lvho05a,2023,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,11.6
+ilc_lvho05a,2024,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,13.3
+ilc_lvho05a,2025,pais,ES,España,De 20 a 29 años,Por encima del 60 % de la renta mediana,,12.8
+ilc_lvho05a,2004,pais,ES,España,De 20 a 29 años,Total,,21.9
+ilc_lvho05a,2005,pais,ES,España,De 20 a 29 años,Total,,12.4
+ilc_lvho05a,2006,pais,ES,España,De 20 a 29 años,Total,,7.8
+ilc_lvho05a,2007,pais,ES,España,De 20 a 29 años,Total,,8.3
+ilc_lvho05a,2008,pais,ES,España,De 20 a 29 años,Total,,7.5
+ilc_lvho05a,2009,pais,ES,España,De 20 a 29 años,Total,,6.9
+ilc_lvho05a,2010,pais,ES,España,De 20 a 29 años,Total,,7.5
+ilc_lvho05a,2011,pais,ES,España,De 20 a 29 años,Total,,10.4
+ilc_lvho05a,2012,pais,ES,España,De 20 a 29 años,Total,,8.8
+ilc_lvho05a,2013,pais,ES,España,De 20 a 29 años,Total,,8.1
+ilc_lvho05a,2014,pais,ES,España,De 20 a 29 años,Total,,8.1
+ilc_lvho05a,2015,pais,ES,España,De 20 a 29 años,Total,,8.5
+ilc_lvho05a,2016,pais,ES,España,De 20 a 29 años,Total,,8.8
+ilc_lvho05a,2017,pais,ES,España,De 20 a 29 años,Total,,8.4
+ilc_lvho05a,2018,pais,ES,España,De 20 a 29 años,Total,,8.3
+ilc_lvho05a,2019,pais,ES,España,De 20 a 29 años,Total,,10.2
+ilc_lvho05a,2020,pais,ES,España,De 20 a 29 años,Total,,12
+ilc_lvho05a,2021,pais,ES,España,De 20 a 29 años,Total,,12
+ilc_lvho05a,2022,pais,ES,España,De 20 a 29 años,Total,,11
+ilc_lvho05a,2023,pais,ES,España,De 20 a 29 años,Total,,13.1
+ilc_lvho05a,2024,pais,ES,España,De 20 a 29 años,Total,,14.7
+ilc_lvho05a,2025,pais,ES,España,De 20 a 29 años,Total,,15
+ilc_lvho05a,2004,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,20.1
+ilc_lvho05a,2005,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,17.5
+ilc_lvho05a,2006,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,17.3
+ilc_lvho05a,2007,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,11.8
+ilc_lvho05a,2008,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,16.4
+ilc_lvho05a,2009,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,13.6
+ilc_lvho05a,2010,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,11.7
+ilc_lvho05a,2011,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,11.7
+ilc_lvho05a,2012,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,9.8
+ilc_lvho05a,2013,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,12.2
+ilc_lvho05a,2014,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,8.7
+ilc_lvho05a,2015,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,9.8
+ilc_lvho05a,2016,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,12.7
+ilc_lvho05a,2017,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,12.4
+ilc_lvho05a,2018,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,19.7
+ilc_lvho05a,2019,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,17.9
+ilc_lvho05a,2020,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,18
+ilc_lvho05a,2021,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,20.5
+ilc_lvho05a,2022,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,20.3
+ilc_lvho05a,2023,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,18.8
+ilc_lvho05a,2024,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,17
+ilc_lvho05a,2025,pais,ES,España,De 25 a 29 años,Por debajo del 60 % de la renta mediana,,23.7
+ilc_lvho05a,2004,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,17.9
+ilc_lvho05a,2005,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,9.7
+ilc_lvho05a,2006,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2007,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,6
+ilc_lvho05a,2008,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,4.7
+ilc_lvho05a,2009,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,4.6
+ilc_lvho05a,2010,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,4.8
+ilc_lvho05a,2011,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,7.9
+ilc_lvho05a,2012,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,6.7
+ilc_lvho05a,2013,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,5.5
+ilc_lvho05a,2014,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,6.3
+ilc_lvho05a,2015,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,5.9
+ilc_lvho05a,2016,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2017,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2018,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,3.4
+ilc_lvho05a,2019,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,6
+ilc_lvho05a,2020,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,9.1
+ilc_lvho05a,2021,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,9.7
+ilc_lvho05a,2022,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,8.9
+ilc_lvho05a,2023,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,11.1
+ilc_lvho05a,2024,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,11.9
+ilc_lvho05a,2025,pais,ES,España,De 25 a 29 años,Por encima del 60 % de la renta mediana,,11
+ilc_lvho05a,2004,pais,ES,España,De 25 a 29 años,Total,,18.2
+ilc_lvho05a,2005,pais,ES,España,De 25 a 29 años,Total,,10.8
+ilc_lvho05a,2006,pais,ES,España,De 25 a 29 años,Total,,7.1
+ilc_lvho05a,2007,pais,ES,España,De 25 a 29 años,Total,,6.9
+ilc_lvho05a,2008,pais,ES,España,De 25 a 29 años,Total,,6.3
+ilc_lvho05a,2009,pais,ES,España,De 25 a 29 años,Total,,5.9
+ilc_lvho05a,2010,pais,ES,España,De 25 a 29 años,Total,,6
+ilc_lvho05a,2011,pais,ES,España,De 25 a 29 años,Total,,8.6
+ilc_lvho05a,2012,pais,ES,España,De 25 a 29 años,Total,,7.3
+ilc_lvho05a,2013,pais,ES,España,De 25 a 29 años,Total,,6.6
+ilc_lvho05a,2014,pais,ES,España,De 25 a 29 años,Total,,6.8
+ilc_lvho05a,2015,pais,ES,España,De 25 a 29 años,Total,,6.8
+ilc_lvho05a,2016,pais,ES,España,De 25 a 29 años,Total,,7.3
+ilc_lvho05a,2017,pais,ES,España,De 25 a 29 años,Total,,8.7
+ilc_lvho05a,2018,pais,ES,España,De 25 a 29 años,Total,,7.5
+ilc_lvho05a,2019,pais,ES,España,De 25 a 29 años,Total,,8.9
+ilc_lvho05a,2020,pais,ES,España,De 25 a 29 años,Total,,10.6
+ilc_lvho05a,2021,pais,ES,España,De 25 a 29 años,Total,,12.1
+ilc_lvho05a,2022,pais,ES,España,De 25 a 29 años,Total,,11
+ilc_lvho05a,2023,pais,ES,España,De 25 a 29 años,Total,,12.3
+ilc_lvho05a,2024,pais,ES,España,De 25 a 29 años,Total,,12.7
+ilc_lvho05a,2025,pais,ES,España,De 25 a 29 años,Total,,13.1
+ilc_lvho05a,2004,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,22.8
+ilc_lvho05a,2005,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,20
+ilc_lvho05a,2006,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,16.9
+ilc_lvho05a,2007,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,16.4
+ilc_lvho05a,2008,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,14.5
+ilc_lvho05a,2009,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,16.9
+ilc_lvho05a,2010,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,12.2
+ilc_lvho05a,2011,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,b,16.5
+ilc_lvho05a,2012,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,15.8
+ilc_lvho05a,2013,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,11.9
+ilc_lvho05a,2014,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,16.2
+ilc_lvho05a,2015,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,11.5
+ilc_lvho05a,2016,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,13.8
+ilc_lvho05a,2017,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,15.6
+ilc_lvho05a,2018,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,13.9
+ilc_lvho05a,2019,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,20
+ilc_lvho05a,2020,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,22.1
+ilc_lvho05a,2021,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,24.4
+ilc_lvho05a,2022,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,21.1
+ilc_lvho05a,2023,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,20.6
+ilc_lvho05a,2024,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,23.1
+ilc_lvho05a,2025,pais,ES,España,De 6 a 11 años,Por debajo del 60 % de la renta mediana,,26.7
+ilc_lvho05a,2004,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,11.7
+ilc_lvho05a,2005,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,8.1
+ilc_lvho05a,2006,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2007,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,5
+ilc_lvho05a,2008,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,5.9
+ilc_lvho05a,2009,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,5
+ilc_lvho05a,2010,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,4.8
+ilc_lvho05a,2011,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,b,6.4
+ilc_lvho05a,2012,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,5.4
+ilc_lvho05a,2013,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,3.6
+ilc_lvho05a,2014,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,4.3
+ilc_lvho05a,2015,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,4.5
+ilc_lvho05a,2016,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,3.4
+ilc_lvho05a,2017,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,5.1
+ilc_lvho05a,2018,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,3.4
+ilc_lvho05a,2019,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,4.4
+ilc_lvho05a,2020,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,7.7
+ilc_lvho05a,2021,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,5.3
+ilc_lvho05a,2022,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2023,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,7
+ilc_lvho05a,2024,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,8.9
+ilc_lvho05a,2025,pais,ES,España,De 6 a 11 años,Por encima del 60 % de la renta mediana,,8.9
+ilc_lvho05a,2004,pais,ES,España,De 6 a 11 años,Total,,14.7
+ilc_lvho05a,2005,pais,ES,España,De 6 a 11 años,Total,,11.3
+ilc_lvho05a,2006,pais,ES,España,De 6 a 11 años,Total,,9.7
+ilc_lvho05a,2007,pais,ES,España,De 6 a 11 años,Total,,8.1
+ilc_lvho05a,2008,pais,ES,España,De 6 a 11 años,Total,,8.2
+ilc_lvho05a,2009,pais,ES,España,De 6 a 11 años,Total,,8.4
+ilc_lvho05a,2010,pais,ES,España,De 6 a 11 años,Total,,7.1
+ilc_lvho05a,2011,pais,ES,España,De 6 a 11 años,Total,b,9.4
+ilc_lvho05a,2012,pais,ES,España,De 6 a 11 años,Total,,8.4
+ilc_lvho05a,2013,pais,ES,España,De 6 a 11 años,Total,,6
+ilc_lvho05a,2014,pais,ES,España,De 6 a 11 años,Total,,7.8
+ilc_lvho05a,2015,pais,ES,España,De 6 a 11 años,Total,,6.6
+ilc_lvho05a,2016,pais,ES,España,De 6 a 11 años,Total,,6.6
+ilc_lvho05a,2017,pais,ES,España,De 6 a 11 años,Total,,8.2
+ilc_lvho05a,2018,pais,ES,España,De 6 a 11 años,Total,,6.3
+ilc_lvho05a,2019,pais,ES,España,De 6 a 11 años,Total,,8.5
+ilc_lvho05a,2020,pais,ES,España,De 6 a 11 años,Total,,11.7
+ilc_lvho05a,2021,pais,ES,España,De 6 a 11 años,Total,,10.9
+ilc_lvho05a,2022,pais,ES,España,De 6 a 11 años,Total,,9.7
+ilc_lvho05a,2023,pais,ES,España,De 6 a 11 años,Total,,10.5
+ilc_lvho05a,2024,pais,ES,España,De 6 a 11 años,Total,,13.1
+ilc_lvho05a,2025,pais,ES,España,De 6 a 11 años,Total,,14
+ilc_lvho05a,2004,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,25.5
+ilc_lvho05a,2005,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,b,22
+ilc_lvho05a,2006,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,21.3
+ilc_lvho05a,2007,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,18.8
+ilc_lvho05a,2008,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,18
+ilc_lvho05a,2009,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,15
+ilc_lvho05a,2010,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,13
+ilc_lvho05a,2011,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,b,16.7
+ilc_lvho05a,2012,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,16.9
+ilc_lvho05a,2013,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,14
+ilc_lvho05a,2014,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,15.7
+ilc_lvho05a,2015,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,16.7
+ilc_lvho05a,2016,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,18.2
+ilc_lvho05a,2017,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,17.7
+ilc_lvho05a,2018,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,14.1
+ilc_lvho05a,2019,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,22.2
+ilc_lvho05a,2020,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,25.4
+ilc_lvho05a,2021,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,19.3
+ilc_lvho05a,2022,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,18.9
+ilc_lvho05a,2023,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,21.3
+ilc_lvho05a,2024,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,23.3
+ilc_lvho05a,2025,pais,ES,España,Menos de 18 años,Por debajo del 60 % de la renta mediana,,26.6
+ilc_lvho05a,2004,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,13.5
+ilc_lvho05a,2005,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,b,8.8
+ilc_lvho05a,2006,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2007,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,5.5
+ilc_lvho05a,2008,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2009,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,5.3
+ilc_lvho05a,2010,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,5.2
+ilc_lvho05a,2011,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,b,6.8
+ilc_lvho05a,2012,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,5.3
+ilc_lvho05a,2013,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,4.6
+ilc_lvho05a,2014,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,4.5
+ilc_lvho05a,2015,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,4.6
+ilc_lvho05a,2016,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,4.3
+ilc_lvho05a,2017,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,4.4
+ilc_lvho05a,2018,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,3.5
+ilc_lvho05a,2019,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,5
+ilc_lvho05a,2020,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,8.1
+ilc_lvho05a,2021,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,5.7
+ilc_lvho05a,2022,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,6.3
+ilc_lvho05a,2023,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2024,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,10.4
+ilc_lvho05a,2025,pais,ES,España,Menos de 18 años,Por encima del 60 % de la renta mediana,,10.3
+ilc_lvho05a,2004,pais,ES,España,Menos de 18 años,Total,,16.5
+ilc_lvho05a,2005,pais,ES,España,Menos de 18 años,Total,b,12.2
+ilc_lvho05a,2006,pais,ES,España,Menos de 18 años,Total,,11.1
+ilc_lvho05a,2007,pais,ES,España,Menos de 18 años,Total,,9
+ilc_lvho05a,2008,pais,ES,España,Menos de 18 años,Total,,9
+ilc_lvho05a,2009,pais,ES,España,Menos de 18 años,Total,,8.2
+ilc_lvho05a,2010,pais,ES,España,Menos de 18 años,Total,,7.5
+ilc_lvho05a,2011,pais,ES,España,Menos de 18 años,Total,b,9.5
+ilc_lvho05a,2012,pais,ES,España,Menos de 18 años,Total,,8.5
+ilc_lvho05a,2013,pais,ES,España,Menos de 18 años,Total,,7.1
+ilc_lvho05a,2014,pais,ES,España,Menos de 18 años,Total,,7.9
+ilc_lvho05a,2015,pais,ES,España,Menos de 18 años,Total,,8.2
+ilc_lvho05a,2016,pais,ES,España,Menos de 18 años,Total,,8.4
+ilc_lvho05a,2017,pais,ES,España,Menos de 18 años,Total,,8.2
+ilc_lvho05a,2018,pais,ES,España,Menos de 18 años,Total,,6.4
+ilc_lvho05a,2019,pais,ES,España,Menos de 18 años,Total,,9.7
+ilc_lvho05a,2020,pais,ES,España,Menos de 18 años,Total,,12.8
+ilc_lvho05a,2021,pais,ES,España,Menos de 18 años,Total,,9.6
+ilc_lvho05a,2022,pais,ES,España,Menos de 18 años,Total,,9.8
+ilc_lvho05a,2023,pais,ES,España,Menos de 18 años,Total,,11.3
+ilc_lvho05a,2024,pais,ES,España,Menos de 18 años,Total,,14.2
+ilc_lvho05a,2025,pais,ES,España,Menos de 18 años,Total,,14.9
+ilc_lvho05a,2004,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,21.5
+ilc_lvho05a,2005,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,19.8
+ilc_lvho05a,2006,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,24.2
+ilc_lvho05a,2007,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,18.1
+ilc_lvho05a,2008,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,19.9
+ilc_lvho05a,2009,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,13.6
+ilc_lvho05a,2010,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,11.7
+ilc_lvho05a,2011,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,b,15.3
+ilc_lvho05a,2012,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,13.7
+ilc_lvho05a,2013,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,11.6
+ilc_lvho05a,2014,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,12
+ilc_lvho05a,2015,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,17.4
+ilc_lvho05a,2016,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,18.5
+ilc_lvho05a,2017,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,20.7
+ilc_lvho05a,2018,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,16.9
+ilc_lvho05a,2019,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,22.5
+ilc_lvho05a,2020,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,30
+ilc_lvho05a,2021,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,15.8
+ilc_lvho05a,2022,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,17.8
+ilc_lvho05a,2023,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,18.8
+ilc_lvho05a,2024,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,21.6
+ilc_lvho05a,2025,pais,ES,España,Menos de 6 años,Por debajo del 60 % de la renta mediana,,27.9
+ilc_lvho05a,2004,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,9.2
+ilc_lvho05a,2005,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,5.9
+ilc_lvho05a,2006,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,4.8
+ilc_lvho05a,2007,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,3
+ilc_lvho05a,2008,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,4.4
+ilc_lvho05a,2009,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,4.5
+ilc_lvho05a,2010,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,4.9
+ilc_lvho05a,2011,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,b,5.1
+ilc_lvho05a,2012,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,3.5
+ilc_lvho05a,2013,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,3.7
+ilc_lvho05a,2014,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,3.7
+ilc_lvho05a,2015,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,3.2
+ilc_lvho05a,2016,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,3.9
+ilc_lvho05a,2017,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,4.4
+ilc_lvho05a,2018,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,2.5
+ilc_lvho05a,2019,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,5.2
+ilc_lvho05a,2020,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,7.3
+ilc_lvho05a,2021,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,4.7
+ilc_lvho05a,2022,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2023,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,5.6
+ilc_lvho05a,2024,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,8.4
+ilc_lvho05a,2025,pais,ES,España,Menos de 6 años,Por encima del 60 % de la renta mediana,,6.9
+ilc_lvho05a,2004,pais,ES,España,Menos de 6 años,Total,,11.8
+ilc_lvho05a,2005,pais,ES,España,Menos de 6 años,Total,,9
+ilc_lvho05a,2006,pais,ES,España,Menos de 6 años,Total,,9.5
+ilc_lvho05a,2007,pais,ES,España,Menos de 6 años,Total,,6.3
+ilc_lvho05a,2008,pais,ES,España,Menos de 6 años,Total,,8.5
+ilc_lvho05a,2009,pais,ES,España,Menos de 6 años,Total,,6.9
+ilc_lvho05a,2010,pais,ES,España,Menos de 6 años,Total,,6.6
+ilc_lvho05a,2011,pais,ES,España,Menos de 6 años,Total,b,7.5
+ilc_lvho05a,2012,pais,ES,España,Menos de 6 años,Total,,5.9
+ilc_lvho05a,2013,pais,ES,España,Menos de 6 años,Total,,5.4
+ilc_lvho05a,2014,pais,ES,España,Menos de 6 años,Total,,6
+ilc_lvho05a,2015,pais,ES,España,Menos de 6 años,Total,,6.8
+ilc_lvho05a,2016,pais,ES,España,Menos de 6 años,Total,,7.5
+ilc_lvho05a,2017,pais,ES,España,Menos de 6 años,Total,,8.7
+ilc_lvho05a,2018,pais,ES,España,Menos de 6 años,Total,,6
+ilc_lvho05a,2019,pais,ES,España,Menos de 6 años,Total,,9.8
+ilc_lvho05a,2020,pais,ES,España,Menos de 6 años,Total,,14
+ilc_lvho05a,2021,pais,ES,España,Menos de 6 años,Total,,7.8
+ilc_lvho05a,2022,pais,ES,España,Menos de 6 años,Total,,8.9
+ilc_lvho05a,2023,pais,ES,España,Menos de 6 años,Total,,9.3
+ilc_lvho05a,2024,pais,ES,España,Menos de 6 años,Total,,12.2
+ilc_lvho05a,2025,pais,ES,España,Menos de 6 años,Total,,12.7
+ilc_lvho05a,2004,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,16.1
+ilc_lvho05a,2005,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,b,13.2
+ilc_lvho05a,2006,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,11.7
+ilc_lvho05a,2007,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,11.5
+ilc_lvho05a,2008,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,11.2
+ilc_lvho05a,2009,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,10
+ilc_lvho05a,2010,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,9.2
+ilc_lvho05a,2011,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,b,11.3
+ilc_lvho05a,2012,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,11.6
+ilc_lvho05a,2013,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,11
+ilc_lvho05a,2014,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,10.8
+ilc_lvho05a,2015,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,11.4
+ilc_lvho05a,2016,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,12.7
+ilc_lvho05a,2017,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,11.3
+ilc_lvho05a,2018,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,11.3
+ilc_lvho05a,2019,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,14.6
+ilc_lvho05a,2020,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,16.6
+ilc_lvho05a,2021,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,13.8
+ilc_lvho05a,2022,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,12.7
+ilc_lvho05a,2023,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,14.5
+ilc_lvho05a,2024,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,16.1
+ilc_lvho05a,2025,pais,ES,España,Total,Por debajo del 60 % de la renta mediana,,17.9
+ilc_lvho05a,2004,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,12.9
+ilc_lvho05a,2005,pais,ES,España,Total,Por encima del 60 % de la renta mediana,b,7.2
+ilc_lvho05a,2006,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,5.2
+ilc_lvho05a,2007,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,4.3
+ilc_lvho05a,2008,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,4.2
+ilc_lvho05a,2009,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,4
+ilc_lvho05a,2010,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,3.9
+ilc_lvho05a,2011,pais,ES,España,Total,Por encima del 60 % de la renta mediana,b,5.3
+ilc_lvho05a,2012,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,4
+ilc_lvho05a,2013,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,3.7
+ilc_lvho05a,2014,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,3.7
+ilc_lvho05a,2015,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,3.8
+ilc_lvho05a,2016,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,3.3
+ilc_lvho05a,2017,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,3.4
+ilc_lvho05a,2018,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,2.9
+ilc_lvho05a,2019,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,3.6
+ilc_lvho05a,2020,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,5.2
+ilc_lvho05a,2021,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,4.3
+ilc_lvho05a,2022,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,5.1
+ilc_lvho05a,2023,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,5.9
+ilc_lvho05a,2024,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,7.4
+ilc_lvho05a,2025,pais,ES,España,Total,Por encima del 60 % de la renta mediana,,7.4
+ilc_lvho05a,2004,pais,ES,España,Total,Total,,13.6
+ilc_lvho05a,2005,pais,ES,España,Total,Total,b,8.4
+ilc_lvho05a,2006,pais,ES,España,Total,Total,,6.5
+ilc_lvho05a,2007,pais,ES,España,Total,Total,,5.8
+ilc_lvho05a,2008,pais,ES,España,Total,Total,,5.6
+ilc_lvho05a,2009,pais,ES,España,Total,Total,,5.2
+ilc_lvho05a,2010,pais,ES,España,Total,Total,,5
+ilc_lvho05a,2011,pais,ES,España,Total,Total,b,6.6
+ilc_lvho05a,2012,pais,ES,España,Total,Total,,5.6
+ilc_lvho05a,2013,pais,ES,España,Total,Total,,5.2
+ilc_lvho05a,2014,pais,ES,España,Total,Total,,5.3
+ilc_lvho05a,2015,pais,ES,España,Total,Total,,5.5
+ilc_lvho05a,2016,pais,ES,España,Total,Total,,5.4
+ilc_lvho05a,2017,pais,ES,España,Total,Total,,5.1
+ilc_lvho05a,2018,pais,ES,España,Total,Total,,4.7
+ilc_lvho05a,2019,pais,ES,España,Total,Total,,5.9
+ilc_lvho05a,2020,pais,ES,España,Total,Total,,7.6
+ilc_lvho05a,2021,pais,ES,España,Total,Total,,6.4
+ilc_lvho05a,2022,pais,ES,España,Total,Total,,6.6
+ilc_lvho05a,2023,pais,ES,España,Total,Total,,7.6
+ilc_lvho05a,2024,pais,ES,España,Total,Total,,9.1
+ilc_lvho05a,2025,pais,ES,España,Total,Total,,9.5

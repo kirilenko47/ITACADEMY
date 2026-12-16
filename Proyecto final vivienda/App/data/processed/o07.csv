@@ -1,0 +1,217 @@
+tabla,periodo,nivel,codigo,territorio,categoria,valor
+59531,2021,nacional,00,España,Viviendas de uso esporádico,2517628
+59531,2021,nacional,00,España,Viviendas totales,26623708
+59531,2021,nacional,00,España,Viviendas vacías,3828307
+59531,2021,ccaa,01,Andalucía,Viviendas de uso esporádico,415900
+59531,2021,ccaa,01,Andalucía,Viviendas totales,4673007
+59531,2021,ccaa,01,Andalucía,Viviendas vacías,641572
+59531,2021,ccaa,02,Aragón,Viviendas de uso esporádico,92135
+59531,2021,ccaa,02,Aragón,Viviendas totales,841353
+59531,2021,ccaa,02,Aragón,Viviendas vacías,129266
+59531,2021,ccaa,03,"Asturias, Principado de",Viviendas de uso esporádico,77595
+59531,2021,ccaa,03,"Asturias, Principado de",Viviendas totales,674342
+59531,2021,ccaa,03,"Asturias, Principado de",Viviendas vacías,100714
+59531,2021,ccaa,04,"Balears, Illes",Viviendas de uso esporádico,44802
+59531,2021,ccaa,04,"Balears, Illes",Viviendas totales,652123
+59531,2021,ccaa,04,"Balears, Illes",Viviendas vacías,105632
+59531,2021,ccaa,05,Canarias,Viviendas de uso esporádico,83719
+59531,2021,ccaa,05,Canarias,Viviendas totales,1088700
+59531,2021,ccaa,05,Canarias,Viviendas vacías,211452
+59531,2021,ccaa,06,Cantabria,Viviendas de uso esporádico,59677
+59531,2021,ccaa,06,Cantabria,Viviendas totales,383642
+59531,2021,ccaa,06,Cantabria,Viviendas vacías,49372
+59531,2021,ccaa,07,Castilla y León,Viviendas de uso esporádico,254974
+59531,2021,ccaa,07,Castilla y León,Viviendas totales,1829895
+59531,2021,ccaa,07,Castilla y León,Viviendas vacías,354681
+59531,2021,ccaa,08,Castilla - La Mancha,Viviendas de uso esporádico,135783
+59531,2021,ccaa,08,Castilla - La Mancha,Viviendas totales,1347273
+59531,2021,ccaa,08,Castilla - La Mancha,Viviendas vacías,303226
+59531,2021,ccaa,09,Cataluña,Viviendas de uso esporádico,322149
+59531,2021,ccaa,09,Cataluña,Viviendas totales,3915127
+59531,2021,ccaa,09,Cataluña,Viviendas vacías,417652
+59531,2021,ccaa,10,Comunitat Valenciana,Viviendas de uso esporádico,369769
+59531,2021,ccaa,10,Comunitat Valenciana,Viviendas totales,3285786
+59531,2021,ccaa,10,Comunitat Valenciana,Viviendas vacías,459765
+59531,2021,ccaa,11,Extremadura,Viviendas de uso esporádico,74247
+59531,2021,ccaa,11,Extremadura,Viviendas totales,698505
+59531,2021,ccaa,11,Extremadura,Viviendas vacías,123000
+59531,2021,ccaa,12,Galicia,Viviendas de uso esporádico,142189
+59531,2021,ccaa,12,Galicia,Viviendas totales,1757739
+59531,2021,ccaa,12,Galicia,Viviendas vacías,506351
+59531,2021,ccaa,13,"Madrid, Comunidad de",Viviendas de uso esporádico,186655
+59531,2021,ccaa,13,"Madrid, Comunidad de",Viviendas totales,2956941
+59531,2021,ccaa,13,"Madrid, Comunidad de",Viviendas vacías,187586
+59531,2021,ccaa,14,"Murcia, Región de",Viviendas de uso esporádico,85273
+59531,2021,ccaa,14,"Murcia, Región de",Viviendas totales,844100
+59531,2021,ccaa,14,"Murcia, Región de",Viviendas vacías,103111
+59531,2021,ccaa,15,"Navarra, Comunidad Foral de",Viviendas de uso esporádico,32379
+59531,2021,ccaa,15,"Navarra, Comunidad Foral de",Viviendas totales,331104
+59531,2021,ccaa,15,"Navarra, Comunidad Foral de",Viviendas vacías,32856
+59531,2021,ccaa,16,País Vasco,Viviendas de uso esporádico,104478
+59531,2021,ccaa,16,País Vasco,Viviendas totales,1075076
+59531,2021,ccaa,16,País Vasco,Viviendas vacías,69692
+59531,2021,ccaa,17,"Rioja, La",Viviendas de uso esporádico,31997
+59531,2021,ccaa,17,"Rioja, La",Viviendas totales,211333
+59531,2021,ccaa,17,"Rioja, La",Viviendas vacías,25344
+59531,2021,ccaa,18,Ceuta,Viviendas de uso esporádico,1778
+59531,2021,ccaa,18,Ceuta,Viviendas totales,28315
+59531,2021,ccaa,18,Ceuta,Viviendas vacías,4089
+59531,2021,ccaa,19,Melilla,Viviendas de uso esporádico,2129
+59531,2021,ccaa,19,Melilla,Viviendas totales,29347
+59531,2021,ccaa,19,Melilla,Viviendas vacías,2946
+59531,2021,provincia,01,Araba/Álava,Viviendas de uso esporádico,17874
+59531,2021,provincia,01,Araba/Álava,Viviendas totales,168086
+59531,2021,provincia,01,Araba/Álava,Viviendas vacías,10965
+59531,2021,provincia,02,Albacete,Viviendas de uso esporádico,27130
+59531,2021,provincia,02,Albacete,Viviendas totales,241313
+59531,2021,provincia,02,Albacete,Viviendas vacías,39770
+59531,2021,provincia,03,Alicante/Alacant,Viviendas de uso esporádico,163228
+59531,2021,provincia,03,Alicante/Alacant,Viviendas totales,1350006
+59531,2021,provincia,03,Alicante/Alacant,Viviendas vacías,209487
+59531,2021,provincia,04,Almería,Viviendas de uso esporádico,45653
+59531,2021,provincia,04,Almería,Viviendas totales,433763
+59531,2021,provincia,04,Almería,Viviendas vacías,73222
+59531,2021,provincia,05,Ávila,Viviendas de uso esporádico,30781
+59531,2021,provincia,05,Ávila,Viviendas totales,171947
+59531,2021,provincia,05,Ávila,Viviendas vacías,37205
+59531,2021,provincia,06,Badajoz,Viviendas de uso esporádico,38008
+59531,2021,provincia,06,Badajoz,Viviendas totales,398348
+59531,2021,provincia,06,Badajoz,Viviendas vacías,61918
+59531,2021,provincia,07,"Balears, Illes",Viviendas de uso esporádico,44802
+59531,2021,provincia,07,"Balears, Illes",Viviendas totales,652123
+59531,2021,provincia,07,"Balears, Illes",Viviendas vacías,105632
+59531,2021,provincia,08,Barcelona,Viviendas de uso esporádico,166090
+59531,2021,provincia,08,Barcelona,Viviendas totales,2597046
+59531,2021,provincia,08,Barcelona,Viviendas vacías,213002
+59531,2021,provincia,09,Burgos,Viviendas de uso esporádico,43554
+59531,2021,provincia,09,Burgos,Viviendas totales,275639
+59531,2021,provincia,09,Burgos,Viviendas vacías,47811
+59531,2021,provincia,10,Cáceres,Viviendas de uso esporádico,36239
+59531,2021,provincia,10,Cáceres,Viviendas totales,300157
+59531,2021,provincia,10,Cáceres,Viviendas vacías,61082
+59531,2021,provincia,11,Cádiz,Viviendas de uso esporádico,64038
+59531,2021,provincia,11,Cádiz,Viviendas totales,648306
+59531,2021,provincia,11,Cádiz,Viviendas vacías,70177
+59531,2021,provincia,12,Castellón/Castelló,Viviendas de uso esporádico,66405
+59531,2021,provincia,12,Castellón/Castelló,Viviendas totales,446872
+59531,2021,provincia,12,Castellón/Castelló,Viviendas vacías,77732
+59531,2021,provincia,13,Ciudad Real,Viviendas de uso esporádico,24664
+59531,2021,provincia,13,Ciudad Real,Viviendas totales,313180
+59531,2021,provincia,13,Ciudad Real,Viviendas vacías,91113
+59531,2021,provincia,14,Córdoba,Viviendas de uso esporádico,30237
+59531,2021,provincia,14,Córdoba,Viviendas totales,414025
+59531,2021,provincia,14,Córdoba,Viviendas vacías,52951
+59531,2021,provincia,15,"Coruña, A",Viviendas de uso esporádico,54336
+59531,2021,provincia,15,"Coruña, A",Viviendas totales,686961
+59531,2021,provincia,15,"Coruña, A",Viviendas vacías,163194
+59531,2021,provincia,16,Cuenca,Viviendas de uso esporádico,23284
+59531,2021,provincia,16,Cuenca,Viviendas totales,165616
+59531,2021,provincia,16,Cuenca,Viviendas vacías,41008
+59531,2021,provincia,17,Girona,Viviendas de uso esporádico,61619
+59531,2021,provincia,17,Girona,Viviendas totales,507421
+59531,2021,provincia,17,Girona,Viviendas vacías,76222
+59531,2021,provincia,18,Granada,Viviendas de uso esporádico,57279
+59531,2021,provincia,18,Granada,Viviendas totales,573692
+59531,2021,provincia,18,Granada,Viviendas vacías,90443
+59531,2021,provincia,19,Guadalajara,Viviendas de uso esporádico,20646
+59531,2021,provincia,19,Guadalajara,Viviendas totales,187779
+59531,2021,provincia,19,Guadalajara,Viviendas vacías,42469
+59531,2021,provincia,20,Gipuzkoa,Viviendas de uso esporádico,31317
+59531,2021,provincia,20,Gipuzkoa,Viviendas totales,350286
+59531,2021,provincia,20,Gipuzkoa,Viviendas vacías,24710
+59531,2021,provincia,21,Huelva,Viviendas de uso esporádico,44614
+59531,2021,provincia,21,Huelva,Viviendas totales,320045
+59531,2021,provincia,21,Huelva,Viviendas vacías,42246
+59531,2021,provincia,22,Huesca,Viviendas de uso esporádico,27175
+59531,2021,provincia,22,Huesca,Viviendas totales,171843
+59531,2021,provincia,22,Huesca,Viviendas vacías,29229
+59531,2021,provincia,23,Jaén,Viviendas de uso esporádico,31194
+59531,2021,provincia,23,Jaén,Viviendas totales,373720
+59531,2021,provincia,23,Jaén,Viviendas vacías,62393
+59531,2021,provincia,24,León,Viviendas de uso esporádico,43383
+59531,2021,provincia,24,León,Viviendas totales,354725
+59531,2021,provincia,24,León,Viviendas vacías,88307
+59531,2021,provincia,25,Lleida,Viviendas de uso esporádico,24608
+59531,2021,provincia,25,Lleida,Viviendas totales,256081
+59531,2021,provincia,25,Lleida,Viviendas vacías,40500
+59531,2021,provincia,26,"Rioja, La",Viviendas de uso esporádico,31997
+59531,2021,provincia,26,"Rioja, La",Viviendas totales,211333
+59531,2021,provincia,26,"Rioja, La",Viviendas vacías,25344
+59531,2021,provincia,27,Lugo,Viviendas de uso esporádico,25555
+59531,2021,provincia,27,Lugo,Viviendas totales,269067
+59531,2021,provincia,27,Lugo,Viviendas vacías,100487
+59531,2021,provincia,28,Madrid,Viviendas de uso esporádico,186655
+59531,2021,provincia,28,Madrid,Viviendas totales,2956941
+59531,2021,provincia,28,Madrid,Viviendas vacías,187586
+59531,2021,provincia,29,Málaga,Viviendas de uso esporádico,89735
+59531,2021,provincia,29,Málaga,Viviendas totales,996557
+59531,2021,provincia,29,Málaga,Viviendas vacías,152843
+59531,2021,provincia,30,Murcia,Viviendas de uso esporádico,85273
+59531,2021,provincia,30,Murcia,Viviendas totales,844100
+59531,2021,provincia,30,Murcia,Viviendas vacías,103111
+59531,2021,provincia,31,Navarra,Viviendas de uso esporádico,32379
+59531,2021,provincia,31,Navarra,Viviendas totales,331104
+59531,2021,provincia,31,Navarra,Viviendas vacías,32856
+59531,2021,provincia,32,Ourense,Viviendas de uso esporádico,20873
+59531,2021,provincia,32,Ourense,Viviendas totales,272883
+59531,2021,provincia,32,Ourense,Viviendas vacías,119280
+59531,2021,provincia,33,Asturias,Viviendas de uso esporádico,77595
+59531,2021,provincia,33,Asturias,Viviendas totales,674342
+59531,2021,provincia,33,Asturias,Viviendas vacías,100714
+59531,2021,provincia,34,Palencia,Viviendas de uso esporádico,18392
+59531,2021,provincia,34,Palencia,Viviendas totales,116431
+59531,2021,provincia,34,Palencia,Viviendas vacías,17799
+59531,2021,provincia,35,"Palmas, Las",Viviendas de uso esporádico,37716
+59531,2021,provincia,35,"Palmas, Las",Viviendas totales,551237
+59531,2021,provincia,35,"Palmas, Las",Viviendas vacías,100486
+59531,2021,provincia,36,Pontevedra,Viviendas de uso esporádico,41425
+59531,2021,provincia,36,Pontevedra,Viviendas totales,528828
+59531,2021,provincia,36,Pontevedra,Viviendas vacías,123390
+59531,2021,provincia,37,Salamanca,Viviendas de uso esporádico,33662
+59531,2021,provincia,37,Salamanca,Viviendas totales,246123
+59531,2021,provincia,37,Salamanca,Viviendas vacías,40669
+59531,2021,provincia,38,Santa Cruz de Tenerife,Viviendas de uso esporádico,46003
+59531,2021,provincia,38,Santa Cruz de Tenerife,Viviendas totales,537463
+59531,2021,provincia,38,Santa Cruz de Tenerife,Viviendas vacías,110966
+59531,2021,provincia,39,Cantabria,Viviendas de uso esporádico,59677
+59531,2021,provincia,39,Cantabria,Viviendas totales,383642
+59531,2021,provincia,39,Cantabria,Viviendas vacías,49372
+59531,2021,provincia,40,Segovia,Viviendas de uso esporádico,15521
+59531,2021,provincia,40,Segovia,Viviendas totales,128255
+59531,2021,provincia,40,Segovia,Viviendas vacías,34784
+59531,2021,provincia,41,Sevilla,Viviendas de uso esporádico,53150
+59531,2021,provincia,41,Sevilla,Viviendas totales,912899
+59531,2021,provincia,41,Sevilla,Viviendas vacías,97297
+59531,2021,provincia,42,Soria,Viviendas de uso esporádico,13400
+59531,2021,provincia,42,Soria,Viviendas totales,84255
+59531,2021,provincia,42,Soria,Viviendas vacías,21075
+59531,2021,provincia,43,Tarragona,Viviendas de uso esporádico,69832
+59531,2021,provincia,43,Tarragona,Viviendas totales,554579
+59531,2021,provincia,43,Tarragona,Viviendas vacías,87928
+59531,2021,provincia,44,Teruel,Viviendas de uso esporádico,19200
+59531,2021,provincia,44,Teruel,Viviendas totales,125711
+59531,2021,provincia,44,Teruel,Viviendas vacías,33010
+59531,2021,provincia,45,Toledo,Viviendas de uso esporádico,40059
+59531,2021,provincia,45,Toledo,Viviendas totales,439385
+59531,2021,provincia,45,Toledo,Viviendas vacías,88866
+59531,2021,provincia,46,Valencia/València,Viviendas de uso esporádico,140136
+59531,2021,provincia,46,Valencia/València,Viviendas totales,1488908
+59531,2021,provincia,46,Valencia/València,Viviendas vacías,172546
+59531,2021,provincia,47,Valladolid,Viviendas de uso esporádico,35024
+59531,2021,provincia,47,Valladolid,Viviendas totales,296910
+59531,2021,provincia,47,Valladolid,Viviendas vacías,26627
+59531,2021,provincia,48,Bizkaia,Viviendas de uso esporádico,55287
+59531,2021,provincia,48,Bizkaia,Viviendas totales,556704
+59531,2021,provincia,48,Bizkaia,Viviendas vacías,34017
+59531,2021,provincia,49,Zamora,Viviendas de uso esporádico,21257
+59531,2021,provincia,49,Zamora,Viviendas totales,155610
+59531,2021,provincia,49,Zamora,Viviendas vacías,40404
+59531,2021,provincia,50,Zaragoza,Viviendas de uso esporádico,45760
+59531,2021,provincia,50,Zaragoza,Viviendas totales,543799
+59531,2021,provincia,50,Zaragoza,Viviendas vacías,67027
+59531,2021,provincia,51,Ceuta,Viviendas de uso esporádico,1778
+59531,2021,provincia,51,Ceuta,Viviendas totales,28315
+59531,2021,provincia,51,Ceuta,Viviendas vacías,4089
+59531,2021,provincia,52,Melilla,Viviendas de uso esporádico,2129
+59531,2021,provincia,52,Melilla,Viviendas totales,29347
+59531,2021,provincia,52,Melilla,Viviendas vacías,2946

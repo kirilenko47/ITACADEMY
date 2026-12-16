@@ -1,0 +1,34 @@
+tabla,periodo,nivel,codigo,territorio,valor
+ph4_2,2022,agregado,EU,Media de la UE (países con dato),7.990085845290703
+ph4_2,2022,agregado,OECD,Media de la OCDE (países con dato),7.072980149567512
+ph4_2,2019,pais,AT,Austria,23.6
+ph4_2,2021,pais,AU,Australia,3.227403537714233
+ph4_2,2018,pais,BE,Bélgica,4.170274267366611
+ph4_2,2022,pais,CA,Canadá,3.472192583808819
+ph4_2,2013,pais,CH,Suiza,8
+ph4_2,2019,pais,CO,Colombia,0.006430108858373482
+ph4_2,2021,pais,CZ,Chequia,3.617056299090286
+ph4_2,2021,pais,DE,Alemania,2.556640239761646
+ph4_2,2022,pais,DK,Dinamarca,21.333333333333336
+ph4_2,2017,pais,EE,Estonia,1.0700744598236718
+ph4_2,2019,pais,ES,España,1.1308203126523195
+ph4_2,2021,pais,FI,Finlandia,10.938783450102127
+ph4_2,2018,pais,FR,Francia,14.007707129094413
+ph4_2,2018,pais,HU,Hungría,2.6468463296188904
+ph4_2,2016,pais,IE,Irlanda,12.695861791884292
+ph4_2,2023,pais,IL,Israel,1.770687237026648
+ph4_2,2016,pais,IS,Islandia,11.095305832147938
+ph4_2,2022,pais,IT,Italia,2.402509010822031
+ph4_2,2018,pais,JP,Japón,3.079621916052547
+ph4_2,2018,pais,KR,Corea del Sur,8.9
+ph4_2,2020,pais,LT,Lituania,0.8107665263468778
+ph4_2,2016,pais,LV,Letonia,1.890732292242405
+ph4_2,2021,pais,NL,Países Bajos,34.068381040155124
+ph4_2,2022,pais,NO,Noruega,4.102399843224643
+ph4_2,2020,pais,NZ,Nueva Zelanda,3.8118940218800224
+ph4_2,2020,pais,PL,Polonia,6.645128648985935
+ph4_2,2021,pais,PT,Portugal,1.058791155508831
+ph4_2,2018,pais,SI,Eslovenia,4.670369322948997
+ph4_2,2021,pais,SK,Eslovaquia,2.4975554507856104
+ph4_2,2022,pais,UK,Reino Unido,16.36391848080023
+ph4_2,2019,pais,US,Estados Unidos,3.620900014556041

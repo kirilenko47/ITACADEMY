@@ -1,0 +1,86 @@
+tabla,periodo,nivel,codigo,territorio,sexo,lugar_pernoctacion,valor
+54070,2022,nacional,00,España,Ambos sexos,Albergue o residencia,11334
+54070,2022,nacional,00,España,Ambos sexos,Alojamientos de fortuna,2769
+54070,2022,nacional,00,España,Ambos sexos,Centro de acogida a mujeres maltratadas,49
+54070,2022,nacional,00,España,Ambos sexos,Centros de ayuda al refugiado,115
+54070,2022,nacional,00,España,Ambos sexos,En espacio público,4508
+54070,2022,nacional,00,España,Ambos sexos,Pensión pagada por una ONG u organismo,1863
+54070,2022,nacional,00,España,Ambos sexos,Piso facilitado por una ONG u organismo,5206
+54070,2022,nacional,00,España,Ambos sexos,Piso ocupado,2709
+epsh2022,2012,nacional,00,España,Ambos sexos,Total,22938
+54070,2022,nacional,00,España,Ambos sexos,Total,28552
+54070,2022,nacional,00,España,Hombres,Albergue o residencia,8560
+54070,2022,nacional,00,España,Hombres,Alojamientos de fortuna,2590
+54070,2022,nacional,00,España,Hombres,Centro de acogida a mujeres maltratadas,0
+54070,2022,nacional,00,España,Hombres,Centros de ayuda al refugiado,84
+54070,2022,nacional,00,España,Hombres,En espacio público,4181
+54070,2022,nacional,00,España,Hombres,Pensión pagada por una ONG u organismo,1435
+54070,2022,nacional,00,España,Hombres,Piso facilitado por una ONG u organismo,3289
+54070,2022,nacional,00,España,Hombres,Piso ocupado,1760
+54070,2022,nacional,00,España,Hombres,Total,21900
+54070,2022,nacional,00,España,Mujeres,Albergue o residencia,2774
+54070,2022,nacional,00,España,Mujeres,Alojamientos de fortuna,179
+54070,2022,nacional,00,España,Mujeres,Centro de acogida a mujeres maltratadas,49
+54070,2022,nacional,00,España,Mujeres,Centros de ayuda al refugiado,31
+54070,2022,nacional,00,España,Mujeres,En espacio público,327
+54070,2022,nacional,00,España,Mujeres,Pensión pagada por una ONG u organismo,427
+54070,2022,nacional,00,España,Mujeres,Piso facilitado por una ONG u organismo,1917
+54070,2022,nacional,00,España,Mujeres,Piso ocupado,949
+54070,2022,nacional,00,España,Mujeres,Total,6652
+54265,2022,ccaa,01,Andalucía,Ambos sexos,Total,5539
+54265,2022,ccaa,01,Andalucía,Hombres,Total,4039
+54265,2022,ccaa,01,Andalucía,Mujeres,Total,1500
+54265,2022,ccaa,02,Aragón,Ambos sexos,Total,1120
+54265,2022,ccaa,02,Aragón,Hombres,Total,877
+54265,2022,ccaa,02,Aragón,Mujeres,Total,243
+54265,2022,ccaa,03,"Asturias, Principado de",Ambos sexos,Total,1178
+54265,2022,ccaa,03,"Asturias, Principado de",Hombres,Total,877
+54265,2022,ccaa,03,"Asturias, Principado de",Mujeres,Total,301
+54265,2022,ccaa,04,"Balears, Illes",Ambos sexos,Total,535
+54265,2022,ccaa,04,"Balears, Illes",Hombres,Total,320
+54265,2022,ccaa,04,"Balears, Illes",Mujeres,Total,215
+54265,2022,ccaa,05,Canarias,Ambos sexos,Total,947
+54265,2022,ccaa,05,Canarias,Hombres,Total,671
+54265,2022,ccaa,05,Canarias,Mujeres,Total,276
+54265,2022,ccaa,06,Cantabria,Ambos sexos,Total,570
+54265,2022,ccaa,06,Cantabria,Hombres,Total,510
+54265,2022,ccaa,06,Cantabria,Mujeres,Total,60
+54265,2022,ccaa,07,Castilla y León,Ambos sexos,Total,2269
+54265,2022,ccaa,07,Castilla y León,Hombres,Total,1919
+54265,2022,ccaa,07,Castilla y León,Mujeres,Total,350
+54265,2022,ccaa,08,Castilla - La Mancha,Ambos sexos,Total,392
+54265,2022,ccaa,08,Castilla - La Mancha,Hombres,Total,299
+54265,2022,ccaa,08,Castilla - La Mancha,Mujeres,Total,92
+54265,2022,ccaa,09,Cataluña,Ambos sexos,Total,2323
+54265,2022,ccaa,09,Cataluña,Hombres,Total,1357
+54265,2022,ccaa,09,Cataluña,Mujeres,Total,965
+54265,2022,ccaa,10,Comunitat Valenciana,Ambos sexos,Total,547
+54265,2022,ccaa,10,Comunitat Valenciana,Hombres,Total,417
+54265,2022,ccaa,10,Comunitat Valenciana,Mujeres,Total,130
+54265,2022,ccaa,11,Extremadura,Ambos sexos,Total,305
+54265,2022,ccaa,11,Extremadura,Hombres,Total,250
+54265,2022,ccaa,11,Extremadura,Mujeres,Total,56
+54265,2022,ccaa,12,Galicia,Ambos sexos,Total,2387
+54265,2022,ccaa,12,Galicia,Hombres,Total,1889
+54265,2022,ccaa,12,Galicia,Mujeres,Total,498
+54265,2022,ccaa,13,"Madrid, Comunidad de",Ambos sexos,Total,4146
+54265,2022,ccaa,13,"Madrid, Comunidad de",Hombres,Total,3474
+54265,2022,ccaa,13,"Madrid, Comunidad de",Mujeres,Total,672
+54265,2022,ccaa,14,"Murcia, Región de",Ambos sexos,Total,618
+54265,2022,ccaa,14,"Murcia, Región de",Hombres,Total,523
+54265,2022,ccaa,14,"Murcia, Región de",Mujeres,Total,94
+54265,2022,ccaa,15,"Navarra, Comunidad Foral de",Ambos sexos,Total,603
+54265,2022,ccaa,15,"Navarra, Comunidad Foral de",Hombres,Total,468
+54265,2022,ccaa,15,"Navarra, Comunidad Foral de",Mujeres,Total,135
+54265,2022,ccaa,16,País Vasco,Ambos sexos,Total,4456
+54265,2022,ccaa,16,País Vasco,Hombres,Total,3484
+54265,2022,ccaa,16,País Vasco,Mujeres,Total,972
+54265,2022,ccaa,17,"Rioja, La",Ambos sexos,Total,158
+54265,2022,ccaa,17,"Rioja, La",Hombres,Total,79
+54265,2022,ccaa,17,"Rioja, La",Mujeres,Total,79
+54265,2022,ccaa,18,Ceuta,Ambos sexos,Total,323
+54265,2022,ccaa,18,Ceuta,Hombres,Total,323
+54265,2022,ccaa,18,Ceuta,Mujeres,Total,0
+54265,2022,ccaa,19,Melilla,Ambos sexos,Total,136
+54265,2022,ccaa,19,Melilla,Hombres,Total,122
+54265,2022,ccaa,19,Melilla,Mujeres,Total,14
