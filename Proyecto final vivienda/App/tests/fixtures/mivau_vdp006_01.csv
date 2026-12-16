@@ -1,0 +1,13 @@
+﻿Año;Trimestre;Valor;Régimen;CPRO;Provincia;Comunidad_Autónoma;CODAUTO
+1995;1;;Libre;null;Ceuta y Melilla;Ceuta y Melilla;0
+2026;2;1650.4;Libre;null;Ceuta y Melilla;Ceuta y Melilla;0
+2026;2;2355;Libre;;Total;Total nacional;
+2026;2;1247;Protegida;;Total;Total nacional;
+2026;2;1981.6;Libre;;Total;Andalucía;1
+2026;2;1490.2;Libre;4;Almería;Andalucía;1
+2026;2;2650.3;Libre;3;Alicante/Alacant;Comunitat Valenciana;10
+2026;2;1700.4;Libre;;Total;Asturias, Principado de;3
+2026;2;1400.6;Libre;;Total;Murcia, Region de;
+2026;2;1850.1;Libre;;Total;Navarra, Comunidad Foral de;15
+2019;2;1049.1;Protegida;39;Cantabria;Cantabria;6
+2019;2;;Protegida;51;Ceuta;Ceuta;18

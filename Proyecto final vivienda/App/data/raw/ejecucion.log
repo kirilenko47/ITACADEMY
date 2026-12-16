@@ -1,0 +1,421 @@
+## Dependencias (schedule, ejecución 49419923650)
+lxml==6.1.3
+openpyxl==3.1.5
+pandas==3.0.5
+pyshp==3.1.6
+pytest==9.1.1
+requests==2.34.2
+streamlit==1.67.0
+xlrd==2.0.2
+## Caché
+Restaurada: raw-2026-12-47999176836-1. Ficheros: 126.
+## Tests de la descarga
+......................................................................   [100%]
+70 passed in 0.50s
+## Plan
+Modo: todas. Claves: todas o ninguna, según el modo
+## Descarga
+ok    200    1386368 ine_79563 
+ok    200     131607 ine_79540 
+ok    200    1172395 ine_76125 
+ok    200   29079232 ine_76136 
+ok    200     123132 ine_76134 
+ok    200     106312 ine_59056 
+ok    200     219558 ine_59057 
+ok    200      29648 ine_59004 
+ok    200     275094 ine_59058 
+ok    200     567161 ine_59059 
+ok    200      76407 ine_59005 
+ok    200     908986 ine_59060 
+ok    200     779446 ine_59061 
+ok    200    9723153 ine_76127 
+ok    200        775 ine_72975 
+ok    200    5999305 ine_6150 
+ok    200     471777 ine_6155 
+ok    200    4546154 ine_13896 
+ok    200   11104112 ine_3200 
+ok    200      41167 ine_24457 
+ok    200      41430 ine_24456 
+ok    200      10052 ine_24458 
+ok    200     212844 ine_39364 
+ok    200   30875207 ine_39363 
+ok    200      51466 ine_39365 
+ok    200    8262691 ine_39366 
+ok    200       4224 ine_60135 
+ok    200     119328 ine_60131 
+ok    200     283703 ine_60133 
+ok    200        616 ine_60136 
+ok    200      19132 ine_60132 
+ok    200      44609 ine_60134 
+ok    200     234610 ine_65269 
+ok    200    3071884 ine_56934 
+ok    200  194990771 ine_56945 
+ok    200    2945322 ine_59583 
+ok    200     137520 ine_79276 
+ok    200     142023 ine_79273 
+ok    200     143033 ine_69758 
+ok    200     295846 ine_62275 
+ok    200      48037 ine_9949 
+ok    200     416148 ine_53689 
+ok    200     195562 ine_28192 
+ok    200     111416 ine_9994 
+ok    200     130434 ine_9997 
+ok    200     454976 ine_54562 
+ok    200     578792 ine_36643 
+ok    200    5119536 ine_36680 
+ok    200     485651 ine_36649 
+ok    200     485233 ine_36651 
+ok    200     514225 ine_36647 
+ok    200     618178 ine_36646 
+ok    200     855672 ine_6526 
+ok    200     846774 ine_6524 
+ok    200     260262 ine_6506 
+ok    200    6569091 ine_6149 
+ok    200     514173 ine_6154 
+ok    200    6351072 ine_59531 
+ok    200       3843 ine_59515 
+ok    200       2955 ine_59519 
+ok    200     268155 ine_59524 
+ok    200       2837 ine_54265 
+ok    200       1161 ine_54070 
+ok    200       5976 ine_75682 
+ok    200       7348 ine_59552 
+ok    200       5690 ine_59535 
+ok    200     688965 mivau_vdp006_01 
+ok    200    1662081 mivau_vdp003_01 
+ok    200    1310097 mivau_vdp005_01 
+ok    200    4866190 mivau_vdp007_01 
+ok    200     200986 mivau_vdp002_01 
+ok    200    3827289 mivau_vdp004_01 
+error 503        326 bol_35101000 HTTP 503: Service Unavailable
+error 503        326 bol_35102500 HTTP 503: Service Unavailable
+error 503        326 bol_35101500 HTTP 503: Service Unavailable
+error 503        326 bol_35102000 HTTP 503: Service Unavailable
+error 503        326 bol_35103500 HTTP 503: Service Unavailable
+error 503        326 bol_34010110 HTTP 503: Service Unavailable
+error 503        326 bol_34010180 HTTP 503: Service Unavailable
+error 503        326 bol_34010190 HTTP 503: Service Unavailable
+error 503        326 bol_34020150 HTTP 503: Service Unavailable
+error 503        326 bol_340101d0 HTTP 503: Service Unavailable
+error 503        326 bol_32100500 HTTP 503: Service Unavailable
+error 503        326 bol_32101000 HTTP 503: Service Unavailable
+error 503        326 bol_32200500 HTTP 503: Service Unavailable
+error 503        326 bol_32201000 HTTP 503: Service Unavailable
+error 503        326 bol_31202000 HTTP 503: Service Unavailable
+error 503        326 bol_31205000 HTTP 503: Service Unavailable
+error 503        326 bol_31303000 HTTP 503: Service Unavailable
+error 503        326 bol_31306000 HTTP 503: Service Unavailable
+error 503        326 bol_33100500 HTTP 503: Service Unavailable
+error 503        326 bol_33102000 HTTP 503: Service Unavailable
+error 503        326 bolc_09011600 HTTP 503: Service Unavailable
+error 503        326 bolc_09010600 HTTP 503: Service Unavailable
+ok    200     309257 bde_si_1_5 
+ok    200     457279 eurostat_prc_hpi_q 
+ok    200      56230 eurostat_irt_st_m 
+ok    200       5067 eurostat_yth_demo_030 
+ok    200      77208 eurostat_ilc_lvho02 
+ok    200      80016 eurostat_ilc_lvho07a 
+ok    200       6156 eurostat_ilc_lvho07c 
+ok    200       8680 eurostat_ilc_lvps08 
+ok    200      29999 eurostat_ilc_lvho05a 
+ok    200    2141911 ocde_house_prices 
+ok    200      16714 ine_api_tablas_ipc 
+ok    200   71155784 mivau_serpavi 
+ok    200   11283699 mivau_g02_provincias 
+ok    200    9464103 mivau_g02_ccaa 
+ok    200     306819 ine_codmun 
+ok    200    2055347 cgpj_provincias 
+ok    200     982030 cgpj_tsj 
+ok    200      79593 ocde_ph4_2 
+ok    HEAD 200 1298421089 ine_censo21_personas sin cambios: no se vuelve a bajar
+ok    200     293954 ine_censo21_personas_diseno 
+ok    200       1059 catastro_p_spi_total_v_2024 
+ok    200       4698 catastro_p_spi_aut_v_2024 
+ok    200      11496 catastro_p_spi_prov_v_2024 
+ok    200       1054 catastro_p_spi_total_v_2025 
+ok    200       4685 catastro_p_spi_aut_v_2025 
+ok    200      11477 catastro_p_spi_prov_v_2025 
+ok    200       1053 catastro_p_spi_total_v_2026 
+ok    200       4687 catastro_p_spi_aut_v_2026 
+ok    200      11469 catastro_p_spi_prov_v_2026 
+::warning title=Descarga fallida::bol_35101000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_35102500: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_35101500: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_35102000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_35103500: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_34010110: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_34010180: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_34010190: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_34020150: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_340101d0: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_32100500: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_32101000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_32200500: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_32201000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_31202000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_31205000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_31303000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_31306000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_33100500: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bol_33102000: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bolc_09011600: HTTP 503: Service Unavailable
+::warning title=Descarga fallida::bolc_09010600: HTTP 503: Service Unavailable
+101 de 123 ficheros descargados. Errores: ['bol_35101000', 'bol_35102500', 'bol_35101500', 'bol_35102000', 'bol_35103500', 'bol_34010110', 'bol_34010180', 'bol_34010190', 'bol_34020150', 'bol_340101d0', 'bol_32100500', 'bol_32101000', 'bol_32200500', 'bol_32201000', 'bol_31202000', 'bol_31205000', 'bol_31303000', 'bol_31306000', 'bol_33100500', 'bol_33102000', 'bolc_09011600', 'bolc_09010600']
+## Perfiles
+perfil ine_79563
+perfil ine_79540
+perfil ine_76125
+perfil ine_76136
+perfil ine_76134
+perfil ine_59056
+perfil ine_59057
+perfil ine_59004
+perfil ine_59058
+perfil ine_59059
+perfil ine_59005
+perfil ine_59060
+perfil ine_59061
+perfil ine_76127
+perfil ine_72975
+perfil ine_6150
+perfil ine_6155
+perfil ine_13896
+perfil ine_3200
+perfil ine_24457
+perfil ine_24456
+perfil ine_24458
+perfil ine_39364
+perfil ine_39363
+perfil ine_39365
+perfil ine_39366
+perfil ine_60135
+perfil ine_60131
+perfil ine_60133
+perfil ine_60136
+perfil ine_60132
+perfil ine_60134
+perfil ine_65269
+perfil ine_56934
+perfil ine_56945
+perfil ine_59583
+perfil ine_79276
+perfil ine_79273
+perfil ine_69758
+perfil ine_62275
+perfil ine_9949
+perfil ine_53689
+perfil ine_28192
+perfil ine_9994
+perfil ine_9997
+perfil ine_54562
+perfil ine_36643
+perfil ine_36680
+perfil ine_36649
+perfil ine_36651
+perfil ine_36647
+perfil ine_36646
+perfil ine_6526
+perfil ine_6524
+perfil ine_6506
+perfil ine_6149
+perfil ine_6154
+perfil ine_59531
+perfil ine_59515
+perfil ine_59519
+perfil ine_59524
+perfil ine_54265
+perfil ine_54070
+perfil ine_75682
+perfil ine_59552
+perfil ine_59535
+perfil mivau_vdp006_01
+perfil mivau_vdp003_01
+perfil mivau_vdp005_01
+perfil mivau_vdp007_01
+perfil mivau_vdp002_01
+perfil mivau_vdp004_01
+perfil bol_35101000
+perfil bol_35102500
+perfil bol_35101500
+perfil bol_35102000
+perfil bol_35103500
+perfil bol_34010110
+perfil bol_34010180
+perfil bol_34010190
+perfil bol_34020150
+perfil bol_340101d0
+perfil bol_32100500
+perfil bol_32101000
+perfil bol_32200500
+perfil bol_32201000
+perfil bol_31202000
+perfil bol_31205000
+perfil bol_31303000
+perfil bol_31306000
+perfil bol_33100500
+perfil bol_33102000
+WARNING *** file size (1105856) not 512 + multiple of sector size (512)
+perfil bolc_09011600
+WARNING *** file size (1114048) not 512 + multiple of sector size (512)
+perfil bolc_09010600
+perfil bde_si_1_5
+perfil eurostat_prc_hpi_q
+perfil eurostat_irt_st_m
+perfil eurostat_yth_demo_030
+perfil eurostat_ilc_lvho02
+perfil eurostat_ilc_lvho07a
+perfil eurostat_ilc_lvho07c
+perfil eurostat_ilc_lvps08
+perfil eurostat_ilc_lvho05a
+perfil ocde_house_prices
+perfil ine_api_tablas_ipc
+perfil mivau_serpavi
+perfil mivau_g02_provincias
+perfil mivau_g02_ccaa
+perfil ine_codmun
+perfil cgpj_provincias
+perfil cgpj_tsj
+perfil ocde_ph4_2
+perfil ine_censo21_personas
+perfil ine_censo21_personas_diseno
+perfil catastro_p_spi_total_v_2024
+perfil catastro_p_spi_aut_v_2024
+perfil catastro_p_spi_prov_v_2024
+perfil catastro_p_spi_total_v_2025
+perfil catastro_p_spi_aut_v_2025
+perfil catastro_p_spi_prov_v_2025
+perfil catastro_p_spi_total_v_2026
+perfil catastro_p_spi_aut_v_2026
+perfil catastro_p_spi_prov_v_2026
+123 perfiles escritos en /home/runner/work/vivienda-espana/vivienda-espana/data/raw/perfiles. Con error: []
+## Tests del tratamiento
+........................................................................ [ 15%]
+........................................................................ [ 30%]
+........................................................................ [ 45%]
+........................................................................ [ 60%]
+........................................................................ [ 75%]
+........................................................................ [ 90%]
+................................................                         [100%]
+480 passed in 10.30s
+## Tratamiento
+ok         G01     8204 filas  controles 8/8  19 comunidades, 52 provincias y 8132 municipios; cada municipio, en la comunidad de su provincia.
+ok         G02       71 filas  controles 2/2  EGRN_Provincias_WM_20201021: 52 territorios; código del INE en el campo CodINE, nombre en NAMEUNIT. Vértices: 1029469 en la capa y 58463 tras simplificar (500 m). Caja: longitud -18.16 … 4.33, latitud 27.64 … 43.79.; EGRN_Provincias_WM_20201021: fuera 2 registros con un código que no es de G01: 54 Territorio no asociado a ninguna provincia.; EGRN_Provincias_WM_20201021: 6 nombres distintos de G01 (manda el código): Alacant/Alicante (Alicante/Alacant); Illes Balears (Balears, Illes); Castelló/Castellón (Castellón/Castelló); A Coruña (Coruña, A); La Rioja (Rioja, La); Las Palmas (Palmas, Las).; EGRN_Provincias_WM_20201021: fuera 329 anillos que el redondeo a 4 decimales deja sin área o del revés (islotes de pocos metros).; EGRN_CCAA_WM_20201021: 19 territorios; código del INE en el campo CodINE, nombre en NAMEUNIT. Vértices: 868386 en la capa y 52143 tras simplificar (500 m). Caja: longitud -18.16 … 4.33, latitud 27.64 … 43.79.; EGRN_CCAA_WM_20201021: fuera 2 registros con un código que no es de G01: 20 Territorio no asociado a ninguna autonomía.; EGRN_CCAA_WM_20201021: 11 nombres distintos de G01 (manda el código): Principado de Asturias (Asturias, Principado de); Illes Balears (Balears, Illes); Castilla-La Mancha (Castilla - La Mancha); Cataluña/Catalunya (Cataluña); Comunidad de Madrid (Madrid, Comunidad de); Región de Murcia (Murcia, Región de); Comunidad Foral de Navarra (Navarra, Comunidad Foral de); País Vasco/Euskadi (País Vasco); La Rioja (Rioja, La); Ciudad Autónoma de Ceuta (Ceuta); Ciudad Autónoma de Melilla (Melilla).; EGRN_CCAA_WM_20201021: fuera 329 anillos que el redondeo a 4 decimales deja sin área o del revés (islotes de pocos metros).
+ok         P01    13272 filas  controles 3/3  
+ok         P02     2128 filas  controles 3/3  
+ok         P09    19641 filas  controles 4/4  Fuera 2 filas de periodos sin índice (2026M11): la serie acaba en el último índice.; 896 filas repetidas entre tablas (76125+76136, 76125+76136+76134), 896 con el mismo valor: se queda la primera tabla.; Índice enlazado: 492 meses antes de 2002M01, con las tasas anuales de la 76134. Rehecho así desde 2025M11–2026M10, el índice oficial de 2002M01–2025M10 sale con un error máximo del 0.27 %.
+ok         A01     5292 filas  controles 3/3  
+ok         A02    14406 filas  controles 1/1  
+ok         A03    14886 filas  controles 1/1  ine_59060: fuera las filas de 46 territorios sin código: Resto Albacete; Resto Alicante/Alacant; Resto Almería; Resto Asturias; Resto Badajoz; Resto Baleares, Illes; Resto Barcelona; Resto Burgos; Resto Cantabria; Resto Castellón/Castelló; Resto Ciudad Real; Resto Coruña, A; Resto Cuenca; Resto Cáceres; Resto Cádiz; Resto Córdoba; Resto Girona; Resto Granada; Resto Guadalajara; Resto Huelva; Resto Huesca; Resto Jaén; Resto León; Resto Lleida; Resto Lugo; Resto Madrid; Resto Murcia; Resto Málaga; Resto Ourense; Resto Palencia; Resto Palmas, Las; Resto Pontevedra; Resto Rioja, La; Resto Salamanca; Resto Santa Cruz de Tenerife; Resto Segovia; Resto Sevilla; Resto Soria; Resto Tarragona; Resto Teruel; Resto Toledo; Resto Valencia/València; Resto Valladolid; Resto Zamora; Resto Zaragoza; Resto Ávila.; 14 filas repetidas entre tablas (59060+59061), 14 con el mismo valor: se queda la primera tabla.
+ok         A05      894 filas  controles 1/1  
+ok         A06       24 filas  controles 2/2  
+ok         F01    30540 filas  controles 4/4  
+ok         F04    22800 filas  controles 3/3  
+ok         F05     2982 filas  controles 5/5  
+ok         F10    36648 filas  controles 6/6  
+ok         O07      216 filas  controles 3/3  
+ok         O08     3744 filas  controles 3/3  
+ok         D01    10368 filas  controles 5/5  144 filas repetidas entre tablas (60135+60131+60133, 60136+60132+60134), 144 con el mismo valor: se queda la primera tabla.
+ok         D02     1089 filas  controles 2/2  
+ok         D03     6664 filas  controles 2/2  363 filas repetidas entre tablas (56934+59583), 363 con el mismo valor: se queda la primera tabla.
+ok         D04     1674 filas  controles 2/2  1593 filas repetidas entre tablas (79276+79273), 1593 con el mismo valor: se queda la primera tabla.
+ok         D05     3105 filas  controles 5/5  
+ok         D09     1173 filas  controles 7/7  
+ok         R02      650 filas  controles 2/2  
+ok         R03      720 filas  controles 2/2  
+ok         R04     4146 filas  controles 1/1  
+ok         R05     3476 filas  controles 2/2  310 valores negativos en una serie que no debería tenerlos. Ejemplo: Andalucía, Construcción, Mujeres, 2024 = -23497.11.
+ok         R06     4079 filas  controles 2/2  120 filas repetidas entre tablas (9994+9997), 120 con el mismo valor: se queda la primera tabla.
+ok         R10     5184 filas  controles 5/5  72 filas repetidas entre tablas (59519+59524), 72 con el mismo valor: se queda la primera tabla.
+ok         R11       63 filas  controles 8/8  notaine_censo2021: 3 cifras de 1 nota de prensa, cada una en su cita: 3 filas.
+ok         R12       85 filas  controles 9/9  notaine_epsh2022: 1 cifra de 1 nota de prensa, cada una en su cita: 1 fila.; 3 filas repetidas entre tablas (54070+54265), 3 con el mismo valor: se queda la primera tabla.
+ok         R13      119 filas  controles 13/13  notaine_ecapsh: 27 cifras de 3 notas de prensa, cada una en su cita: 21 filas.; notaine_ecapsh: 2 citas dan varios periodos (los datos de un gráfico), en su orden.; notaine_ecapsh: 6 cifras salen en dos sitios y coinciden: vale la de la nota más reciente.; 2 filas repetidas entre tablas (75682+ecapsh), 2 con el mismo valor: se queda la primera tabla.
+ok         Y01     6912 filas  controles 2/2  
+ok         Y02    16518 filas  controles 3/3  48 filas repetidas entre tablas (36643+36680), 48 con el mismo valor: se queda la primera tabla.
+ok         Y03      300 filas  controles 3/3  
+ok         Y06    30300 filas  controles 10/10  150 filas repetidas entre tablas (36647+36646), 150 con el mismo valor: se queda la primera tabla.
+ok         D08     1227 filas  controles 23/23  ine_censo21_personas: Microdatos del Censo 2021: 4.707.186 personas de 1.853.662 hogares de la muestra (NORDEN 01); cada persona cuenta por 10: 47.071.860 personas.; notaine_censo2021_miembros: 6 cifras de 1 nota de prensa, cada una en su cita: 6 filas.
+ok         R01      316 filas  controles 5/5  
+ok         A08      156 filas  controles 2/2  
+ok         F07      454 filas  controles 1/1  
+ok         F08      829 filas  controles 6/6  
+ok         O10      261 filas  controles 1/1  
+ok         F06      395 filas  controles 3/3  
+ok         P06     2553 filas  controles 2/2  eurostat_prc_hpi_q: 2 territorios pedidos sin dato en el fichero: EL, CH.; Banderas del dato: b (ruptura de serie) en 3 valores; d (definición distinta) en 80 valores; e (estimado) en 17 valores; p (provisional) en 26 valores.
+ok         D06       50 filas  controles 3/3  Banderas del dato: b (ruptura de serie) en 3 valores.
+ok         R07     3408 filas  controles 4/4  Banderas del dato: b (ruptura de serie) en 148 valores; e (estimado) en 54 valores; n (no significativo) en 2 valores; p (provisional) en 18 valores.
+ok         R08      178 filas  controles 3/3  35 filas repetidas entre tablas (ilc_lvho07a+ilc_lvho07c), 35 con el mismo valor: se queda la primera tabla.; Banderas del dato: b (ruptura de serie) en 1 valores; e (estimado) en 41 valores.
+ok         P07    28336 filas  controles 4/4  ocde_house_prices: 1 territorios pedidos sin dato en el fichero: CRI.
+ok         D07      339 filas  controles 6/6  Banderas del dato: e (estimado) en 81 valores.
+ok         R09     1824 filas  controles 7/7  Banderas del dato: b (ruptura de serie) en 33 valores; e (estimado) en 432 valores.
+ok         P03    23318 filas  controles 9/9  mivau_vdp006_01: fuera las filas de 1 territorios sin código: 0 / Ceuta y Melilla / null / Ceuta y Melilla (125 filas).; mivau_vdp006_01: 142 filas repetidas con el mismo valor en el fichero: se quitan.; mivau_vdp006_01: 1652 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_35101000: fuera las filas de 1 territorios sin código: Ceuta y Melilla (90 filas).; bol_35101000: 1061 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_35102500: fuera las filas de 1 territorios sin código: Ceuta y Melilla (35 filas).; bol_35102500: 590 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_35101500: fuera las filas de 1 territorios sin código: Ceuta y Melilla (63 filas).; bol_35101500: 535 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_35102000: fuera las filas de 1 territorios sin código: Ceuta y Melilla (66 filas).; bol_35102000: 591 filas de comunidades de una sola provincia copiadas al otro nivel.; Fuera 18 valores por debajo del mínimo (100 €/m²), que no son dato: valen 0; tabla vdp006_01; 2011T2 … 2013T3; 8 territorios (Melilla, Teruel, Huesca, Ourense, Cuenca, Soria, Segovia, Palencia).; 14234 filas repetidas entre tablas (vdp006_01+35101000, vdp006_01+35101000+si_1_5, vdp006_01+35102500), 14201 con el mismo valor y 33 iguales salvo el redondeo: se queda la primera tabla.
+ok         P04   114104 filas  controles 3/3  bol_35103500: 306 municipios con código del INE (lista: 3139 de ine_59531, 0 de ine_59060).; bol_35103500: 7 municipios bajo la provincia de otro, buscados en toda España por su nombre: Almazora/Almassora (12009, bajo Alicante); Almuñecar (18017, bajo Córdoba); Ames (15002, bajo Cáceres); Azuqueca de Henares (19046, bajo Cuenca); Benicarló (12027, bajo Alicante); Cangas (36008, bajo Ourense); Illescas (45081, bajo Guadalajara).; bol_35103500: 3 celdas de valor con un texto que no es un número, leídas como vacías: T1A2010!H103 = '.'; T1A2010!H148 = '.'; T2A2015!I169 = 'º'.; Fuera 7 valores por debajo del mínimo (Valor tasado: 100), que no son dato: valen 15; tabla 35103500; 2013T2 … 2013T2; 6 territorios (Villarrobledo, Crevillent, Quart de Poblet, Marín, Redondela, Eibar).
+ok         F02    25920 filas  controles 7/7  bol_34010110: fuera las filas de 1 territorios sin código: Ceuta y Melilla (90 filas).; bol_34010110: 810 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_34010180: fuera las filas de 1 territorios sin código: Ceuta y Melilla (90 filas).; bol_34010180: 810 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_34010190: fuera las filas de 1 territorios sin código: Ceuta y Melilla (90 filas).; bol_34010190: 810 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_34020150: fuera las filas de 1 territorios sin código: Ceuta y Melilla (90 filas).; bol_34020150: 810 filas de comunidades de una sola provincia copiadas al otro nivel.; Banderas del dato: p (provisional) en 288 valores.
+ok         F03    56184 filas  controles 7/7  bol_340101d0: fuera las filas de 1 territorios sin código: Ceuta y Melilla (780 filas).; bol_340101d0: 7020 filas de comunidades de una sola provincia copiadas al otro nivel.; eri_f03a: 24 trimestres (2020T2 … 2026T2) de 17 informes; 9 salen en más de un informe y coinciden. Vale la cifra del informe más reciente.; eri_f03a: Trimestres sin cifra en los informes leídos: 2022T1.; eri_f03a: 10 variaciones trimestrales del texto cuadran con las cifras (2021T1, 2021T2, 2021T3, 2021T4, 2022T4, 2023T2, 2023T3, 2023T4, 2024T2, 2024T4).; eri_f03a: Variaciones sin comprobar, falta el trimestre anterior: 2022T2.; Banderas del dato: p (provisional) en 720 valores.
+ok         O01    37005 filas  controles 7/7  mivau_vdp005_01: 3996 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_32100500: 1998 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_32101000: 1998 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_32200500: 315 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_32201000: 315 filas de comunidades de una sola provincia copiadas al otro nivel.; 27081 filas repetidas entre tablas (vdp005_01+32100500, vdp005_01+32101000), 27081 con el mismo valor: se queda la primera tabla.
+ok         O02    36930 filas  controles 7/7  18 filas repetidas con valores distintos. Ejemplo: ('2026M03', 'provincia', '09', 'Definitiva'): 0.0 y 1.0.; bol_31205000: 1998 filas de comunidades de una sola provincia copiadas al otro nivel.; mivau_vdp007_01: 1971 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_31202000: 1998 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_31303000: 315 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_31306000: 315 filas de comunidades de una sola provincia copiadas al otro nivel.; Fuera 72 meses de 6 años que valen 0 en cada mes y que la tabla anual no da: Canarias 2024 (Definitiva); Canarias 2024 (Provisional); Palmas, Las 2024 (Definitiva); Palmas, Las 2024 (Provisional); Santa Cruz de Tenerife 2024 (Definitiva); Santa Cruz de Tenerife 2024 (Provisional).; 13359 filas repetidas entre tablas (31205000+vdp007_01), 13341 con el mismo valor: se queda la primera tabla.
+ok         O03    18465 filas  controles 6/6  Calificaciones definitivas de vivienda protegida: 18 filas repetidas con valores distintos. Ejemplo: ('2026M03', 'provincia', '09'): 0.0 y 1.0.; Viviendas libres terminadas: mivau_vdp005_01: 1998 filas de comunidades de una sola provincia copiadas al otro nivel.; Viviendas libres terminadas: bol_32101000: 1998 filas de comunidades de una sola provincia copiadas al otro nivel.; Viviendas libres terminadas: bol_32201000: 315 filas de comunidades de una sola provincia copiadas al otro nivel.; Viviendas libres terminadas: 13542 filas repetidas entre tablas (vdp005_01+32101000), 13542 con el mismo valor: se queda la primera tabla.; Calificaciones definitivas de vivienda protegida: bol_31205000: 1998 filas de comunidades de una sola provincia copiadas al otro nivel.; Calificaciones definitivas de vivienda protegida: mivau_vdp007_01: 1971 filas de comunidades de una sola provincia copiadas al otro nivel.; Calificaciones definitivas de vivienda protegida: bol_31306000: 315 filas de comunidades de una sola provincia copiadas al otro nivel.; Calificaciones definitivas de vivienda protegida: Fuera 36 meses de 3 años que valen 0 en cada mes y que la tabla anual no da: Canarias 2024; Palmas, Las 2024; Santa Cruz de Tenerife 2024.; Calificaciones definitivas de vivienda protegida: 13359 filas repetidas entre tablas (31205000+vdp007_01), 13341 con el mismo valor: se queda la primera tabla.; 39 filas con una sola parte no se suman (periodos 2024 … 2024M12).; Total nacional, 2008–2025: el dato anual menos la suma de sus doce meses va de 0 a 0 (mayor diferencia en 2008).
+WARNING *** file size (1105856) not 512 + multiple of sector size (512)
+ok         O04      421 filas  controles 3/3  
+WARNING *** file size (1114048) not 512 + multiple of sector size (512)
+ok         O05      422 filas  controles 3/3  416 filas repetidas entre tablas (09010600+si_1_5), 416 con el mismo valor: se queda la primera tabla.
+ok         O06     5100 filas  controles 4/4  mivau_vdp002_01: fuera las filas de 1 territorios sin código: 00 / Ceuta y Melilla (75 filas).; mivau_vdp002_01: 525 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_33102000: fuera las filas de 1 territorios sin código: Ceuta y Melilla (75 filas).; bol_33102000: 525 filas de comunidades de una sola provincia copiadas al otro nivel.; bol_33100500: fuera las filas de 1 territorios sin código: Ceuta y Melilla (25 filas).; bol_33100500: 175 filas de comunidades de una sola provincia copiadas al otro nivel.; 4550 filas repetidas entre tablas (33102000+33100500, vdp002_01+33102000, vdp002_01+33102000+33100500), 4550 con el mismo valor: se queda la primera tabla.
+ok         O09    28654 filas  controles 1/1  mivau_vdp004_01: fuera las filas de 1 territorios sin código: Ceuta y Melilla (66 filas).; mivau_vdp004_01: Celdas sin dato: 5417 «n.s.», 3613 «.», 224 «n.s» y 10 «n,s,». No son cero: se quitan.; mivau_vdp004_01: 18149 filas repetidas con el mismo valor en el fichero: se quitan.
+ok         A04    18506 filas  controles 9/9  mivau_serpavi: Hoja CCAA: la última fila, sin etiqueta, es el total de España (solo recuentos, 26 celdas): entra como nivel nacional.; mivau_serpavi: Hoja CCAA: 7 nombres distintos de G01 (manda el código): Principado de Asturias (Asturias, Principado de); Illes Balears (Balears, Illes); Castilla-La Mancha (Castilla - La Mancha); Comunidad de Madrid (Madrid, Comunidad de); Región de Murcia (Murcia, Región de); Comunidad Foral de Navarra (Navarra, Comunidad Foral de); La Rioja (Rioja, La).; mivau_serpavi: Hoja CCAA: 19 territorios, 280 campos; 460 celdas vacías (sin dato o menos de 10 testigos).; mivau_serpavi: Hoja Provincias: 1 nombres distintos de G01 (manda el código): Alicante (Alicante/Alacant).; mivau_serpavi: Hoja Provincias: 52 territorios, 280 campos; 940 celdas vacías (sin dato o menos de 10 testigos).; mivau_serpavi: Los 20 campos de Metadatos están en las hojas, para cada año (2011–2024).; mivau_serpavi: Comunidades sin mediana del alquiler por m² (vivienda colectiva) en algún año: Navarra, Comunidad Foral de: 2011–2020; País Vasco: 2011–2023.; mivau_serpavi: Total de España frente a la suma de las comunidades: 26 de 26 iguales.
+ok         P05      230 filas  controles 3/3  eri_p05: 46 trimestres seguidos (2015T1 … 2026T2) de un solo informe (eri_2026_2t). La media es la de los cuatro métodos en todos (diferencia máxima 0.050).
+ok         F09    19992 filas  controles 25/25  1 filas repetidas con valores distintos. Ejemplo: ('2019T1', 'nacional', '00', 'Otros lanzamientos'): 888.0 y 889.0.; cgpj_provincias: Lanzamientos pract. Total prov: 50 territorios y España, 2013T1 … 2026T2; 663 de 663 sumas anuales cuadran con sus trimestres.; cgpj_provincias: Lanzamientos E.hipotecaria prov: 50 territorios y España, 2013T1 … 2026T2; 663 de 663 sumas anuales cuadran con sus trimestres.; cgpj_provincias: Lanzamientos L.A.U. prov: 50 territorios y España, 2013T1 … 2026T2; 663 de 663 sumas anuales cuadran con sus trimestres.; cgpj_provincias: Lanzamientos. Otros prov: 50 territorios y España, 2013T1 … 2026T2; 663 de 663 sumas anuales cuadran con sus trimestres.; cgpj_provincias: Ej.Hipot por provincias: 50 territorios y España, 2007T1 … 2026T2; 969 de 969 sumas anuales cuadran con sus trimestres.; cgpj_provincias: Los tres tipos de lanzamiento suman el total en 2752 de 2754 filas con los cuatro datos; no en 2 (por ejemplo, 00 2022T4: 8982 y 8981).; cgpj_tsj: Lanzamientos practic. total TSJ: 17 territorios y España, 2013T1 … 2026T2; 234 de 234 sumas anuales cuadran con sus trimestres.; cgpj_tsj: Lanzamientos E.hipotecaria TSJ: 17 territorios y España, 2013T1 … 2026T2; 234 de 234 sumas anuales cuadran con sus trimestres.; cgpj_tsj: Lanzamientos L.A.U  TSJ: 17 territorios y España, 2013T1 … 2026T2; 234 de 234 sumas anuales cuadran con sus trimestres.; cgpj_tsj: Lanzamientos. Otros TSJ: 17 territorios y España, 2013T1 … 2026T2; 234 de 234 sumas anuales cuadran con sus trimestres.; cgpj_tsj: Ej. Hipot. presentados TSJ: 17 territorios y España, 2007T1 … 2026T2; 342 de 342 sumas anuales cuadran con sus trimestres.; cgpj_tsj: 5 nombres del libro distintos de los de G01: ASTURIAS, PRINCIPADO → Asturias, Principado de; CASTILLA - LEÓN → Castilla y León; MADRID, COMUNIDAD → Madrid, Comunidad de; MURCIA, REGIÓN → Murcia, Región de; NAVARRA, COM. FORAL → Navarra, Comunidad Foral de.; cgpj_tsj: Los tres tipos de lanzamiento suman el total en 968 de 972 filas con los cuatro datos; no en 4 (por ejemplo, 13 2019T1: 1728 y 1727).; 294 filas repetidas entre tablas (provincias+tsj), 293 con el mismo valor: se queda la primera tabla.; España frente a la suma de las provincias: 294 de 294 cifras iguales.; Suma de las provincias frente al TSJ de su comunidad: 4997 de 4998 cifras iguales; difieren en 13 (1).
+ok         O11       33 filas  controles 2/2  ocde_ph4_2: 31 países y 2 medias (EU, OECD). Año del dato de los países: 2013 … 2023 (España: 2019). Las medias no traen año: van con 2022, el del título del gráfico.
+ok         R14     9900 filas  controles 13/13  catastro_p_spi_total_v_2024: España, 2024: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; catastro_p_spi_aut_v_2024: 17 comunidades y ciudades autónomas, 2024: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; catastro_p_spi_prov_v_2024: 48 provincias, 2024: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; catastro_p_spi_total_v_2025: España, 2025: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; catastro_p_spi_aut_v_2025: 17 comunidades y ciudades autónomas, 2025: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; catastro_p_spi_prov_v_2025: 48 provincias, 2025: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; catastro_p_spi_total_v_2026: España, 2026: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; catastro_p_spi_aut_v_2026: 17 comunidades y ciudades autónomas, 2026: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; catastro_p_spi_prov_v_2026: 48 provincias, 2026: en cada fila, los tramos suman el total de titulares y el de viviendas, y las viviendas por titular de cada tramo caen dentro de él.; Viviendas: comunidades y provincias suman las de España, y las provincias de cada comunidad, las de su comunidad, en total y por tipo de titular (285 de 285 sumas cuadran).; Titulares: cada ámbito cuenta a un titular una vez dentro de su territorio, así que las partes suman más que España: las comunidades, 988.780 en 2024, 994.098 en 2025 y 1.002.775 en 2026; las provincias, 1.431.401 en 2024, 1.439.677 en 2025 y 1.452.113 en 2026.; Las 8 comunidades de una sola provincia dan las mismas cifras en el fichero de comunidades y en el de provincias.
+::warning title=Serie R05 (ok)::310 valores negativos en una serie que no debería tenerlos. Ejemplo: Andalucía, Construcción, Mujeres, 2024 = -23497.11.
+::warning title=Serie O02 (ok)::18 filas repetidas con valores distintos. Ejemplo: ('2026M03', 'provincia', '09', 'Definitiva'): 0.0 y 1.0.
+::warning title=Serie O03 (ok)::Calificaciones definitivas de vivienda protegida: 18 filas repetidas con valores distintos. Ejemplo: ('2026M03', 'provincia', '09'): 0.0 y 1.0.
+::warning title=Serie F09 (ok)::1 filas repetidas con valores distintos. Ejemplo: ('2019T1', 'nacional', '00', 'Otros lanzamientos'): 888.0 y 889.0.
+65 de 65 series tratadas. Errores: []. Sin fichero: []
+## Tests de la app (suite completa)
+........................................................................ [  5%]
+........................................................................ [ 10%]
+........................................................................ [ 16%]
+........................................................................ [ 21%]
+........................................................................ [ 27%]
+........................................................................ [ 32%]
+........................................................................ [ 38%]
+........................................................................ [ 43%]
+........................................................................ [ 49%]
+........................................................................ [ 54%]
+........................................................................ [ 60%]
+........................................................................ [ 65%]
+........................................................................ [ 71%]
+........................................................................ [ 76%]
+........................................................................ [ 82%]
+........................................................................ [ 87%]
+........................................................................ [ 93%]
+........................................................................ [ 98%]
+...............                                                          [100%]
+1311 passed in 157.52s (0:02:37)
+## Avisos
+Sin avisos.
+## Resumen
+Esta ejecución: 101 de 123 ficheros descargados.
+Manifiesto: 123 filas, de 2026-12-14T23:31:00Z a 2026-12-14T23:41:53Z.
+- `bol_31202000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_31205000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_31303000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_31306000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_32100500`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_32101000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_32200500`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_32201000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_33100500`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_33102000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_34010110`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_34010180`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_34010190`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_340101d0`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_34020150`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_35101000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_35101500`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_35102000`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_35102500`: HTTP 503. HTTP 503: Service Unavailable
+- `bol_35103500`: HTTP 503. HTTP 503: Service Unavailable
+- `bolc_09010600`: HTTP 503. HTTP 503: Service Unavailable
+- `bolc_09011600`: HTTP 503. HTTP 503: Service Unavailable
+Tratamiento: 65 de 65 series tratadas. Errores: []. Sin fichero: []
