@@ -1,105 +1,161 @@
-# ¿Por qué cuesta tanto comprar una vivienda en España?
+# Vivienda en España — app en Streamlit
 
-**Proyecto final · Data Analytics | IT Academy · Barcelona Activa**
+[English summary](#in-english)
 
-Comprar una vivienda en España cuesta hoy 8,4 años de la renta bruta del hogar mediano, frente a 6,7 hace una década, y los jóvenes se independizan casi cuatro años más tarde que la media europea. Pero ¿qué dicen los datos oficiales sobre por qué ocurre y sobre lo que puede pasar en los próximos años?
+Pieza de portfolio de datos: qué pasa con el mercado de la vivienda en España, por qué y qué puede pasar hasta 2041 (el relevo generacional llega a 2076).
+Todos los datos son oficiales (INE, Banco de España, Ministerio de Vivienda y Agenda Urbana, Ministerio de Transportes y
+Movilidad Sostenible, Dirección General del Catastro del Ministerio de Hacienda, CGPJ, IGN, Eurostat, OCDE y, como
+corporación de derecho público, el Colegio de Registradores).
+Interfaz en español. Cada gráfico dice qué muestra, de qué tabla sale y cuándo se consultó; las series del INE y de los
+ministerios de Vivienda y de Transportes dicen además cuándo se actualizaron.
 
-Este proyecto cruza 65 series de 10 organismos oficiales para describir la situación del mercado, contrastar dos hipótesis sobre por qué se ha encarecido el acceso a la vivienda y proyectar un escenario hasta 2041. El resultado es un informe en formato de artículo, una presentación interactiva y una aplicación web en Streamlit que se actualiza de forma automática.
+![SIT-01: el precio de la vivienda en España, nominal y descontada la inflación, de 2007 al 2T 2026](docs/capturas/sit-01.png)
 
-**[Ver la presentación del proyecto](https://kirilenko47.github.io/ITACADEMY/Proyecto_Final_Vivienda/Vivienda_presentacion.html)**
+Así es cada gráfico de la app: una pregunta, la respuesta en una frase con sus cifras, los avisos para leerlo y la fuente, con la tabla y la fecha de consulta.
 
-## 🏠 App: Vivienda en España
+**App en vivo:** [vivienda-espana.streamlit.app](https://vivienda-espana.streamlit.app/), en Streamlit Community Cloud. También se puede [ejecutar en local](#ejecutar-en-local) con tres órdenes y sin red.
 
-Como pieza central he desarrollado una aplicación interactiva con 52 gráficos y siete conclusiones calculadas con los datos. Cada gráfico responde a una pregunta, da la respuesta en una frase con sus cifras e indica su fuente, su tabla y la fecha de consulta.
+## Qué dicen los datos
 
-**[Abrir la app](https://vivienda-espana.streamlit.app/)**
+La página Conclusiones calcula siete conclusiones con los datos. Son estas, cada una con su cifra principal y los gráficos de los que sale. Las cifras son las de los datos consultados el 14 de diciembre de 2026; la app muestra siempre las del último tratamiento.
 
-También funciona en local y sin red (ver [Cómo ejecutarlo](#cómo-ejecutarlo)).
+1. **El precio de compra supera su máximo de 2007–2013, pero no si se descuenta la inflación.** En el 3T 2026 está un 35,2 % por encima de aquel máximo (3T 2007) y, descontada la inflación, un 9,4 % por debajo. En el último año sube un 11,9 %. (SIT-01)
+2. **Desde 2015, el precio de la vivienda ha subido más que la renta, y comprar cuesta más años de renta que hace un año, aunque menos que en el máximo de 2007–2013.** Una vivienda cuesta 8,4 años de la renta bruta del hogar mediano; un año antes, 7,5, y en el 3T 2007, 9,5. Entre 2015 y 2025 el precio subió un 79,9 % y la renta disponible bruta por hogar, un 42,3 %. (SIT-13 y CAU-17)
+3. **El alquiler a precio de mercado ha ganado peso entre los hogares de España desde 2004, y entre sus inquilinos dedicar más del 40 % de la renta a la vivienda es más frecuente que en la UE.** En 2025 vive de alquiler a precio de mercado el 16,7 % de los hogares, frente al 10,0 % en 2004. Entre las personas que viven así, el 26,8 % está en hogares que dedican a la vivienda más del 40 % de su renta disponible; en la UE, el 18,5 %. (SIT-14 y SIT-15)
+4. **Los jóvenes de España dejan el hogar de sus padres 3,9 años más tarde que en la UE.** En 2025 se van a los 30,2 años de media; en la UE, a los 26,3. (SIT-17)
+5. **Desde 2021 se forman más hogares de los que se terminan viviendas, y el valor tasado tiende a subir más en las provincias donde la brecha es mayor.** En 2025 los hogares aumentaron en 240.932 y se terminaron 93.650 viviendas. Del 1 de enero de 2021 al 1 de enero de 2026 la brecha suma 754.237; el Banco de España calcula unas 750.000 para 2021–2025. La correlación entre provincias es moderada (0,45) y no prueba que la brecha haga subir el precio. (CAU-01, CAU-02 y CAU-03)
+6. **La subida del precio coincide con menos crédito que en sus máximos de 2006–2010: se inscriben menos hipotecas, hay menos por cada compraventa y la deuda para vivienda pesa menos frente al PIB.** En los 12 meses hasta septiembre de 2026 se inscribieron 515.702 hipotecas sobre viviendas, un 61,9 % menos que en los 12 meses hasta agosto de 2006, el máximo. (CAU-15)
+7. **Aunque el INE proyecta menos hogares nuevos que en 2021–2025, si se terminaran al año tantas viviendas como entonces, la brecha crecería hasta 2038 y seguiría abierta en 2041.** Pasaría de 754.237 a 1.533.616. Con las viviendas que saldrían de los visados de 2025 quedaría en 968.037: menor, pero tampoco se cerraría. Son escenarios, no previsiones. (PRO-03 y PRO-09)
 
-## Objetivos de la investigación
+En la app, cada conclusión dice además qué tipo de evidencia la apoya (dato, cruce de series o escenario) y qué no prueba. La app no publica previsiones de precio.
 
-- Medir cuánto se ha encarecido la vivienda frente a la renta de los hogares, en compra y en alquiler.
-- Comprobar si el precio ha subido más en las provincias donde se formaron más hogares que viviendas terminadas.
-- Separar cuánto del aumento del esfuerzo para pagar una hipoteca se debe al precio, a la renta y a la financiación (tipos de interés, plazo y parte financiada).
-- Proyectar hasta 2041 la diferencia entre hogares y viviendas con la proyección de hogares del INE, como escenario y no como previsión.
-- Construir una herramienta que cualquiera pueda consultar y que se actualice sola cuando las fuentes publiquen datos nuevos.
+## Qué hay
 
-## Hipótesis y resultados
+| Página | Pregunta | Contenido |
+|---|---|---|
+| Portada | ¿Qué pasa con la vivienda, en cuatro cifras? | Precio de compra, años de renta para comprar, alquiler y brecha entre hogares nuevos y viviendas terminadas |
+| 1. Situación | ¿Cómo está hoy el mercado? | Precio de compra, compraventas, alquiler, acceso a la vivienda, consecuencias y propiedad, con las viviendas de las empresas por tramo y por provincia (SIT-01 a SIT-27) |
+| 2. Causas | ¿Qué factores acompañan a la subida del precio? | Demanda, oferta, financiación y renta (CAU-01 a CAU-18) |
+| 3. Proyecciones | ¿Qué puede pasar hasta 2041? | Hogares y brecha, demografía y relevo generacional, con escenarios propios y sin previsión de precios; el relevo generacional llega a 2076 (PRO-01 a PRO-11) |
+| 4. Conclusiones | ¿Qué dicen los datos en conjunto? | Siete conclusiones calculadas con los datos |
+| 5. Fuentes y método | ¿De dónde sale cada dato? | Regla de fuentes oficiales, tabla de las series con sus condiciones de uso y método de cada cálculo propio |
 
-| | Hipótesis | Prueba | Veredicto | Cifras clave |
-|---|---|---|---|---|
-| H1 · Brecha y precio | Donde se formaron más hogares que viviendas terminadas (2021–2025), el valor tasado subió más | Correlación en 50 territorios (48 provincias, Ceuta y Melilla); nula r = 0, se rechaza si p < 0,05 | Se confirma en parte | r = 0,45 (IC 95 % [0,19; 0,64]; p = 0,001). Sale de los hogares nuevos: r = 0,59, y las viviendas terminadas también van con el precio (r = 0,40). Asociación, no causa |
-| H2 · Esfuerzo | Desde 2021, el esfuerzo para comprar sube sobre todo por el precio, más que por la financiación (tipo de interés, plazo y parte financiada) | Reparto exacto del esfuerzo hipotecario del Banco de España en precio, renta y financiación; se confirma si el precio aporta más que la financiación | Se confirma en parte | Del 29,2 % al 38,0 % de la renta (4T 2021–2T 2026): precio +13,0 puntos, financiación +4,1. Hasta el 4T 2023 pesó más la financiación, por la subida de tipos (+8,4 frente a +3,1); desde entonces, el precio (+11,0; la financiación resta 4,9) |
+| Portada | 1. Situación | 2. Causas |
+|:---:|:---:|:---:|
+| ![Portada: cuatro cifras, cada una con su fuente](docs/capturas/portada.png) | ![Situación: pestañas y primer gráfico](docs/capturas/situacion.png) | ![Causas: pestañas y primer gráfico](docs/capturas/causas.png) |
+| **3. Proyecciones** | **4. Conclusiones** | |
+| ![Proyecciones: escenarios de hogares y brecha](docs/capturas/proyecciones.png) | ![Conclusiones: cada una con sus cifras y sus límites](docs/capturas/conclusiones.png) | |
 
-**Punto de partida** (no son hipótesis): desde 2015 el precio sube un 79,9 % y la renta por hogar, un 42,3 %; en 2021–2025 se formaron 754.237 hogares más que viviendas terminadas (el Banco de España calcula unos 750.000).
+## Cómo está hecha
 
-**Escenario 2041** (sin veredicto): con 139.016 visados al año, la brecha sigue en 968.037 en 2041; cerrarla pediría 217.400 visados al año.
+```mermaid
+flowchart TD
+    fuentes["Fuentes oficiales<br/>10 organismos"]
+    pdf["Cifras que solo<br/>salen en PDF<br/>data/transcritas/"]
+    subgraph flujo["GitHub Actions: datos.yml"]
+        direction LR
+        descarga["Descarga y perfil<br/>de cada fichero"] --> trato["Tratamiento<br/>y controles"] --> suite["Suite completa con<br/>los datos nuevos"]
+    end
+    fuentes --> flujo
+    pdf --> flujo
+    flujo -- "si la suite pasa" --> processed["data/processed/<br/>en main"]
+    flujo -. "si hay avisos" .-> issue["Issue «Avisos del<br/>flujo de datos»"]
+    processed --> app["App de Streamlit"]
+```
 
-Cifras con los datos de la última consulta de las fuentes, el 14 de diciembre de 2026. El cuaderno [`Analisis/hipotesis_H1_H2.ipynb`](Analisis/hipotesis_H1_H2.ipynb) las calcula paso a paso, con las comprobaciones de robustez.
+- `app.py` registra la navegación; `views/` tiene una página por tema.
+- `src/data/` descarga, trata y carga las series; `src/charts/` tiene una función por gráfico; `src/models/` tiene las proyecciones (hogares, escenarios y relevo generacional).
+- Los datos se descargan y tratan en GitHub Actions (`.github/workflows/datos.yml`): cada lunes y los días 3 y 18 de cada mes baja todas las fuentes, y con cada push a `main` que cambie la descarga o el tratamiento, solo lo que falta (también se lanza a mano). Cada ejecución vuelve a tratar los datos y sube a `main` su registro y, si la suite completa pasa, las tablas de `data/processed/`, con sus metadatos (`metadatos.json`).
+- Las cifras que solo se publican en PDF o en notas de prensa (la Estadística Registral Inmobiliaria de Registradores y algunas notas del INE: censo, personas sin hogar y centros de alojamiento) se transcriben a mano en `data/transcritas/`, con el documento, la página y la frase de cada una.
+- Si una serie se queda vieja o sin tratar, un control no cuadra o un paso falla, el flujo abre la issue «Avisos del flujo de datos», la pone al día y la cierra cuando ya no queda ningún aviso (`src/data/avisos.py`).
+- Los tests no usan la red. Cada regla de datos y de redacción de los gráficos tiene su test.
 
-## Principales hallazgos
+El proyecto en cifras:
 
-- **Precio y renta:** desde 2015 el precio de la vivienda crece mucho más que la renta de los hogares. El precio supera su máximo de 2007, pero no si se descuenta la inflación.
-- **Demanda y oferta:** el precio subió más donde más hogares se formaron, y donde más se construyó también subió: es compatible con una oferta que va detrás de la demanda.
-- **Esfuerzo:** la financiación, por la subida de tipos, explica el salto del esfuerzo de 2022–2023; desde finales de 2023 lo sube sobre todo el precio, y en 2026 los tipos vuelven a subir.
-- **Crédito:** a diferencia de 2007, el crédito no parece el motor: el crédito a los hogares para comprar vivienda equivale al 30,1 % del PIB en el 3T 2026, frente al 63,3 % del 2T 2010.
-- **Futuro:** al ritmo actual de visados, la brecha entre hogares y viviendas seguiría abierta en 2041.
-
-El trabajo es observacional: las relaciones entre series son asociaciones, no pruebas de causa, y el reparto del esfuerzo es contable. Cada conclusión de la app dice qué tipo de evidencia la apoya y qué no prueba.
-
-## Datos y metodología
-
-Solo estadística oficial: INE, Banco de España, ministerios de Vivienda y de Transportes, Catastro, Consejo General del Poder Judicial, Instituto Geográfico Nacional, Colegio de Registradores, Eurostat y OCDE.
-
-Un flujo de GitHub Actions descarga cada fuente, la trata, comprueba 316 cifras de control y solo publica los datos nuevos si pasa la batería completa de tests. Si una fuente cambia de formato o falla, se conservan los últimos datos buenos y el flujo avisa.
-
-**Herramientas y técnicas utilizadas:**
-
-- Python, pandas y NumPy.
-- Streamlit y Plotly para la app.
-- pytest: más de 1.300 tests, con cifras de control calculadas aparte.
-- GitHub Actions para la descarga, el tratamiento y los tests automáticos.
-- Estadística descriptiva; correlación de Pearson con intervalo de confianza (transformación de Fisher) y p-valor por permutaciones; Spearman y comprobaciones de robustez; reparto exacto del esfuerzo hipotecario (media logarítmica, LMDI); escenarios de proyección.
-- Power BI, con un modelo en estrella.
-- HTML y JavaScript para la presentación interactiva.
-
-## Contenido del repositorio
-
-| Recurso | Descripción |
+| Qué | Cuánto, a 12 de noviembre de 2026 |
 |---|---|
-| [`Vivienda_Informe_academico.pdf`](Vivienda_Informe_academico.pdf) | Artículo de investigación (4 páginas): introducción, método, resultados, discusión y conclusión |
-| [`Vivienda_presentacion.html`](Vivienda_presentacion.html) | Presentación interactiva de la defensa; funciona sin internet |
-| [`Vivienda_presentacion_PDF.pdf`](Vivienda_presentacion_PDF.pdf) | La misma presentación en PDF, una página por diapositiva |
-| [`App/`](App/) | La aplicación de Streamlit: código, datos tratados, tests y documentación de fuentes y método ([`App/README.md`](App/README.md)) |
-| [`Analisis/`](Analisis/) | El cuaderno de las dos hipótesis (`hipotesis_H1_H2.ipynb`) y los scripts de las relaciones que salen en la presentación |
-| [`Power_BI/`](Power_BI/) | Modelo en estrella (una tabla de hechos y cuatro dimensiones) y proyecto de Power BI |
+| Series tratadas | 65, de 10 organismos. El catálogo estudió 69 y dejó fuera 4 porque su fuente no es oficial |
+| Cifras de control | 316: valores leídos en los informes de los organismos o en los ficheros originales, con los que se compara cada serie tratada. Las 316 cuadran |
+| Gráficos | 54 (25 de Situación, 18 de Causas y 11 de Proyecciones), más las cuatro cifras de la portada |
+| Conclusiones | 7, calculadas con los datos |
+| Tests | Más de 1.300, sin red, y una prueba de navegador en un móvil emulado |
+| Código | Unas 23.000 líneas de Python en la app y unas 14.000 en los tests |
+| Decisiones anotadas | Más de 450, cada una con su fecha (`docs/DECISIONS.md`) |
 
-Dentro de `App/docs/` están el catálogo de series y sus licencias (`DATASETS.md`), las fuentes (`fuentes.md`), el plan de la app con la definición de cada cálculo (`PLAN-APP.md`) y las decisiones fechadas (`DECISIONS.md`).
+Documentación del proyecto: `docs/PLAN-APP.md` (qué se hace y por qué), `docs/DATASETS.md` (catálogo de series y licencias), `docs/DECISIONS.md` (decisiones) y `docs/HISTORIAL.md` (detalle de cada paso hecho).
 
-## Cómo ejecutarlo
+## Cómo se hizo y quién hizo qué
 
-Hace falta Python 3.12. Los datos tratados ya están en `App/data/processed/`, así que no hace falta red.
+El proyecto está hecho con Claude, el asistente de IA de Anthropic, que escribió el código. El reparto fue este, y se puede comprobar en `docs/DECISIONS.md` y en `docs/HISTORIAL.md`.
+
+**El autor (`kirilenko47`)**
+
+- Eligió las preguntas y el alcance, y fijó la regla de usar solo fuentes oficiales (2026-10-12). Decidió sus casos dudosos uno a uno: Registradores y Notariado cuentan; el Euríbor también, aunque lo calcule una entidad privada; un estudio que un ministerio encargó a una fundación, no.
+- Pidió las partes que no estaban en el plan inicial: la vivienda nueva frente a la de segunda mano, el apartado de consecuencias, el relevo generacional, el panel de construcción y la propiedad por número de viviendas. También pidió los fondos de inversión, y decidió dejarlos fuera: ninguna fuente oficial los separa. Antes de presentar el proyecto pidió la propiedad en una tarta y un apartado más completo: desde T17, la pestaña «Propiedad» da las viviendas de las empresas por tramo y por provincia; un texto sobre los fondos entró y, a petición suya, salió el mismo día.
+- Decidió el orden y el tamaño de los pasos.
+- Aprobó, uno a uno, cada cambio de un test ya escrito.
+- Encargó las revisiones del proyecto entero y decidió qué hacer con sus hallazgos.
+- Fusionó los pull requests y desplegó la app.
+
+**Claude**
+
+- Escribió el código, el tratamiento de los datos, los textos de la app, los tests y la documentación, con unas reglas escritas que fijó el autor: solo fuentes oficiales, cada dato con su tabla y su fecha de consulta, y ningún test se cambia para que pase sin su aprobación.
+- Revisó el trabajo desde otras sesiones, que no habían escrito el código: cada paso antes de cerrarlo y el proyecto entero seis veces, entre el 21 de octubre y el 9 de noviembre de 2026. Los hallazgos y lo que se hizo con ellos están en `docs/HISTORIAL.md`.
+
+**GitHub Actions** descarga y trata los datos sin que nadie intervenga.
+
+Esta carpeta es una copia, sin el historial, del repositorio de trabajo, que es privado. En su historial se ve así: a 12 de noviembre de 2026, de los 280 commits de `main`, 196 son de Claude, 59 del flujo de datos y 25 del autor (el inicial y las fusiones de los pull requests). Las notas internas de trabajo con Claude (reglas, plan por pasos y registro de cada sesión) no se copian aquí.
+
+## Ejecutar en local
+
+Hace falta Python 3.12 (el de los flujos de Actions). Los datos tratados ya están en `data/processed/`: la app no necesita red.
 
 ```bash
-cd App
-pip install -r requirements.txt        # la app
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt   # solo la app
 streamlit run app.py
-pip install -r requirements-dev.txt    # el tratamiento y los tests
+pip install -r requirements-dev.txt   # la descarga, el tratamiento y los tests
 python -m pytest -q
 ```
 
-Para el cuaderno: `pip install notebook` y, desde `Analisis/`, `jupyter notebook hipotesis_H1_H2.ipynb`.
+`requirements.txt` fija las versiones con las que pasan los tests, y Dependabot propone las nuevas una vez al mes, en un PR por grupo (`.github/dependabot.yml`). El flujo `tests.yml` corre toda la suite en cada push a `main` y en cada PR, y `datos.yml` la corre con los datos recién tratados antes de subirlos: si falla, `data/processed/` se queda como estaba. El flujo `navegador.yml` abre la app en un móvil emulado, con un Chromium de verdad, cuando cambian las versiones o el código de la app: desliza un dedo sobre cada gráfico y comprueba que la página se desplaza (`tests_navegador/`, que `python -m pytest -q` no recoge; cómo lanzarla a mano, en la cabecera de su fichero). Los tests con datos comparan la app con cifras de control que `tests/oraculo.py` calcula con pandas desde los CSV, no con las cifras de un día.
 
-## Cómo se hizo
+## Desplegar en Streamlit Community Cloud
 
-El código, los tests y los textos se escribieron con la ayuda de Claude (Anthropic), un asistente de inteligencia artificial, bajo mi dirección: fijé las preguntas, las fuentes admitidas y cada decisión de método, y revisé y aprobé los cambios. El reparto detallado está en [`App/README.md`](App/README.md#cómo-se-hizo-y-quién-hizo-qué).
+1. Entra en [share.streamlit.io](https://share.streamlit.io) con tu cuenta de GitHub y da acceso a este repositorio.
+2. "Create app" → desplegar desde GitHub: este repositorio, rama `main`, fichero `Proyecto final vivienda/App/app.py`. Streamlit Community Cloud instala `requirements.txt` de esa carpeta.
+3. En "Advanced settings", Python 3.12. No hacen falta secretos: la app lee `data/processed/` y no usa la red.
+4. Para que la vea cualquiera: "Settings" → "Sharing" → "Who can view this app" → "This app is public and searchable" ([documentación de Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app)). Antes, mira las condiciones de los datos (sección Licencias).
+
+Los flujos de `.github/workflows/` (descarga de datos, tests y prueba en el móvil) funcionan en el repositorio de trabajo, donde están en la raíz. En esta carpeta se guardan para leerlos: GitHub solo ejecuta los de la raíz del repositorio, así que aquí los datos no se actualizan solos y se quedan en los de la fecha de la copia.
+
+Si la app falla tras un cambio, reiníciala: "Manage app" (abajo a la derecha) → ⋮ → "Reboot app" ([documentación de Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app/reboot-your-app)).
+
+La app usa unos 240 MB de memoria al abrir la portada y llega a unos 350 MB al recorrer todas las páginas y pestañas (medido en local el 2026-11-02).
 
 ## Licencias
 
-El código tiene licencia MIT ([`App/LICENSE`](App/LICENSE)). Los datos mantienen las condiciones de cada organismo; el detalle está en [`App/README.md`](App/README.md#licencias). Este proyecto no está respaldado por ninguno de estos organismos.
+- **Código:** MIT (`LICENSE`).
+- **Datos:** la licencia MIT no cubre los datos de `data/`: cada serie mantiene las condiciones de su organismo. INE, IGN y las fichas de datos abiertos del Ministerio de Vivienda y Agenda Urbana: CC BY 4.0. Eurostat y OCDE: reutilización permitida citando la fuente; en Eurostat, los datos de terceros y de países de fuera de la UE, la AELC y los candidatos (como el Reino Unido) solo para uso no comercial. Euríbor (F06): lo calcula el European Money Markets Institute (EMMI) y Eurostat lo difunde; sus datos solo se pueden usar con fines no comerciales (el uso comercial pide una licencia de EMMI), y Euribor® es marca registrada de EMMI. Banco de España y los ministerios de Vivienda y de Transportes: reutilización con cita de la fuente (y de la fecha de actualización en los ministerios), sin desnaturalizar los datos ni sugerir su apoyo. Catastro: su aviso legal permite reproducir sus contenidos citando expresamente su origen, sin nombrar una licencia ni el uso comercial; se cita con su enlace. CGPJ y Registradores no declaran licencia: se cita la cifra con su enlace. Este proyecto no está respaldado por ninguno de estos organismos. El detalle por serie está en la página "Fuentes y método" y en `docs/DATASETS.md`, sección 6.
+- **Las capturas** de `docs/capturas/` muestran la app y sus datos con las mismas condiciones.
 
----
+## In English
 
-**Xavier Palet Bustillo**
-Proyecto final de especialización en Data Analytics · IT Academy · 2026
+**Housing in Spain** is a data-portfolio project: a Streamlit app, with its interface in Spanish, about what is happening in the Spanish housing market, which factors go with the rise in prices and what may happen up to 2041.
 
+- **Official data only.** 65 series from 10 public bodies: INE (the national statistics office), Banco de España, two ministries, the Cadastre, the General Council of the Judiciary, the National Geographic Institute, the Land Registrars, Eurostat and the OECD. A scheduled GitHub Actions workflow downloads and processes them, checks 316 control figures and publishes the new data only if the whole test suite passes with them.
+- **52 charts and 7 conclusions.** Every chart states what it shows, the table it comes from and the date it was read. The conclusions are computed from the data, and each one gives its figures, its kind of evidence (data, a cross between series, or a scenario) and what it does not prove. The projections are scenarios: the app publishes no price forecast.
+- **Tested.** More than 1,300 tests that need no network, and a browser test on an emulated phone.
+- **Built with Claude.** The author chose the questions and the scope, set the official-sources rule, approved every change to an existing test, commissioned the reviews and merged every pull request. Claude, Anthropic's AI assistant, wrote the code, the data processing, the texts and the tests under written rules set by the author, and other Claude sessions reviewed the work.
+
+What the data say, as read on 14 December 2026:
+
+- Purchase prices are 35.2% above their 2007 peak, but 9.4% below it once inflation is discounted. They rose 11.9% in the last year.
+- A home costs 8.4 years of the median household's gross income, up from 7.5 a year earlier; at the 2007 peak it was 9.5.
+- 16.7% of households rent at market price, up from 10.0% in 2004. Of the people who rent at market price, 26.8% live in households that spend more than 40% of their disposable income on housing; in the EU, 18.5%.
+- Young people leave their parents' home at 30.2 on average; in the EU, at 26.3.
+- In 2025 the number of households grew by 240,932 and 93,650 homes were completed. Since 2021 the gap adds up to 754,237.
+- 515,702 home mortgages were registered in the 12 months to September 2026, 61.9% fewer than at the 2006 peak: prices are rising with less credit than then.
+- With the INE household projection and construction at its 2021–2025 pace, the gap would reach 1,533,616 by 2041; with the homes that 2025's building permits would yield, 968,037. It stays open in both scenarios.
+
+To run it you need Python 3.12 and no network: `pip install -r requirements.txt` and `streamlit run app.py`.
