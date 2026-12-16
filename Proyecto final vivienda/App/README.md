@@ -83,28 +83,6 @@ El proyecto en cifras:
 | Decisiones anotadas | Más de 450, cada una con su fecha (`docs/DECISIONS.md`) |
 
 
-## Cómo se hizo y quién hizo qué
-
-El proyecto está hecho con Claude, el asistente de IA de Anthropic, que escribió el código. El reparto fue este, y se puede comprobar en `docs/DECISIONS.md` y en `docs/HISTORIAL.md`.
-
-**El autor (`kirilenko47`)**
-
-- Eligió las preguntas y el alcance, y fijó la regla de usar solo fuentes oficiales (2026-10-12). Decidió sus casos dudosos uno a uno: Registradores y Notariado cuentan; el Euríbor también, aunque lo calcule una entidad privada; un estudio que un ministerio encargó a una fundación, no.
-- Pidió las partes que no estaban en el plan inicial: la vivienda nueva frente a la de segunda mano, el apartado de consecuencias, el relevo generacional, el panel de construcción y la propiedad por número de viviendas. También pidió los fondos de inversión, y decidió dejarlos fuera: ninguna fuente oficial los separa. Antes de presentar el proyecto pidió la propiedad en una tarta y un apartado más completo: desde T17, la pestaña «Propiedad» da las viviendas de las empresas por tramo y por provincia; un texto sobre los fondos entró y, a petición suya, salió el mismo día.
-- Decidió el orden y el tamaño de los pasos.
-- Aprobó, uno a uno, cada cambio de un test ya escrito.
-- Encargó las revisiones del proyecto entero y decidió qué hacer con sus hallazgos.
-- Fusionó los pull requests y desplegó la app.
-
-**Claude**
-
-- Escribió el código, el tratamiento de los datos, los textos de la app, los tests y la documentación, con unas reglas escritas que fijó el autor: solo fuentes oficiales, cada dato con su tabla y su fecha de consulta, y ningún test se cambia para que pase sin su aprobación.
-- Revisó el trabajo desde otras sesiones, que no habían escrito el código: cada paso antes de cerrarlo y el proyecto entero seis veces, entre el 21 de octubre y el 9 de noviembre de 2026. Los hallazgos y lo que se hizo con ellos están en `docs/HISTORIAL.md`.
-
-**GitHub Actions** descarga y trata los datos sin que nadie intervenga.
-
-Esta carpeta es una copia, sin el historial, del repositorio de trabajo, que es privado. En su historial se ve así: a 12 de noviembre de 2026, de los 280 commits de `main`, 196 son de Claude, 59 del flujo de datos y 25 del autor (el inicial y las fusiones de los pull requests). Las notas internas de trabajo con Claude (reglas, plan por pasos y registro de cada sesión) no se copian aquí.
-
 ## Ejecutar en local
 
 Hace falta Python 3.12 (el de los flujos de Actions). Los datos tratados ya están en `data/processed/`: la app no necesita red.
