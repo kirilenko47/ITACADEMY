@@ -82,7 +82,6 @@ El proyecto en cifras:
 | Código | Unas 23.000 líneas de Python en la app y unas 14.000 en los tests |
 | Decisiones anotadas | Más de 450, cada una con su fecha (`docs/DECISIONS.md`) |
 
-Documentación del proyecto: `docs/PLAN-APP.md` (qué se hace y por qué), `docs/DATASETS.md` (catálogo de series y licencias), `docs/DECISIONS.md` (decisiones) y `docs/HISTORIAL.md` (detalle de cada paso hecho).
 
 ## Cómo se hizo y quién hizo qué
 
