@@ -1,4 +1,0 @@
-# La prueba de navegador (`tests_navegador/`, flujo `navegador.yml`): lo de los tests y Playwright, que maneja un
-# Chromium. El navegador se instala aparte: `python -m playwright install chromium`.
--r requirements-dev.txt
-playwright==1.65.0
