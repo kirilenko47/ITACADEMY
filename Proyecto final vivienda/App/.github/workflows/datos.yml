@@ -1,0 +1,333 @@
+# Descarga los ficheros de las fuentes oficiales (T05a) y los trata para la app (T05b).
+# El entorno de Claude no llega a las fuentes: este flujo sí (docs/DECISIONS.md).
+# Guarda en main el manifiesto, los perfiles, el registro de la ejecución y data/processed/.
+# Los ficheros originales no entran en git: viven en la caché de Actions, una por mes.
+name: datos
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "Qué se descarga: faltan (lo que no está en la caché), todas o ninguna (solo tratar)"
+        required: false
+        default: faltan
+        type: choice
+        options: [faltan, todas, ninguna]
+      claves:
+        description: "Claves del registro separadas por espacios (si se rellena, manda sobre el modo)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "17 5 3,18 * *"  # días 3 y 18 de cada mes, 05:17 UTC: el IPC y el IPV salen a mediados de mes
+    # Cada lunes, también todo (revisión del 2026-11-09, X5): un dato nuevo tarda 7 días como mucho en llegar a la
+    # app; con solo los días 3 y 18, hasta 16. De paso usa la caché, que GitHub borra si nadie la usa en 7 días.
+    - cron: "47 5 * * 1"
+  push:
+    branches: [main]
+    paths:  # la descarga y el tratamiento; un cambio en un lector solo baja lo que falta en la caché
+      - "src/data/sources.py"
+      - "src/data/fetch.py"
+      - "src/data/profile.py"
+      - "src/data/ine.py"
+      - "src/data/bde.py"
+      - "src/data/internacional.py"
+      - "src/data/mivau.py"
+      - "src/data/boletin.py"
+      - "src/data/calculos.py"
+      - "src/data/specs.py"
+      - "src/data/series_ine.py"
+      - "src/data/series_bde.py"
+      - "src/data/series_internacional.py"
+      - "src/data/series_mivau.py"
+      - "src/data/series_ficheros.py"
+      - "src/data/serpavi.py"
+      - "src/data/cgpj.py"
+      - "src/data/catastro.py"
+      - "src/data/mapas.py"
+      - "src/data/transcritas.py"
+      - "data/transcritas/**"
+      - "src/data/process.py"
+      - ".github/workflows/datos.yml"
+
+# Sin permisos por defecto: solo el trabajo que sube a main puede escribir (revisión independiente, H8), y abrir la issue
+# de avisos (revisión del 2026-11-02, H1). Las acciones van fijadas al commit (SHA) que usaba la etiqueta el
+# 2026-10-21, según el registro de la ejecución 44.
+permissions: {}
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  descarga:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    permissions:
+      contents: write
+      issues: write
+    env:
+      # Ficheros originales que guarda la caché: uno por prefijo de clave del registro (tests/test_fetch.py lo
+      # comprueba). No entran el manifiesto, los perfiles ni el registro de la ejecución, que viven en git.
+      CACHE_RAW: |
+        data/raw/ine_*
+        data/raw/bol*_*
+        data/raw/mivau_*
+        data/raw/eurostat_*
+        data/raw/bde_*
+        data/raw/ocde_*
+        data/raw/cgpj_*
+        data/raw/catastro_*
+    steps:
+      # La punta de main, no el commit del evento: una ejecución en cola (concurrency) arranca tras el commit del
+      # bot de la anterior. Desde el commit del evento chocaría con él al subir el suyo: ejecucion.log cambia siempre.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5.6.0
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # Los registros de Actions no llegan al entorno de Claude: la salida de cada paso se guarda
+      # en data/raw/ejecucion.log, que se sube a main también si un paso falla.
+      - name: Instalar dependencias
+        run: |
+          set -o pipefail
+          echo "INICIO=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+          echo "MES=$(date -u +%Y-%m)" >> "$GITHUB_ENV"
+          echo "## Dependencias ($GITHUB_EVENT_NAME, ejecución $GITHUB_RUN_ID)" > data/raw/ejecucion.log
+          pip install -q -r requirements-dev.txt 2>&1 | tee -a data/raw/ejecucion.log
+          pip list --format=freeze | grep -iE '^(requests|pandas|openpyxl|xlrd|lxml|pytest|streamlit|pyshp)==' | tee -a data/raw/ejecucion.log
+
+      # La caché más reciente del mes; si no hay, la más reciente de cualquier mes. Las claves no se
+      # sobrescriben: cada ejecución que descarga guarda una nueva (raw-AAAA-MM-ejecución-intento).
+      - name: Restaurar los ficheros originales de la caché
+        id: cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830  # v4
+        with:
+          path: ${{ env.CACHE_RAW }}
+          key: raw-${{ env.MES }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            raw-${{ env.MES }}-
+            raw-
+
+      - name: Anotar la caché
+        run: |
+          git checkout -- data/raw/manifest.csv data/raw/perfiles/  # lo que vive en git manda sobre la caché
+          echo "## Caché" >> data/raw/ejecucion.log
+          echo "Restaurada: ${CLAVE_CACHE:-ninguna}. Ficheros: $(find data/raw -maxdepth 1 -type f | wc -l)." | tee -a data/raw/ejecucion.log
+        env:
+          CLAVE_CACHE: ${{ steps.cache.outputs.cache-matched-key }}
+
+      # Solo los tests de la descarga: un test roto del plan o de las páginas no para la descarga.
+      - name: Tests de la descarga
+        run: |
+          set -o pipefail
+          echo "## Tests de la descarga" >> data/raw/ejecucion.log
+          python -m pytest -q tests/test_sources.py tests/test_fetch.py tests/test_profile.py 2>&1 | tee -a data/raw/ejecucion.log
+
+      # Días 3 y 18 y cada lunes: todo. Push: lo que falta en la caché o no es el último fichero bueno del
+      # manifiesto. A mano: el modo elegido, o las claves si se escriben. El paso compara el texto de cada
+      # calendario: uno nuevo que no esté aquí solo baja lo que falta (tests/test_datos_yml.py lo ejecuta).
+      - name: Elegir qué se descarga
+        id: plan
+        env:
+          MODO: ${{ github.event.inputs.modo }}
+          CLAVES: ${{ github.event.inputs.claves }}
+          CALENDARIO: ${{ github.event.schedule }}
+        run: |
+          set -f
+          case "$GITHUB_EVENT_NAME" in
+            schedule)
+              if [ "$CALENDARIO" = "17 5 3,18 * *" ] || [ "$CALENDARIO" = "47 5 * * 1" ]; then MODO=todas; else MODO=faltan; fi ;;
+            workflow_dispatch) MODO="${MODO:-faltan}" ;;
+            *) MODO=faltan ;;
+          esac
+          if [ -n "$CLAVES" ]; then
+            MODO=claves
+          elif [ "$MODO" = faltan ]; then
+            CLAVES="$(python -m src.data.fetch --faltan)"
+            if [ -z "$CLAVES" ]; then
+              MODO=ninguna
+            fi
+          fi
+          echo "## Plan" >> data/raw/ejecucion.log
+          echo "Modo: $MODO. Claves: ${CLAVES:-todas o ninguna, según el modo}" | tee -a data/raw/ejecucion.log
+          echo "modo=$MODO" >> "$GITHUB_OUTPUT"
+          echo "claves=$CLAVES" >> "$GITHUB_OUTPUT"
+
+      # Tope propio para que los pasos siguientes guarden lo que bajó. set -f: un * no se expande.
+      # Sin caché, los microdatos del Censo 2021 (1,3 GB) tardan unos 30 minutos y el resto, unos 10 (T05g).
+      - name: Descargar
+        id: descarga
+        if: steps.plan.outputs.modo != 'ninguna'
+        timeout-minutes: 75
+        env:
+          CLAVES: ${{ steps.plan.outputs.claves }}
+        run: |
+          set -o pipefail
+          set -f
+          echo "## Descarga" >> data/raw/ejecucion.log
+          python -m src.data.fetch $CLAVES 2>&1 | tee -a data/raw/ejecucion.log
+
+      # También si fallaron ficheros: rehace el índice y marca los perfiles viejos.
+      - name: Perfilar
+        if: always() && steps.descarga.outcome != 'skipped'
+        env:
+          CLAVES: ${{ steps.plan.outputs.claves }}
+        run: |
+          set -o pipefail
+          set -f
+          echo "## Perfiles" >> data/raw/ejecucion.log
+          python -m src.data.profile $CLAVES 2>&1 | tee -a data/raw/ejecucion.log
+
+      - name: Guardar los ficheros originales en la caché
+        if: always() && steps.descarga.outcome != 'skipped'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830  # v4
+        with:
+          path: ${{ env.CACHE_RAW }}
+          key: raw-${{ env.MES }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # Comprueban las series contra los perfiles recién escritos: si una fuente cambia una categoría, un alias
+      # o un código de país, el tratamiento no corre y data/processed/ conserva la salida anterior.
+      - name: Tests del tratamiento
+        id: tests_tratamiento
+        if: always() && steps.plan.outcome == 'success'
+        run: |
+          set -o pipefail
+          echo "## Tests del tratamiento" >> data/raw/ejecucion.log
+          python -m pytest -q tests/test_ine.py tests/test_bde.py tests/test_internacional.py tests/test_mivau.py \
+            tests/test_boletin.py tests/test_calculos.py tests/test_serpavi.py tests/test_cgpj.py tests/test_mapas.py \
+            tests/test_transcritas.py tests/test_catastro.py tests/test_process.py tests/test_loaders.py 2>&1 \
+            | tee -a data/raw/ejecucion.log
+
+      - name: Tratar
+        id: tratar
+        if: always() && steps.tests_tratamiento.outcome == 'success'
+        run: |
+          set -o pipefail
+          echo "## Tratamiento" >> data/raw/ejecucion.log
+          python -m src.data.process 2>&1 | tee -a data/raw/ejecucion.log
+
+      # Toda la suite con los datos recién tratados: si una publicación nueva rompe una página, un texto o un test de
+      # coherencia, data/processed/ no sube a main (se queda la salida anterior) y el flujo falla. El registro sí sube.
+      - name: Tests de la app con los datos nuevos
+        id: tests_app
+        if: always() && steps.plan.outcome == 'success'
+        run: |
+          set -o pipefail
+          echo "## Tests de la app (suite completa)" >> data/raw/ejecucion.log
+          python -m pytest -q -rfE --tb=short 2>&1 | tee -a data/raw/ejecucion.log
+
+      # Los avisos que piden actuar (`src/data/avisos.py`): series desfasadas o sin tratar, controles que no dan "ok"
+      # y pasos que fallaron. Con los metadatos recién escritos, antes de que el paso de subir los deshaga si fallaron
+      # los tests. Van también al registro de la ejecución.
+      - name: Avisos
+        id: avisos
+        if: always() && steps.plan.outcome == 'success'
+        env:
+          PASO_TESTS_TRATAMIENTO: ${{ steps.tests_tratamiento.outcome }}
+          PASO_TRATAR: ${{ steps.tratar.outcome }}
+          PASO_TESTS_APP: ${{ steps.tests_app.outcome }}
+        run: |
+          set -o pipefail
+          echo "## Avisos" >> data/raw/ejecucion.log
+          python -m src.data.avisos --guardar "$RUNNER_TEMP/avisos.json" 2>&1 | tee -a data/raw/ejecucion.log
+
+      - name: Resumen
+        id: resumen
+        if: always()
+        run: |
+          python - <<'PY'
+          import csv
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          path = Path("data/raw/manifest.csv")
+          rows = list(csv.DictReader(path.open(encoding="utf-8"))) if path.exists() else []
+          fresh = [r for r in rows if r["fecha_utc"] >= os.environ.get("INICIO", "")]
+          ok = sum(r["estado"] == "ok" for r in fresh)
+          dates = sorted(r["fecha_utc"] for r in rows if r["fecha_utc"])
+          lines = [f"Esta ejecución: {ok} de {len(fresh)} ficheros descargados."]
+          if dates:
+              lines.append(f"Manifiesto: {len(rows)} filas, de {dates[0]} a {dates[-1]}.")
+          lines += [f"- `{r['clave']}`: HTTP {r['http'] or '—'}. {r['error']}" for r in fresh if r["estado"] != "ok"]
+          log = Path("data/raw/ejecucion.log").read_text(encoding="utf-8")
+          treated = re.findall(r"^\d+ de \d+ series tratadas.*$", log, re.M)
+          series = treated[-1].split(" series")[0] + " series" if treated else "sin tratamiento"
+          lines.append(f"Tratamiento: {treated[-1] if treated else 'no corrió en esta ejecución'}")
+          meta_path = Path("data/processed/metadatos.json")
+          if treated and meta_path.exists():
+              meta = json.loads(meta_path.read_text(encoding="utf-8"))
+              lines += [f"- {key}: {c['control']}: esperado {c['esperado']}, obtenido {c.get('obtenido')} ({c['estado']})"
+                        for key, m in sorted(meta.items()) for c in m.get("controles", []) if c.get("estado") != "ok"]
+          text = "\n".join(lines) + "\n"
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("### Manifiesto y tratamiento\n\n" + text)
+          with open("data/raw/ejecucion.log", "a", encoding="utf-8") as handle:
+              handle.write("## Resumen\n" + text)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"recuento={ok} de {len(fresh)} ficheros, {series}\n")
+          PY
+
+      # Solo al lanzarlo a mano: Claude no puede bajar artefactos y ocupan cuota del repositorio. Sin los microdatos
+      # del Censo 2021 (1,3 GB): están en la página del INE.
+      - name: Subir los ficheros originales como artefacto
+        if: always() && github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4.6.2
+        with:
+          name: datos-raw
+          path: |
+            data/raw/
+            !data/raw/.gitkeep
+            !data/raw/ine_censo21_personas.zip
+          retention-days: 1
+          if-no-files-found: warn
+
+      - name: Guardar el manifiesto, los perfiles, el registro y los datos procesados en main
+        if: always()
+        env:
+          RECUENTO: ${{ steps.resumen.outputs.recuento }}
+          ESTADO: ${{ job.status }}
+          TESTS_APP: ${{ steps.tests_app.outcome }}
+          TRATAR: ${{ steps.tratar.outcome }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Sin la suite en verde, o si el tratamiento falló a medias, main conserva los datos procesados de antes.
+          if [ "$TESTS_APP" != "success" ] || { [ -n "$TRATAR" ] && [ "$TRATAR" != "success" ] && [ "$TRATAR" != "skipped" ]; }; then
+            git checkout -- data/processed/
+            git clean -fdq data/processed/
+            echo "Datos procesados sin subir: tratamiento: ${TRATAR:-sin correr}; tests de la app: ${TESTS_APP:-sin correr}." \
+              | tee -a data/raw/ejecucion.log
+            RECUENTO="${RECUENTO:-sin manifiesto}, datos procesados sin subir"
+            git add -A data/raw/
+          else
+            git add -A data/raw/ data/processed/
+          fi
+          if git diff --cached --quiet; then
+            echo "Sin cambios en el manifiesto, los perfiles, el registro ni los datos procesados."
+            exit 0
+          fi
+          git commit -m "datos: ${RECUENTO:-sin manifiesto} ($GITHUB_EVENT_NAME, ejecución $GITHUB_RUN_ID, $ESTADO)"
+          for intento in 1 2 3; do  # otro push a main entre medias hace fallar el primero
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((intento * 15))
+          done
+          echo "No se pudo subir el commit a main tras 3 intentos."
+          exit 1
+
+      # Abre la issue «Avisos del flujo de datos», la pone al día o la cierra (`src/data/avisos.py`): GitHub avisa por
+      # correo al abrirla, cuando cambian los avisos y al cerrarla. El último, para que un fallo de la API no frene la
+      # subida a main; si falla, la ejecución sale en rojo.
+      - name: Poner al día la issue de avisos
+        if: always() && steps.avisos.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m src.data.avisos --issue "$RUNNER_TEMP/avisos.json"
