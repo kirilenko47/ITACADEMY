@@ -1,0 +1,69 @@
+# Perfil de `ine_api_tablas_ipc`
+
+- Fuente: INE. Método: INE-API. Series: P09, A05.
+- URL: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IPC
+- Nota del registro: Lista de tablas del IPC: busca el IPC por comunidad autónoma (SIT-01)
+- Descarga: 2026-12-14T23:40:45Z. Bytes: 16714. sha256: `766d7d1a03f67e75…`. Formato detectado: json.
+- Cabeceras HTTP: Content-Type `application/json;charset=UTF-8`; Last-Modified `—`.
+
+Lista de la API del INE: 59 elementos. Campos: Id, Nombre, Codigo, FK_Periodicidad, FK_Publicacion, FK_Periodo_ini, Anyo_Periodo_ini, FechaRef_fin, Ultima_Modificacion.
+
+- 24077: Índice general nacional. Series desde enero de 1961 (código NAC). Desde 1961; fin: null; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 24080: Índice nacionales de grupos ECOICOP. Series desde enero de 1993 (código NAC). Desde 1993; fin: null; modificada: Thu Jan 15 09:00:00 CET 2026.
+- 35083: Índices nacionales: Componentes para el análisis de la COVID-19 (código 2016_NAC). Desde 2017; fin: null; modificada: Fri Jan 14 09:00:00 CET 2022.
+- 53458: Índices por comunidades autónomas de subgrupos (código 2025-COICOP2018_NAC-CCAA). Desde 2015; fin: —; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 76125: Índices nacionales: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76131: Índices nacionales a impuestos constantes: general y de grupos ECOICOP ver.2 (código 2025-COICOP2018_NAC_ICTES). Desde 2011; fin: null; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 76134: Tasa de variacion del índice general nacional. Series desde enero de 1961 (código COICOP2018-2025_NAC). Desde 1961; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76136: Índices por comunidades autónomas: general y de grupos ECOICOP ver.2 (código 2025-COICOP2018_NAC-CCAA). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76141: Índices provinciales: general y de grupos ECOICOP ver.2 (código 2025-COICOP2018_NAC-PROV). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76150: Índices por comunidades autónomas: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC-CCAA_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76154: Índices provinciales: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC-PROV_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76156: Ponderaciones: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 76162: Ponderaciones por comunidades autónomas: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC-CCAA_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 76166: Ponderaciones provinciales: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC-PROV_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 79181: Índices nacionales: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 24078: Índice general por comunidades autónomas. Series desde enero de 1978. (código NAC-CCAA). Desde 1978; fin: null; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 25331: Ponderaciones: general y de grupos ECOICOP (código COICOP2018-2025_NAC-CCAA-PROV_P). Desde 2026; fin: null; modificada: Mon Jan 30 09:00:00 CET 2023.
+- 53459: Índices provinciales de subgrupos (código 2025-COICOP2018_NAC-PROV). Desde 2015; fin: —; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 76126: Índices nacionales de subgrupos ECOICOP ver.2 (código 2025-COICOP2018_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76132: Índices nacionales a impuestos constantes de subclases ECOICOP ver.2 (código 2025-COICOP2018_NAC_ICTES). Desde 2011; fin: null; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 76135: Tasa de variación del índice nacionales de grupos ECOICOP ver.2. Series desde enero de 2002 (código COICOP2018-2025_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76137: Índices por comunidades autónomas de subgrupos ECOICOP ver.2 (código 2025-COICOP2018_NAC-CCAA). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76142: Índices provinciales de subgrupos ECOICOP ver.2 (código 2025-COICOP2018_NAC-PROV). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76144: Índices nacionales: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76151: Índices por comunidades autónomas de subgrupos ECOICOP ver.2 (código COICOP2018-2025_NAC-CCAA_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76155: Índices provinciales de subgrupos ECOICOP ver.2 (código COICOP2018-2025_NAC-PROV_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76157: Ponderaciones de subgrupos ECOICOP ver.2 (código COICOP2018-2025_NAC_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 76163: Ponderaciones por comunidades autónomas de subgrupos ECOICOP ver.2 (código COICOP2018-2025_NAC-CCAA_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 76167: Ponderaciones provinciales de subgrupos ECOICOP ver.2 (código COICOP2018-2025_NAC-PROV_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 79182: Índices por comunidades autónomas: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC-CCAA). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 24079: Índice Nacional de la Vivienda en Alquiler. Series desde enero de 1961 (código NAC). Desde 1961; fin: null; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 25333: Índices nacionales: general y de grupos ECOICOP (código COICOP2018-2025_NAC-CCAA-PROV). Desde 2026; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76127: Índices nacionales de clases ECOICOP ver.2 (código 2025-COICOP2018_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76133: Índices nacionales a impuestos constantes de grupos especiales (código 2025-COICOP2018_NAC_ICTES). Desde 2011; fin: null; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 76138: Índices por comunidades autónomas de rúbricas (código 2025-COICOP2018_NAC-CCAA). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76143: Tasa de variación del índice general por provincias. Series desde enero de 1993 (código 2025-COICOP2018_NAC-PROV). Desde 1993; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76145: Índices nacionales de subgrupos ECOICOP ver.2 (código COICOP2018-2025_NAC_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76152: Índices por comunidades autónomas de rúbricas (código COICOP2018-2025_NAC-CCAA_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76158: Ponderaciones de clases ECOICOP ver.2 (código COICOP2018-2025_NAC_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 76164: Ponderaciones por comunidades autónomas de rúbricas (código COICOP2018-2025_NAC-CCAA_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 79183: Índices nacionales de subgrupos ECOICOP ver.2 (código COICOP2018-2025_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76128: Índices nacionales de subclases ECOICOP ver.2 (código 2025-COICOP2018_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76139: Índices por comunidades autónomas de grupos especiales (código 2025-COICOP2018_NAC-CCAA). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76146: Índices nacionales de clases ECOICOP ver.2 (código COICOP2018-2025_NAC_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76153: Índices por comunidades autónomas de grupos especiales (código COICOP2018-2025_NAC-CCAA_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76159: Ponderaciones de subclases ECOICOP ver.2 (código COICOP2018-2025_NAC_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 76165: Ponderaciones por comunidades autónomas de grupos especiales (código COICOP2018-2025_NAC-CCAA_P). Desde 2026; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 78680: Índice nacionales de grupos ECOICOP ver. 2. Series desde enero de 2002 (código COICOP2018_NAC). Desde 1993; fin: null; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 79184: Índices nacionales de subclases ECOICOP ver.2 (código COICOP2018-2025_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 24081: Índice general por provincias. Series desde enero de 1993 (código NAC-PROV). Desde 1993; fin: null; modificada: Fri Nov 13 09:00:00 CET 2026.
+- 76129: Índices nacionales de rúbricas (código 2025-COICOP2018_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76140: Tasa de variación del índice general por comunidades autónomas. Series desde enero de 1978 (código 2025-COICOP2018_NAC-CCAA). Desde 1978; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76147: Índices nacionales de subclases ECOICOP ver.2 (código COICOP2018-2025_NAC_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76160: Ponderaciones de rúbricas (código COICOP2018-2025_NAC_P). Desde 2026; fin: null; modificada: Fri Jan 30 09:00:00 CET 2026.
+- 79185: Ponderaciones: general y de grupos ECOICOP ver.2 (código COICOP2018-2025_NAC_P). Desde 2026; fin: null; modificada: Thu Feb 09 11:00:00 CET 2017.
+- 76130: Índices nacionales de grupos especiales (código 2025-COICOP2018_NAC). Desde 2002; fin: null; modificada: Fri Nov 27 09:00:00 CET 2026.
+- 76148: Índices nacionales de rúbricas (código COICOP2018-2025_NAC_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76161: Ponderaciones de grupos especiales (código COICOP2018-2025_NAC_P). Desde 2026; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
+- 76149: Índices nacionales de grupos especiales (código COICOP2018-2025_NAC_M). Desde 2002; fin: null; modificada: Fri Feb 13 09:00:00 CET 2026.
