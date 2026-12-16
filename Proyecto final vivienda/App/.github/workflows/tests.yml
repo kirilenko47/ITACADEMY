@@ -1,0 +1,46 @@
+# Toda la suite de tests en cada push a main y en cada pull request (revisión independiente del 2026-10-21, H4).
+# Los commits del flujo datos.yml no lanzan este flujo (los sube GITHUB_TOKEN): datos.yml corre la misma suite antes
+# de subir los datos procesados.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5.6.0
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -q -r requirements-dev.txt
+
+      # El test de actualización (tests/test_actualizacion.py) abre la versión anterior y después esta en el mismo
+      # proceso, como la app desplegada, que recibe cada push sin reiniciarse: la base del PR o, en un push a main,
+      # el commit de antes del push (auditoría del 2026-10-28).
+      - name: Versión anterior
+        env:
+          ANTERIOR: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -z "$ANTERIOR" ] || [ "$ANTERIOR" = "0000000000000000000000000000000000000000" ]; then ANTERIOR=main; fi
+          git fetch -q --depth=1 origin "$ANTERIOR"
+          echo "VIVIENDA_ANTERIOR=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
+
+      - name: Tests
+        run: python -m pytest -q
