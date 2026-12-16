@@ -127,7 +127,7 @@ python -m pytest -q
 3. En "Advanced settings", Python 3.12. No hacen falta secretos: la app lee `data/processed/` y no usa la red.
 4. Para que la vea cualquiera: "Settings" → "Sharing" → "Who can view this app" → "This app is public and searchable" ([documentación de Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app)). Antes, mira las condiciones de los datos (sección Licencias).
 
-Los flujos de GitHub Actions (`.github/workflows/`: descarga de datos, tests y prueba en el móvil) funcionan en el repositorio de trabajo, que es privado; los flujos no se copian aquí. Por eso en esta carpeta los datos no se actualizan solos: son los de la fecha de la copia.
+Los flujos de GitHub Actions están copiados en `.github/workflows/` (descarga de datos, tests y prueba en el móvil) para que se puedan leer, y porque algunos tests los comprueban. Aquí no se ejecutan, porque GitHub solo ejecuta los flujos de la raíz de un repositorio: funcionan en el repositorio de trabajo, que es privado. Por eso en esta carpeta los datos no se actualizan solos: son los de la fecha de la copia.
 
 Si la app falla tras un cambio, reiníciala: "Manage app" (abajo a la derecha) → ⋮ → "Reboot app" ([documentación de Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app/reboot-your-app)).
 
