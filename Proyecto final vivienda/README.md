@@ -6,7 +6,7 @@ Comprar una vivienda en España cuesta hoy 8,4 años de la renta bruta del hogar
 
 Este proyecto cruza 65 series de 10 organismos oficiales para describir la situación del mercado, contrastar dos hipótesis sobre por qué se ha encarecido el acceso a la vivienda y proyectar un escenario hasta 2041. El resultado es un informe en formato de artículo, una presentación interactiva y una aplicación web en Streamlit que se actualiza de forma automática.
 
-**[Ver la presentación del proyecto](https://kirilenko47.github.io/ITACADEMY/Proyecto_Final_Vivienda/Vivienda_presentacion.html)**
+**[Ver la presentación del proyecto](https://kirilenko47.github.io/ITACADEMY/Proyecto%20final%20vivienda/Proyecto_Final_Vivienda_presentacion.html)**
 
 ## 🏠 App: Vivienda en España
 
@@ -67,12 +67,13 @@ Un flujo de GitHub Actions descarga cada fuente, la trata, comprueba 316 cifras 
 
 | Recurso | Descripción |
 |---|---|
-| [`Vivienda_Informe_academico.pdf`](Vivienda_Informe_academico.pdf) | Artículo de investigación (4 páginas): introducción, método, resultados, discusión y conclusión |
-| [`Vivienda_presentacion.html`](Vivienda_presentacion.html) | Presentación interactiva de la defensa; funciona sin internet |
-| [`Vivienda_presentacion_PDF.pdf`](Vivienda_presentacion_PDF.pdf) | La misma presentación en PDF, una página por diapositiva |
+| [`Informe_proyecto_final.pdf`](Informe_proyecto_final.pdf) | Artículo de investigación (4 páginas): introducción, método, resultados, discusión y conclusión |
+| [`Proyecto_Final_Vivienda_presentacion.html`](Proyecto_Final_Vivienda_presentacion.html) | Presentación interactiva de la defensa; funciona sin internet |
+| [`Proyecto_Final_Vivienda_presentacion.pdf`](Proyecto_Final_Vivienda_presentacion.pdf) | La misma presentación en PDF, una página por diapositiva |
 | [`App/`](App/) | La aplicación de Streamlit: código, datos tratados, tests y documentación de fuentes y método ([`App/README.md`](App/README.md)) |
 | [`Analisis/`](Analisis/) | El cuaderno de las dos hipótesis (`hipotesis_H1_H2.ipynb`) y los scripts de las relaciones que salen en la presentación |
-| [`Power_BI/`](Power_BI/) | Modelo en estrella (una tabla de hechos y cuatro dimensiones) y proyecto de Power BI |
+| [`Power Bi/`](Power%20Bi/) | Informe de Power BI con los gráficos de la presentación |
+| [`Modelo_estrella_Power_BI/`](Modelo_estrella_Power_BI/) | Modelo en estrella (una tabla de hechos y cuatro dimensiones) en Parquet y proyecto de Power BI |
 
 Dentro de `App/docs/` están el catálogo de series y sus licencias (`DATASETS.md`), las fuentes (`fuentes.md`), el plan de la app con la definición de cada cálculo (`PLAN-APP.md`) y las decisiones fechadas (`DECISIONS.md`).
 
