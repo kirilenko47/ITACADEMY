@@ -73,7 +73,6 @@ Un flujo de GitHub Actions descarga cada fuente, la trata, comprueba 316 cifras 
 | [`App/`](App/) | La aplicación de Streamlit: código, datos tratados, tests y documentación de fuentes y método ([`App/README.md`](App/README.md)) |
 | [`Analisis/`](Analisis/) | El cuaderno de las dos hipótesis (`hipotesis_H1_H2.ipynb`) y los scripts de las relaciones que salen en la presentación |
 | [`Power Bi/`](Power%20Bi/) | Informe de Power BI con los gráficos de la presentación |
-| [`Modelo_estrella_Power_BI/`](Modelo_estrella_Power_BI/) | Modelo en estrella (una tabla de hechos y cuatro dimensiones) en Parquet y proyecto de Power BI |
 
 Dentro de `App/docs/` están el catálogo de series y sus licencias (`DATASETS.md`), las fuentes (`fuentes.md`), el plan de la app con la definición de cada cálculo (`PLAN-APP.md`) y las decisiones fechadas (`DECISIONS.md`).
 
