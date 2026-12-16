@@ -1,6 +1,5 @@
 # Vivienda en España — app en Streamlit
 
-[English summary](#in-english)
 
 Pieza de portfolio de datos: qué pasa con el mercado de la vivienda en España, por qué y qué puede pasar hasta 2041 (el relevo generacional llega a 2076).
 Todos los datos son oficiales (INE, Banco de España, Ministerio de Vivienda y Agenda Urbana, Ministerio de Transportes y
@@ -115,24 +114,3 @@ La app usa unos 240 MB de memoria al abrir la portada y llega a unos 350 MB al r
 - **Código:** MIT (`LICENSE`).
 - **Datos:** la licencia MIT no cubre los datos de `data/`: cada serie mantiene las condiciones de su organismo. INE, IGN y las fichas de datos abiertos del Ministerio de Vivienda y Agenda Urbana: CC BY 4.0. Eurostat y OCDE: reutilización permitida citando la fuente; en Eurostat, los datos de terceros y de países de fuera de la UE, la AELC y los candidatos (como el Reino Unido) solo para uso no comercial. Euríbor (F06): lo calcula el European Money Markets Institute (EMMI) y Eurostat lo difunde; sus datos solo se pueden usar con fines no comerciales (el uso comercial pide una licencia de EMMI), y Euribor® es marca registrada de EMMI. Banco de España y los ministerios de Vivienda y de Transportes: reutilización con cita de la fuente (y de la fecha de actualización en los ministerios), sin desnaturalizar los datos ni sugerir su apoyo. Catastro: su aviso legal permite reproducir sus contenidos citando expresamente su origen, sin nombrar una licencia ni el uso comercial; se cita con su enlace. CGPJ y Registradores no declaran licencia: se cita la cifra con su enlace. Este proyecto no está respaldado por ninguno de estos organismos. El detalle por serie está en la página "Fuentes y método" y en `docs/DATASETS.md`, sección 6.
 - **Las capturas** de `docs/capturas/` muestran la app y sus datos con las mismas condiciones.
-
-## In English
-
-**Housing in Spain** is a data-portfolio project: a Streamlit app, with its interface in Spanish, about what is happening in the Spanish housing market, which factors go with the rise in prices and what may happen up to 2041.
-
-- **Official data only.** 65 series from 10 public bodies: INE (the national statistics office), Banco de España, two ministries, the Cadastre, the General Council of the Judiciary, the National Geographic Institute, the Land Registrars, Eurostat and the OECD. A scheduled GitHub Actions workflow downloads and processes them, checks 316 control figures and publishes the new data only if the whole test suite passes with them.
-- **52 charts and 7 conclusions.** Every chart states what it shows, the table it comes from and the date it was read. The conclusions are computed from the data, and each one gives its figures, its kind of evidence (data, a cross between series, or a scenario) and what it does not prove. The projections are scenarios: the app publishes no price forecast.
-- **Tested.** More than 1,300 tests that need no network, and a browser test on an emulated phone.
-- **Built with Claude.** The author chose the questions and the scope, set the official-sources rule, approved every change to an existing test, commissioned the reviews and merged every pull request. Claude, Anthropic's AI assistant, wrote the code, the data processing, the texts and the tests under written rules set by the author, and other Claude sessions reviewed the work.
-
-What the data say, as read on 14 December 2026:
-
-- Purchase prices are 35.2% above their 2007 peak, but 9.4% below it once inflation is discounted. They rose 11.9% in the last year.
-- A home costs 8.4 years of the median household's gross income, up from 7.5 a year earlier; at the 2007 peak it was 9.5.
-- 16.7% of households rent at market price, up from 10.0% in 2004. Of the people who rent at market price, 26.8% live in households that spend more than 40% of their disposable income on housing; in the EU, 18.5%.
-- Young people leave their parents' home at 30.2 on average; in the EU, at 26.3.
-- In 2025 the number of households grew by 240,932 and 93,650 homes were completed. Since 2021 the gap adds up to 754,237.
-- 515,702 home mortgages were registered in the 12 months to September 2026, 61.9% fewer than at the 2006 peak: prices are rising with less credit than then.
-- With the INE household projection and construction at its 2021–2025 pace, the gap would reach 1,533,616 by 2041; with the homes that 2025's building permits would yield, 968,037. It stays open in both scenarios.
-
-To run it you need Python 3.12 and no network: `pip install -r requirements.txt` and `streamlit run app.py`.
