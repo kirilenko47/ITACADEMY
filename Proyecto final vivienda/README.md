@@ -90,9 +90,6 @@ python -m pytest -q
 
 Para el cuaderno: `pip install notebook` y, desde `Analisis/`, `jupyter notebook hipotesis_H1_H2.ipynb`.
 
-## Cómo se hizo
-
-El código, los tests y los textos se escribieron con la ayuda de Claude (Anthropic), un asistente de inteligencia artificial, bajo mi dirección: fijé las preguntas, las fuentes admitidas y cada decisión de método, y revisé y aprobé los cambios. El reparto detallado está en [`App/README.md`](App/README.md#cómo-se-hizo-y-quién-hizo-qué).
 
 ## Licencias
 
