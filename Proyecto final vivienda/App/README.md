@@ -75,7 +75,7 @@ El proyecto en cifras:
 |---|---|
 | Series tratadas | 65, de 10 organismos. El catálogo estudió 69 y dejó fuera 4 porque su fuente no es oficial |
 | Cifras de control | 316: valores leídos en los informes de los organismos o en los ficheros originales, con los que se compara cada serie tratada. Las 316 cuadran |
-| Gráficos | 54 (25 de Situación, 18 de Causas y 11 de Proyecciones), más las cuatro cifras de la portada |
+| Gráficos | 52 (24 de Situación, 18 de Causas y 10 de Proyecciones), más las cuatro cifras de la portada |
 | Conclusiones | 7, calculadas con los datos |
 | Tests | Más de 1.300, sin red, y una prueba de navegador en un móvil emulado |
 | Código | Unas 23.000 líneas de Python en la app y unas 14.000 en los tests |
